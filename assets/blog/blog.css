@@ -1,0 +1,22 @@
+.journal{padding-block:86px 64px;border-bottom:1px solid #dce4ef}
+.j-top{display:flex;align-items:end;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-bottom:32px}
+.j-top h2,.j-top h1{font-size:clamp(2rem,4vw,3.45rem);line-height:1.09;margin-top:10px;font-weight:600}
+.j-top b{color:#00b9dc}
+.j-more{background:#0b1f44;color:white;border-radius:40px;padding:14px 23px;font:500 15px var(--f-display);text-decoration:none}
+.j-more:hover{background:#0066a8}
+.j-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}
+.j-item{display:flex;perspective:950px}
+.j-card{display:flex;flex-direction:column;width:100%;background:white;border-radius:20px;text-decoration:none;box-shadow:0 8px 28px #0b1f440b,0 0 0 1px #0b1f4415;transition:box-shadow .25s,transform .18s ease-out;transform-style:preserve-3d}
+.j-card img{display:block;width:100%;height:auto;border-radius:20px 20px 0 0}
+.j-body{padding:24px;display:flex;flex-direction:column;flex:1;transform:translateZ(18px)}
+.j-body small{font:500 12px var(--f-mono);text-transform:uppercase;letter-spacing:.1em;color:#0066a8}
+.j-body small:before{content:"";display:inline-block;width:8px;height:8px;background:#ff8b61;border-radius:50%;margin-right:9px}
+.j-body :is(h2,h3){font:600 clamp(1.18rem,1.6vw,1.45rem)/1.23 var(--f-display);margin:13px 0 24px;letter-spacing:-.03em;text-wrap:pretty}
+.j-body span{margin-top:auto;color:#0066a8;font:500 15px var(--f-display)}
+.j-card:is(:hover,:focus-visible){box-shadow:0 20px 36px #0b1f4426,0 0 0 1px #00c2e783}
+@media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+.j-card:hover{transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) translateY(-5px)}}
+@media(max-width:850px){.j-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){.j-grid{grid-template-columns:1fr}.journal{padding-block:56px}.j-top{margin-bottom:24px}.j-body{padding:21px}}
+@media(min-width:900px) and (max-width:1070px){.hdr .nav{gap:14px;font-size:.81rem}.hdr .brand-logo{width:146px}}
+@media(prefers-reduced-motion:reduce){.j-card{transition:none}}

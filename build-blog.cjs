@@ -1,0 +1,80 @@
+const fs=require('node:fs'), posts=require('./articles.json');
+const root='https://www.tinano.com.br', date='2026-12-16';
+const url=p=>'/blog/'+p[1], image=p=>'/assets/blog/'+p[0]+'.webp';
+const resources='<link rel="stylesheet" href="/assets/blog/blog.css"><script defer src="/assets/blog/blog.js"></script>';
+const home=fs.readFileSync('index.html','utf8');
+function cards(list,tag='h2'){
+ return '<div class="j-grid">'+list.map(p=>`
+ <article class="j-item"><a class="j-card" href="${url(p)}">
+ <img src="${image(p)}" width="1440" height="810" loading="lazy" alt="${p[5]}">
+ <div class="j-body"><small>${p[2]}</small><${tag}>${p[3]}</${tag}><span>Ler artigo　→</span></div>
+ </a></article>`).join('')+'</div>';
+}
+const section=`<div class="wrap journal">
+ <div class="j-top"><div><span class="eyebrow">Blog Tinano</span><h2>Últimos artigos<b>.</b></h2></div>
+ <a class="j-more" href="/blog">Ver todos os artigos　↗</a></div>
+ ${cards(posts.slice(0,3),'h3')}
+</div>`;
+const start='<!-- BLOG INICIO -->',end='<!-- BLOG FIM -->';
+const block=start+'\n'+section+'\n'+end;
+const html=home.includes(start)?home.slice(0,home.indexOf(start))+block+home.slice(home.indexOf(end)+end.length):
+ home.replace('</head>',resources+'</head>').replace('<a href="#faq">','<a href="#blog">Blog</a><a href="#faq">')
+ .replace('id="faq" data-tone="light"','id="blog" data-tone="light"')
+ .replace('<div class="seg-band">',block+'\n    <div class="seg-band" id="faq">');
+if(!html.includes(block))throw Error('Blog section missing');
+const base=home.slice(home.indexOf(':root{'),home.indexOf('/* ---------- canvas'));
+const fonts=home.split('\n').find(x=>x.includes('fonts.googleapis.com/css'));
+const style=`
+body{background:var(--paper);color:var(--ink)}
+header,footer{background:var(--abyss);color:white}
+header div,footer div{display:flex;align-items:center;justify-content:space-between;min-height:82px;gap:15px}
+header img{display:block;width:clamp(128px,20vw,162px)}
+header a,footer a{font:500 14px var(--f-display);text-decoration:none}
+header a:hover,footer a:hover{color:var(--cyan)}
+main{padding-block:54px 80px}
+.story{max-width:860px;margin:auto}
+.story h1{font-size:clamp(2rem,4.6vw,3.6rem);line-height:1.1;margin:18px 0}
+.story h2,.related{font-size:clamp(1.4rem,3vw,1.9rem);line-height:1.22;margin:40px 0 16px}
+.story img{width:100%;height:auto;border-radius:20px;margin:28px 0 12px}
+.story p,.story li,.intro{font-size:clamp(1.05rem,1.6vw,1.18rem);line-height:1.78;color:#293d5c;margin:0 0 1em;overflow-wrap:anywhere}
+.story :is(p,h2,ul,ol){max-width:69ch;margin-inline:auto}
+.story h2{max-width:none}
+.story a{color:var(--deep);text-underline-offset:4px}
+.story small{color:var(--ink-2)}
+.story :is(ul,ol){padding-left:24px}
+.story li{margin-bottom:.65em}
+.story code{background:#e2ebf7;padding:2px 5px}
+.intro{max-width:65ch;margin-bottom:35px}
+footer div{flex-wrap:wrap;padding-block:20px}
+`;
+function page(p){
+ const path=p?url(p):'/blog',title=p?p[3]+' | Tinano':'Blog Tinano | Extensões para navegadores e Google Chrome';
+ const desc=p?p[4]:'Guias práticos para escolher e usar extensões do Chrome, revisar SEO, gerenciar abas, gravar tutoriais e configurar permissões.';
+ const photo=root+image(p||posts[0]);
+ const schema={'@context':'https://schema.org','@type':p?'BlogPosting':'Blog',url:root+path,name:title,description:desc,image:photo, publisher:{'@type':'Organization',name:'Tinano',url:root}};
+ if(p)Object.assign(schema,{headline:p[3],author:schema.publisher,datePublished:date,mainEntityOfPage:root+path});
+ const content=p?`<article class="story"><a class="eyebrow" href="/blog">Blog Tinano</a>　/　${p[2]}
+ <h1>${p[3]}</h1><small>Equipe Tinano · <time datetime="${date}">16 de dezembro de 2026</time></small>
+ <img src="${image(p)}" width="1440" height="810" alt="${p[5]}">
+ ${p[6].map(x=>x.startsWith('## ')?'<h2>'+x.slice(3)+'</h2>':x.startsWith('<')?x:'<p>'+x+'</p>').join('\n')}
+ <h2>Referências</h2><ul>${p[7].map(([label,href])=>'<li><a href="'+href+'">'+label+'</a></li>').join('')}</ul></article>
+ <h2 class="related">Continue lendo</h2>${cards([...posts.slice(posts.indexOf(p)+1),...posts].slice(0,3),'h3')}`:
+ `<div class="j-top"><div><span class="eyebrow">Tecnologia na prática</span><h1>Blog Tinano<b>.</b></h1></div></div>
+ <p class="intro">Extensões para navegadores e Google Chrome. Aprenda a revisar o SEO do seu site, organizar abas e criar tutoriais para sua equipe.</p>${cards(posts)}`;
+ return `<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+ <title>${title}</title><meta name="description" content="${desc}"><link rel="canonical" href="${root+path}">
+ <meta property="og:title" content="${title}"><meta property="og:description" content="${desc}"><meta property="og:image" content="${photo}"><meta property="og:url" content="${root+path}"><meta property="og:type" content="${p?'article':'website'}">
+ <link rel="icon" href="/favicon.svg">${fonts}<style>${base+style}</style>${resources}
+ <script type="application/ld+json">${JSON.stringify(schema)}</script></head>
+ <body class="light"><header><div class="wrap"><a href="/"><img src="/assets/tinano-header-logo.png" alt="Tinano — Início"></a><a href="${p?'/blog':'/'}">← ${p?'Todos os artigos':'Página inicial'}</a></div></header>
+ <main class="wrap">${content}</main><footer><div class="wrap"><a href="/">Tinano</a><a href="/#contato">Fale com a gente ↗</a></div></footer></body></html>`;
+}
+for(const prefix of ['','dist/']){
+ fs.mkdirSync(prefix+'blog',{recursive:true});
+ fs.writeFileSync(prefix+'index.html',html);
+ fs.writeFileSync(prefix+'blog.html',page(null));
+ for(const p of posts)fs.writeFileSync(prefix+url(p).slice(1)+'.html',page(p));
+ fs.writeFileSync(prefix+'sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+['/','/blog',...posts.map(url)].map(x=>'\n<url><loc>'+root+x+'</loc></url>').join('')+'\n</urlset>');
+ fs.writeFileSync(prefix+'robots.txt','User-agent: *\nAllow: /\nSitemap: '+root+'/sitemap.xml\n');
+}
+fs.cpSync('assets/blog','dist/assets/blog',{recursive:true});

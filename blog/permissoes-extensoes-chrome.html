@@ -1,0 +1,79 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+ <title>Permissões de extensões no Chrome: como limitar o acesso | Tinano</title><meta name="description" content="Entenda o acesso ao clicar, por site ou em todas as páginas. Aprenda a revisar permissões de extensões para navegadores com exemplos práticos."><link rel="canonical" href="https://www.tinano.com.br/blog/permissoes-extensoes-chrome">
+ <meta property="og:title" content="Permissões de extensões no Chrome: como limitar o acesso | Tinano"><meta property="og:description" content="Entenda o acesso ao clicar, por site ou em todas as páginas. Aprenda a revisar permissões de extensões para navegadores com exemplos práticos."><meta property="og:image" content="https://www.tinano.com.br/assets/blog/permissoes.webp"><meta property="og:url" content="https://www.tinano.com.br/blog/permissoes-extensoes-chrome"><meta property="og:type" content="article">
+ <link rel="icon" href="/favicon.svg"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Cormorant+Garamond:ital,wght@0,500;1,500&display=swap"><style>:root{
+  --navy:#0B1F44; --abyss:#081733; --deep:#0066A8; --blue:#0288D1; --cyan:#00C2E7; --coral:#FF8B61;
+  --paper:#F5F8FC; --white:#FFFFFF; --ink:#0B1F44; --ink-2:#47597A; --mist:#C0CEE4;
+  --line-d:rgba(0,194,231,.18); --line-l:rgba(11,31,68,.12);
+  --f-display:'Lexend','Segoe UI',system-ui,sans-serif;
+  --f-body:'Manrope',system-ui,-apple-system,sans-serif;
+  --f-mono:'JetBrains Mono',ui-monospace,Menlo,monospace;
+  --gutter:clamp(16px,5vw,72px);
+  --seam:clamp(110px,17vh,210px);
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--navy);color:var(--paper);font-family:var(--f-body);font-size:16px;line-height:1.6;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+h1,h2,h3{font-family:var(--f-display);text-wrap:balance;margin:0;letter-spacing:-.02em}
+p{margin:0}
+:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
+::selection{background:var(--cyan);color:var(--navy)}
+.wrap{max-width:1320px;margin-inline:auto;padding-inline:var(--gutter)}
+.eyebrow{font-family:var(--f-mono);font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;display:inline-flex;align-items:center;gap:.7em;color:var(--cyan)}
+.light .eyebrow{color:var(--deep)}
+.eyebrow::before{content:"";width:11px;height:12px;background:currentColor;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+
+
+body{background:var(--paper);color:var(--ink)}
+header,footer{background:var(--abyss);color:white}
+header div,footer div{display:flex;align-items:center;justify-content:space-between;min-height:82px;gap:15px}
+header img{display:block;width:clamp(128px,20vw,162px)}
+header a,footer a{font:500 14px var(--f-display);text-decoration:none}
+header a:hover,footer a:hover{color:var(--cyan)}
+main{padding-block:54px 80px}
+.story{max-width:860px;margin:auto}
+.story h1{font-size:clamp(2rem,4.6vw,3.6rem);line-height:1.1;margin:18px 0}
+.story h2,.related{font-size:clamp(1.4rem,3vw,1.9rem);line-height:1.22;margin:40px 0 16px}
+.story img{width:100%;height:auto;border-radius:20px;margin:28px 0 12px}
+.story p,.story li,.intro{font-size:clamp(1.05rem,1.6vw,1.18rem);line-height:1.78;color:#293d5c;margin:0 0 1em;overflow-wrap:anywhere}
+.story :is(p,h2,ul,ol){max-width:69ch;margin-inline:auto}
+.story h2{max-width:none}
+.story a{color:var(--deep);text-underline-offset:4px}
+.story small{color:var(--ink-2)}
+.story :is(ul,ol){padding-left:24px}
+.story li{margin-bottom:.65em}
+.story code{background:#e2ebf7;padding:2px 5px}
+.intro{max-width:65ch;margin-bottom:35px}
+footer div{flex-wrap:wrap;padding-block:20px}
+</style><link rel="stylesheet" href="/assets/blog/blog.css"><script defer src="/assets/blog/blog.js"></script>
+ <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","url":"https://www.tinano.com.br/blog/permissoes-extensoes-chrome","name":"Permissões de extensões no Chrome: como limitar o acesso | Tinano","description":"Entenda o acesso ao clicar, por site ou em todas as páginas. Aprenda a revisar permissões de extensões para navegadores com exemplos práticos.","image":"https://www.tinano.com.br/assets/blog/permissoes.webp","publisher":{"@type":"Organization","name":"Tinano","url":"https://www.tinano.com.br"},"headline":"Permissões de extensões no Chrome: como limitar o acesso","author":{"@type":"Organization","name":"Tinano","url":"https://www.tinano.com.br"},"datePublished":"2026-12-16","mainEntityOfPage":"https://www.tinano.com.br/blog/permissoes-extensoes-chrome"}</script></head>
+ <body class="light"><header><div class="wrap"><a href="/"><img src="/assets/tinano-header-logo.png" alt="Tinano — Início"></a><a href="/blog">← Todos os artigos</a></div></header>
+ <main class="wrap"><article class="story"><a class="eyebrow" href="/blog">Blog Tinano</a>　/　Privacidade
+ <h1>Permissões de extensões no Chrome: como limitar o acesso</h1><small>Equipe Tinano · <time datetime="2026-12-16">16 de dezembro de 2026</time></small>
+ <img src="/assets/blog/permissoes.webp" width="1440" height="810" alt="Cadeado sobre teclado com configurações de extensões ao fundo">
+ <p>Uma extensão que revisa textos precisa ler o conteúdo que você quer corrigir. Mas ela também precisa funcionar no seu e-mail pessoal e no sistema financeiro da empresa? A resposta depende de onde você pretende usá-la.</p>
+<h2>Compare três formas de acesso</h2>
+<p>No Chrome, algumas extensões permitem ajustar em quais páginas elas podem ler ou modificar dados. As opções disponíveis dependem das permissões solicitadas pela ferramenta.</p>
+<ul><li><strong>Ao clicar.</strong> É uma boa primeira experiência para uma análise pontual, como conferir o título de uma página ao abrir um painel de SEO.</li><li><strong>Em sites específicos.</strong> Faz sentido quando você trabalha sempre no mesmo domínio, como o editor de um blog.</li><li><strong>Em todos os sites.</strong> Permite atuação ampla nos endereços compatíveis. Avalie se a função realmente precisa acompanhar a navegação de forma contínua.</li></ul>
+<h2>Como ajustar o acesso no computador</h2>
+<p>Abra <code>chrome://extensions</code>, localize a ferramenta e selecione Detalhes. Procure a área de acesso a sites. Se houver uma opção por endereço, adicione apenas o domínio em que você pretende usar a extensão. Salve o trabalho em andamento antes de atualizar as abas.</p>
+<p>Faça um teste com duas páginas públicas. No domínio permitido, confirme que a função desejada continua disponível. Em outro endereço, consulte o menu da extensão e confira o acesso indicado pelo navegador.</p>
+<h2>O que essa configuração não responde?</h2>
+<p>Limitar sites não explica onde o fornecedor guarda dados já coletados. Confira a política de privacidade, procure informações sobre envio para servidores e veja como apagar registros. Uma ferramenta de gravação, por exemplo, pode salvar arquivos exportados fora do navegador.</p>
+<p>Se você deixou de usar uma extensão, desative-a e confira se ainda precisa de algum dado salvo. Exporte o que for necessário antes de removê-la. Em um equipamento gerenciado, consulte a equipe responsável se os controles estiverem bloqueados.</p>
+ <h2>Referências</h2><ul><li><a href="https://support.google.com/chrome/answer/2664769?hl=pt-BR">Ajuda do Chrome — acesso das extensões a sites</a></li></ul></article>
+ <h2 class="related">Continue lendo</h2><div class="j-grid">
+ <article class="j-item"><a class="j-card" href="/blog/extensoes-seo-google-chrome">
+ <img src="/assets/blog/seo.webp" width="1440" height="810" loading="lazy" alt="Profissional revisando uma página de arquitetura no Chrome">
+ <div class="j-body"><small>SEO</small><h3>Extensões de SEO para Chrome: o que verificar em uma página</h3><span>Ler artigo　→</span></div>
+ </a></article>
+ <article class="j-item"><a class="j-card" href="/blog/como-instalar-extensoes-google-chrome">
+ <img src="/assets/blog/instalar.webp" width="1440" height="810" loading="lazy" alt="Notebook com catálogo de extensões para navegador">
+ <div class="j-body"><small>Google Chrome</small><h3>Como instalar e fixar extensões no Google Chrome</h3><span>Ler artigo　→</span></div>
+ </a></article>
+ <article class="j-item"><a class="j-card" href="/blog/chrome-lento-extensoes-memoria-ram">
+ <img src="/assets/blog/memoria.webp" width="1440" height="810" loading="lazy" alt="Notebook com muitas abas abertas e uma floresta na tela">
+ <div class="j-body"><small>Desempenho</small><h3>Chrome lento com muitas abas? Como testar o uso de memória</h3><span>Ler artigo　→</span></div>
+ </a></article></div></main><footer><div class="wrap"><a href="/">Tinano</a><a href="/#contato">Fale com a gente ↗</a></div></footer></body></html>

@@ -1,0 +1,142 @@
+[
+  [
+    "seo",
+    "extensoes-seo-google-chrome",
+    "SEO",
+    "Extensões de SEO para Chrome: o que verificar em uma página",
+    "Aprenda a revisar título, descrição e conteúdo com uma extensão de SEO para Google Chrome. Veja um exemplo de página de serviço local.",
+    "Profissional revisando uma página de arquitetura no Chrome",
+    [
+      "Você abre o site de uma clínica e lê “Fisioterapia em Maringá”. Na aba do navegador aparece apenas “Início”. Qual dos dois títulos uma pessoa vai encontrar na pesquisa? Uma extensão de SEO ajuda a detectar a diferença. Para decidir o que mudar, vale olhar também para a intenção de quem pesquisa.",
+      "## Comece por uma página e uma pergunta",
+      "Imagine alguém que procura fisioterapia esportiva em Maringá. Abra a página do serviço, em vez da página inicial. Escolha uma extensão que exiba o título HTML, a metadescrição e os cabeçalhos. Se a ferramenta permitir, limite o acesso ao clique. Abra o painel e anote esses três itens ao lado do endereço analisado.",
+      "## Compare o título da aba com o título visível",
+      "O elemento <code>&lt;title&gt;</code> identifica a página na aba. O título principal, normalmente um H1, apresenta o assunto a quem chegou. Eles podem ter redações diferentes. O problema começa quando apontam para serviços distintos ou quando todas as páginas usam o mesmo nome.",
+      "Para a clínica fictícia, experimente “Fisioterapia esportiva em Maringá | Clínica Exemplo” no título HTML e “Fisioterapia esportiva” no H1. Confira se a cidade aparece naturalmente nas informações de atendimento. O Google pode usar outras partes da página para compor o título do resultado.",
+      "## Escreva uma descrição que responda à próxima dúvida",
+      "“Conheça nossos serviços” caberia em qualquer site. Uma alternativa mais informativa seria “Veja como funciona a avaliação de lesões esportivas, onde fica a clínica em Maringá e como marcar uma consulta”. Só inclua informações que a página realmente oferece.",
+      "O texto exibido na busca pode mudar conforme a consulta. Use a prévia da extensão como referência visual. Uma barra verde de comprimento não garante que o Google mostrará aquele trecho.",
+      "## Como conferir a alteração",
+      "Publique a revisão, recarregue a página e abra a extensão novamente. Verifique se o título antigo desapareceu e se os subtítulos ajudam a encontrar avaliação, endereço e agendamento. Registre a data e acompanhe as consultas e os cliques dessa URL no Search Console. Compare períodos semelhantes antes de atribuir uma mudança de tráfego ao novo título."
+    ],
+    [
+      [
+        "Google Search Central — títulos nos resultados",
+        "https://developers.google.com/search/docs/appearance/title-link?hl=pt-br"
+      ],
+      [
+        "Google Search Central — descrições e snippets",
+        "https://developers.google.com/search/docs/appearance/snippet?hl=pt-br"
+      ]
+    ]
+  ],
+  [
+    "instalar",
+    "como-instalar-extensoes-google-chrome",
+    "Google Chrome",
+    "Como instalar e fixar extensões no Google Chrome",
+    "Veja como escolher uma extensão na Chrome Web Store, instalar no computador, fixar o ícone e resolver os problemas mais comuns.",
+    "Notebook com catálogo de extensões para navegador",
+    [
+      "Você instalou uma extensão no Chrome, fechou a loja e agora não encontra o ícone? Antes de instalar outra cópia, abra o menu de extensões ao lado da barra de endereço. É ali que o Chrome reúne as ferramentas do perfil em uso.",
+      "## Escolha o perfil antes de instalar",
+      "Se você alterna entre contas pessoais e de trabalho, confira a foto de perfil no canto superior do Chrome. Uma extensão instalada no perfil pessoal pode ficar ausente na janela da empresa. Use uma janela comum no computador. O modo visitante e as janelas anônimas não permitem novas instalações.",
+      "## Passo a passo pela Chrome Web Store",
+      "<ol><li>Abra a <a href=\"https://chromewebstore.google.com/\">Chrome Web Store</a> e pesquise o nome da ferramenta.</li><li>Compare o nome do desenvolvedor e o site de suporte com os dados divulgados pelo fornecedor. Ícones parecidos podem identificar produtos diferentes.</li><li>Selecione <strong>Usar no Chrome</strong>. Leia os acessos pedidos e confirme em <strong>Adicionar extensão</strong> se fizerem sentido para a tarefa.</li><li>Abra o menu com o ícone de quebra-cabeça. Clique no alfinete ao lado do nome para manter o atalho na barra.</li></ol>",
+      "## Teste em uma página comum",
+      "Para experimentar uma ferramenta de leitura, abra um artigo público e clique no novo ícone. Páginas internas do navegador e a própria loja podem limitar a atuação das extensões. Se a página já estava aberta durante a instalação, recarregue-a depois de salvar o que estiver fazendo.",
+      "## E se o botão não aparecer?",
+      "Digite <code>chrome://extensions</code> na barra de endereços. Procure o nome e veja se a extensão está ativa. Desafixar o ícone só esconde o atalho. Para interromper a execução, desative a ferramenta nessa tela. Para desinstalar, selecione Remover e confirme.",
+      "Se o computador for gerenciado por uma escola ou empresa, a instalação pode depender do administrador. Envie o endereço da ficha da extensão e explique para qual tarefa você precisa dela."
+    ],
+    [
+      [
+        "Ajuda do Chrome — instalação e gerenciamento",
+        "https://support.google.com/chrome/answer/2664769?hl=pt-BR"
+      ]
+    ]
+  ],
+  [
+    "memoria",
+    "chrome-lento-extensoes-memoria-ram",
+    "Desempenho",
+    "Chrome lento com muitas abas? Como testar o uso de memória",
+    "Compare a Economia de memória do Chrome com a pausa seletiva de abas e descubra quando faz sentido usar uma extensão como o Respiro RAM.",
+    "Notebook com muitas abas abertas e uma floresta na tela",
+    [
+      "Imagine uma manhã com o painel de vendas, três planilhas, o e-mail e quinze páginas de pesquisa abertos. Ao trocar de aba, tudo demora. Instalar um gerenciador de abas de imediato torna mais difícil saber o que ajudou. Faça primeiro uma comparação simples.",
+      "## Crie uma referência para o teste",
+      "Salve seus documentos. Escolha uma tarefa que costuma travar, como alternar entre o painel de vendas e uma planilha. Anote quantas abas estão abertas, se existe alguma chamada em andamento e quanto tempo a planilha leva para voltar a responder.",
+      "No Windows, abra o Gerenciador de Tarefas do sistema e observe a memória disponível. Veja também se o processador está muito ocupado. Uma chamada de vídeo ou uma fórmula pesada pode explicar a lentidão mesmo quando sobra memória.",
+      "## Experimente a Economia de memória do Chrome",
+      "No computador, abra Configurações e procure Desempenho. Ative a Economia de memória. O Chrome pode desativar abas sem uso e recarregá-las quando você voltar. Se um painel precisa continuar atualizado, inclua o endereço entre os sites que devem permanecer ativos.",
+      "Repita a mesma tarefa depois de deixar as páginas de pesquisa em segundo plano. Registre tanto a resposta da planilha quanto o tempo para reabrir uma página de consulta. Liberar memória pode ter como custo uma espera maior ao retornar.",
+      "## Quando usar uma extensão para pausar abas?",
+      "Uma equipe pode preferir indicar exatamente quais sites entram na pausa automática. O Respiro RAM, da Tinano, acompanha a memória disponível e considera abas inativas de sites autorizados. Para um teste inicial, escolha páginas de referência que possam ser recarregadas sem prejuízo.",
+      "Mantenha fora do teste formulários em andamento e sistemas que dependem de atualização contínua. Compare uma configuração por vez. Se o recurso nativo já resolveu a demora, você pode manter a configuração mais simples."
+    ],
+    [
+      [
+        "Ajuda do Chrome — configurações de desempenho",
+        "https://support.google.com/chrome/answer/12929150?hl=pt-BR"
+      ],
+      [
+        "Tinano — funcionamento e privacidade do Respiro RAM",
+        "/privacidade/respiro-ram"
+      ]
+    ]
+  ],
+  [
+    "tutorial",
+    "extensao-gravar-tutorial-navegador",
+    "Produtividade",
+    "Como gravar um tutorial no navegador com uma extensão",
+    "Crie um guia visual com o Tinano Guia, desde a preparação de uma conta de teste até a revisão das capturas antes de compartilhar.",
+    "Profissional apresentando uma sequência de capturas de tela",
+    [
+      "Quando uma pessoa nova pergunta como exportar um relatório, é tentador gravar a tela inteira durante cinco minutos. Para quem vai repetir a tarefa toda sexta-feira, três imagens com instruções claras podem ser mais úteis. Veja como escolher o formato e produzir o guia.",
+      "## Defina onde o tutorial começa e termina",
+      "Neste exemplo, a pessoa já entrou no sistema. Ela precisa escolher o mês, gerar o relatório e salvar um PDF. Dê ao guia um nome que descreva esse resultado, como “Exportar o relatório mensal em PDF”. Deixe a recuperação de senha para outro material.",
+      "## Prepare uma aba de demonstração",
+      "Use uma conta de teste com dados fictícios. Feche conversas e confira se nomes, números de documentos ou valores reais aparecem no painel. Uma captura pode incluir informações além do botão que você pretende destacar.",
+      "O Tinano Guia registra a área visível da aba selecionada em imagens ou vídeo. A extensão não grava o áudio da aba, o microfone ou a câmera. Escreva as instruções necessárias para que o leitor consiga acompanhar sem narração.",
+      "## Transforme os cliques em instruções",
+      "<ol><li><strong>Selecione o período.</strong> Mostre onde escolher o mês de referência e como confirmar o ano.</li><li><strong>Gere o relatório.</strong> Indique o botão e o sinal de que os dados terminaram de carregar.</li><li><strong>Exporte o PDF.</strong> Mostre a opção de formato e explique como conferir o período no arquivo salvo.</li></ol>",
+      "Use imagens quando cada etapa termina em uma tela estável. Prefira vídeo se a dificuldade for acompanhar um movimento, como arrastar as colunas de uma tabela.",
+      "## Faça um teste sem dar dicas",
+      "Peça a um colega para seguir o material sozinho. Se ele parar no filtro, acrescente uma imagem do menu aberto. Revise cada captura e o arquivo exportado antes de compartilhar. Se um dado confidencial ficou visível, refaça a etapa com dados fictícios."
+    ],
+    [
+      [
+        "Tinano — captura e armazenamento no Tinano Guia",
+        "/privacidade/tinano-guia"
+      ]
+    ]
+  ],
+  [
+    "permissoes",
+    "permissoes-extensoes-chrome",
+    "Privacidade",
+    "Permissões de extensões no Chrome: como limitar o acesso",
+    "Entenda o acesso ao clicar, por site ou em todas as páginas. Aprenda a revisar permissões de extensões para navegadores com exemplos práticos.",
+    "Cadeado sobre teclado com configurações de extensões ao fundo",
+    [
+      "Uma extensão que revisa textos precisa ler o conteúdo que você quer corrigir. Mas ela também precisa funcionar no seu e-mail pessoal e no sistema financeiro da empresa? A resposta depende de onde você pretende usá-la.",
+      "## Compare três formas de acesso",
+      "No Chrome, algumas extensões permitem ajustar em quais páginas elas podem ler ou modificar dados. As opções disponíveis dependem das permissões solicitadas pela ferramenta.",
+      "<ul><li><strong>Ao clicar.</strong> É uma boa primeira experiência para uma análise pontual, como conferir o título de uma página ao abrir um painel de SEO.</li><li><strong>Em sites específicos.</strong> Faz sentido quando você trabalha sempre no mesmo domínio, como o editor de um blog.</li><li><strong>Em todos os sites.</strong> Permite atuação ampla nos endereços compatíveis. Avalie se a função realmente precisa acompanhar a navegação de forma contínua.</li></ul>",
+      "## Como ajustar o acesso no computador",
+      "Abra <code>chrome://extensions</code>, localize a ferramenta e selecione Detalhes. Procure a área de acesso a sites. Se houver uma opção por endereço, adicione apenas o domínio em que você pretende usar a extensão. Salve o trabalho em andamento antes de atualizar as abas.",
+      "Faça um teste com duas páginas públicas. No domínio permitido, confirme que a função desejada continua disponível. Em outro endereço, consulte o menu da extensão e confira o acesso indicado pelo navegador.",
+      "## O que essa configuração não responde?",
+      "Limitar sites não explica onde o fornecedor guarda dados já coletados. Confira a política de privacidade, procure informações sobre envio para servidores e veja como apagar registros. Uma ferramenta de gravação, por exemplo, pode salvar arquivos exportados fora do navegador.",
+      "Se você deixou de usar uma extensão, desative-a e confira se ainda precisa de algum dado salvo. Exporte o que for necessário antes de removê-la. Em um equipamento gerenciado, consulte a equipe responsável se os controles estiverem bloqueados."
+    ],
+    [
+      [
+        "Ajuda do Chrome — acesso das extensões a sites",
+        "https://support.google.com/chrome/answer/2664769?hl=pt-BR"
+      ]
+    ]
+  ]
+]

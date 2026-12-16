@@ -1,0 +1,80 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+ <title>Como gravar um tutorial no navegador com uma extensão | Tinano</title><meta name="description" content="Crie um guia visual com o Tinano Guia, desde a preparação de uma conta de teste até a revisão das capturas antes de compartilhar."><link rel="canonical" href="https://www.tinano.com.br/blog/extensao-gravar-tutorial-navegador">
+ <meta property="og:title" content="Como gravar um tutorial no navegador com uma extensão | Tinano"><meta property="og:description" content="Crie um guia visual com o Tinano Guia, desde a preparação de uma conta de teste até a revisão das capturas antes de compartilhar."><meta property="og:image" content="https://www.tinano.com.br/assets/blog/tutorial.webp"><meta property="og:url" content="https://www.tinano.com.br/blog/extensao-gravar-tutorial-navegador"><meta property="og:type" content="article">
+ <link rel="icon" href="/favicon.svg"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Cormorant+Garamond:ital,wght@0,500;1,500&display=swap"><style>:root{
+  --navy:#0B1F44; --abyss:#081733; --deep:#0066A8; --blue:#0288D1; --cyan:#00C2E7; --coral:#FF8B61;
+  --paper:#F5F8FC; --white:#FFFFFF; --ink:#0B1F44; --ink-2:#47597A; --mist:#C0CEE4;
+  --line-d:rgba(0,194,231,.18); --line-l:rgba(11,31,68,.12);
+  --f-display:'Lexend','Segoe UI',system-ui,sans-serif;
+  --f-body:'Manrope',system-ui,-apple-system,sans-serif;
+  --f-mono:'JetBrains Mono',ui-monospace,Menlo,monospace;
+  --gutter:clamp(16px,5vw,72px);
+  --seam:clamp(110px,17vh,210px);
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--navy);color:var(--paper);font-family:var(--f-body);font-size:16px;line-height:1.6;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+h1,h2,h3{font-family:var(--f-display);text-wrap:balance;margin:0;letter-spacing:-.02em}
+p{margin:0}
+:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
+::selection{background:var(--cyan);color:var(--navy)}
+.wrap{max-width:1320px;margin-inline:auto;padding-inline:var(--gutter)}
+.eyebrow{font-family:var(--f-mono);font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;display:inline-flex;align-items:center;gap:.7em;color:var(--cyan)}
+.light .eyebrow{color:var(--deep)}
+.eyebrow::before{content:"";width:11px;height:12px;background:currentColor;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+
+
+body{background:var(--paper);color:var(--ink)}
+header,footer{background:var(--abyss);color:white}
+header div,footer div{display:flex;align-items:center;justify-content:space-between;min-height:82px;gap:15px}
+header img{display:block;width:clamp(128px,20vw,162px)}
+header a,footer a{font:500 14px var(--f-display);text-decoration:none}
+header a:hover,footer a:hover{color:var(--cyan)}
+main{padding-block:54px 80px}
+.story{max-width:860px;margin:auto}
+.story h1{font-size:clamp(2rem,4.6vw,3.6rem);line-height:1.1;margin:18px 0}
+.story h2,.related{font-size:clamp(1.4rem,3vw,1.9rem);line-height:1.22;margin:40px 0 16px}
+.story img{width:100%;height:auto;border-radius:20px;margin:28px 0 12px}
+.story p,.story li,.intro{font-size:clamp(1.05rem,1.6vw,1.18rem);line-height:1.78;color:#293d5c;margin:0 0 1em;overflow-wrap:anywhere}
+.story :is(p,h2,ul,ol){max-width:69ch;margin-inline:auto}
+.story h2{max-width:none}
+.story a{color:var(--deep);text-underline-offset:4px}
+.story small{color:var(--ink-2)}
+.story :is(ul,ol){padding-left:24px}
+.story li{margin-bottom:.65em}
+.story code{background:#e2ebf7;padding:2px 5px}
+.intro{max-width:65ch;margin-bottom:35px}
+footer div{flex-wrap:wrap;padding-block:20px}
+</style><link rel="stylesheet" href="/assets/blog/blog.css"><script defer src="/assets/blog/blog.js"></script>
+ <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","url":"https://www.tinano.com.br/blog/extensao-gravar-tutorial-navegador","name":"Como gravar um tutorial no navegador com uma extensão | Tinano","description":"Crie um guia visual com o Tinano Guia, desde a preparação de uma conta de teste até a revisão das capturas antes de compartilhar.","image":"https://www.tinano.com.br/assets/blog/tutorial.webp","publisher":{"@type":"Organization","name":"Tinano","url":"https://www.tinano.com.br"},"headline":"Como gravar um tutorial no navegador com uma extensão","author":{"@type":"Organization","name":"Tinano","url":"https://www.tinano.com.br"},"datePublished":"2026-12-16","mainEntityOfPage":"https://www.tinano.com.br/blog/extensao-gravar-tutorial-navegador"}</script></head>
+ <body class="light"><header><div class="wrap"><a href="/"><img src="/assets/tinano-header-logo.png" alt="Tinano — Início"></a><a href="/blog">← Todos os artigos</a></div></header>
+ <main class="wrap"><article class="story"><a class="eyebrow" href="/blog">Blog Tinano</a>　/　Produtividade
+ <h1>Como gravar um tutorial no navegador com uma extensão</h1><small>Equipe Tinano · <time datetime="2026-12-16">16 de dezembro de 2026</time></small>
+ <img src="/assets/blog/tutorial.webp" width="1440" height="810" alt="Profissional apresentando uma sequência de capturas de tela">
+ <p>Quando uma pessoa nova pergunta como exportar um relatório, é tentador gravar a tela inteira durante cinco minutos. Para quem vai repetir a tarefa toda sexta-feira, três imagens com instruções claras podem ser mais úteis. Veja como escolher o formato e produzir o guia.</p>
+<h2>Defina onde o tutorial começa e termina</h2>
+<p>Neste exemplo, a pessoa já entrou no sistema. Ela precisa escolher o mês, gerar o relatório e salvar um PDF. Dê ao guia um nome que descreva esse resultado, como “Exportar o relatório mensal em PDF”. Deixe a recuperação de senha para outro material.</p>
+<h2>Prepare uma aba de demonstração</h2>
+<p>Use uma conta de teste com dados fictícios. Feche conversas e confira se nomes, números de documentos ou valores reais aparecem no painel. Uma captura pode incluir informações além do botão que você pretende destacar.</p>
+<p>O Tinano Guia registra a área visível da aba selecionada em imagens ou vídeo. A extensão não grava o áudio da aba, o microfone ou a câmera. Escreva as instruções necessárias para que o leitor consiga acompanhar sem narração.</p>
+<h2>Transforme os cliques em instruções</h2>
+<ol><li><strong>Selecione o período.</strong> Mostre onde escolher o mês de referência e como confirmar o ano.</li><li><strong>Gere o relatório.</strong> Indique o botão e o sinal de que os dados terminaram de carregar.</li><li><strong>Exporte o PDF.</strong> Mostre a opção de formato e explique como conferir o período no arquivo salvo.</li></ol>
+<p>Use imagens quando cada etapa termina em uma tela estável. Prefira vídeo se a dificuldade for acompanhar um movimento, como arrastar as colunas de uma tabela.</p>
+<h2>Faça um teste sem dar dicas</h2>
+<p>Peça a um colega para seguir o material sozinho. Se ele parar no filtro, acrescente uma imagem do menu aberto. Revise cada captura e o arquivo exportado antes de compartilhar. Se um dado confidencial ficou visível, refaça a etapa com dados fictícios.</p>
+ <h2>Referências</h2><ul><li><a href="/privacidade/tinano-guia">Tinano — captura e armazenamento no Tinano Guia</a></li></ul></article>
+ <h2 class="related">Continue lendo</h2><div class="j-grid">
+ <article class="j-item"><a class="j-card" href="/blog/permissoes-extensoes-chrome">
+ <img src="/assets/blog/permissoes.webp" width="1440" height="810" loading="lazy" alt="Cadeado sobre teclado com configurações de extensões ao fundo">
+ <div class="j-body"><small>Privacidade</small><h3>Permissões de extensões no Chrome: como limitar o acesso</h3><span>Ler artigo　→</span></div>
+ </a></article>
+ <article class="j-item"><a class="j-card" href="/blog/extensoes-seo-google-chrome">
+ <img src="/assets/blog/seo.webp" width="1440" height="810" loading="lazy" alt="Profissional revisando uma página de arquitetura no Chrome">
+ <div class="j-body"><small>SEO</small><h3>Extensões de SEO para Chrome: o que verificar em uma página</h3><span>Ler artigo　→</span></div>
+ </a></article>
+ <article class="j-item"><a class="j-card" href="/blog/como-instalar-extensoes-google-chrome">
+ <img src="/assets/blog/instalar.webp" width="1440" height="810" loading="lazy" alt="Notebook com catálogo de extensões para navegador">
+ <div class="j-body"><small>Google Chrome</small><h3>Como instalar e fixar extensões no Google Chrome</h3><span>Ler artigo　→</span></div>
+ </a></article></div></main><footer><div class="wrap"><a href="/">Tinano</a><a href="/#contato">Fale com a gente ↗</a></div></footer></body></html>
