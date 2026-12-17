@@ -1,12 +1,12 @@
 const fs=require('node:fs'), posts=require('./articles.json');
-const root='https://www.tinano.com.br', date='2026-12-16';
-const url=p=>'/blog/'+p[1], image=p=>'/assets/blog/'+p[0]+'.webp';
+const root='https://www.tinano.com.br', defaultDate='2026-12-16';
+const url=p=>'/blog/'+p[1], image=p=>'/assets/blog/'+p[0]+(p[8]?'.png':'.webp');
 const resources='<link rel="stylesheet" href="/assets/blog/blog.css"><script defer src="/assets/blog/blog.js"></script>';
 const home=fs.readFileSync('index.html','utf8');
 function cards(list,tag='h2'){
  return '<div class="j-grid">'+list.map(p=>`
  <article class="j-item"><a class="j-card" href="${url(p)}">
- <img src="${image(p)}" width="1440" height="810" loading="lazy" alt="${p[5]}">
+ <img src="${image(p)}" width="${p[8]?1280:1440}" height="${p[8]?800:810}" loading="lazy" alt="${p[5]}">
  <div class="j-body"><small>${p[2]}</small><${tag}>${p[3]}</${tag}><span>Ler artigo　→</span></div>
  </a></article>`).join('')+'</div>';
 }
@@ -40,6 +40,9 @@ main{padding-block:54px 80px}
 .story :is(p,h2,ul,ol){max-width:69ch;margin-inline:auto}
 .story h2{max-width:none}
 .story a{color:var(--deep);text-underline-offset:4px}
+.install{display:flex;align-items:center;flex-wrap:wrap;gap:12px 20px;margin:14px 0 30px}
+.story .install a{background:#0b1f44;color:white;padding:14px 20px;border-radius:24px;font:500 1rem var(--f-display);text-decoration:none}
+.story .install a:hover{background:#0066a8}
 .story small{color:var(--ink-2)}
 .story :is(ul,ol){padding-left:24px}
 .story li{margin-bottom:.65em}
@@ -48,16 +51,18 @@ main{padding-block:54px 80px}
 footer div{flex-wrap:wrap;padding-block:20px}
 `;
 function page(p){
+ const product=p?.[8],date=product?.date||defaultDate;
+ const install=product?`<div class="install"><a href="${product.store}">Adicionar ${product.name} ao Chrome ↗</a><small>Abre a Chrome Web Store</small></div>`:'';
  const path=p?url(p):'/blog',title=p?p[3]+' | Tinano':'Blog Tinano | Extensões para navegadores e Google Chrome';
  const desc=p?p[4]:'Guias práticos para escolher e usar extensões do Chrome, revisar SEO, gerenciar abas, gravar tutoriais e configurar permissões.';
  const photo=root+image(p||posts[0]);
  const schema={'@context':'https://schema.org','@type':p?'BlogPosting':'Blog',url:root+path,name:title,description:desc,image:photo, publisher:{'@type':'Organization',name:'Tinano',url:root}};
  if(p)Object.assign(schema,{headline:p[3],author:schema.publisher,datePublished:date,mainEntityOfPage:root+path});
  const content=p?`<article class="story"><a class="eyebrow" href="/blog">Blog Tinano</a>　/　${p[2]}
- <h1>${p[3]}</h1><small>Equipe Tinano · <time datetime="${date}">16 de dezembro de 2026</time></small>
- <img src="${image(p)}" width="1440" height="810" alt="${p[5]}">
- ${p[6].map(x=>x.startsWith('## ')?'<h2>'+x.slice(3)+'</h2>':x.startsWith('<')?x:'<p>'+x+'</p>').join('\n')}
- <h2>Referências</h2><ul>${p[7].map(([label,href])=>'<li><a href="'+href+'">'+label+'</a></li>').join('')}</ul></article>
+ <h1>${p[3]}</h1><small>Equipe Tinano · <time datetime="${date}">${new Date(date+'T12:00:00Z').toLocaleDateString('pt-BR',{dateStyle:'long'})}</time></small>
+ <img src="${image(p)}" width="${p[8]?1280:1440}" height="${p[8]?800:810}" alt="${p[5]}">
+ ${install}${p[6].map(x=>x.startsWith('## ')?'<h2>'+x.slice(3)+'</h2>':x.startsWith('<')?x:'<p>'+x+'</p>').join('\n')}
+ ${install}<h2>Referências</h2><ul>${p[7].map(([label,href])=>'<li><a href="'+href+'">'+label+'</a></li>').join('')}</ul></article>
  <h2 class="related">Continue lendo</h2>${cards([...posts.slice(posts.indexOf(p)+1),...posts].slice(0,3),'h3')}`:
  `<div class="j-top"><div><span class="eyebrow">Tecnologia na prática</span><h1>Blog Tinano<b>.</b></h1></div></div>
  <p class="intro">Extensões para navegadores e Google Chrome. Aprenda a revisar o SEO do seu site, organizar abas e criar tutoriais para sua equipe.</p>${cards(posts)}`;

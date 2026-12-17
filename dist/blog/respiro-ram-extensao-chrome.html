@@ -1,0 +1,83 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+ <title>Respiro RAM: escolha quando o Chrome deve pausar abas | Tinano</title><meta name="description" content="Conheça o Respiro RAM, extensão da Tinano para Google Chrome. Defina um limite de memória disponível e escolha quais sites podem ter abas pausadas."><link rel="canonical" href="https://www.tinano.com.br/blog/respiro-ram-extensao-chrome">
+ <meta property="og:title" content="Respiro RAM: escolha quando o Chrome deve pausar abas | Tinano"><meta property="og:description" content="Conheça o Respiro RAM, extensão da Tinano para Google Chrome. Defina um limite de memória disponível e escolha quais sites podem ter abas pausadas."><meta property="og:image" content="https://www.tinano.com.br/assets/blog/respiro-ram.png"><meta property="og:url" content="https://www.tinano.com.br/blog/respiro-ram-extensao-chrome"><meta property="og:type" content="article">
+ <link rel="icon" href="/favicon.svg"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Cormorant+Garamond:ital,wght@0,500;1,500&display=swap"><style>:root{
+  --navy:#0B1F44; --abyss:#081733; --deep:#0066A8; --blue:#0288D1; --cyan:#00C2E7; --coral:#FF8B61;
+  --paper:#F5F8FC; --white:#FFFFFF; --ink:#0B1F44; --ink-2:#47597A; --mist:#C0CEE4;
+  --line-d:rgba(0,194,231,.18); --line-l:rgba(11,31,68,.12);
+  --f-display:'Lexend','Segoe UI',system-ui,sans-serif;
+  --f-body:'Manrope',system-ui,-apple-system,sans-serif;
+  --f-mono:'JetBrains Mono',ui-monospace,Menlo,monospace;
+  --gutter:clamp(16px,5vw,72px);
+  --seam:clamp(110px,17vh,210px);
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--navy);color:var(--paper);font-family:var(--f-body);font-size:16px;line-height:1.6;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+h1,h2,h3{font-family:var(--f-display);text-wrap:balance;margin:0;letter-spacing:-.02em}
+p{margin:0}
+:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
+::selection{background:var(--cyan);color:var(--navy)}
+.wrap{max-width:1320px;margin-inline:auto;padding-inline:var(--gutter)}
+.eyebrow{font-family:var(--f-mono);font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;display:inline-flex;align-items:center;gap:.7em;color:var(--cyan)}
+.light .eyebrow{color:var(--deep)}
+.eyebrow::before{content:"";width:11px;height:12px;background:currentColor;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+
+
+body{background:var(--paper);color:var(--ink)}
+header,footer{background:var(--abyss);color:white}
+header div,footer div{display:flex;align-items:center;justify-content:space-between;min-height:82px;gap:15px}
+header img{display:block;width:clamp(128px,20vw,162px)}
+header a,footer a{font:500 14px var(--f-display);text-decoration:none}
+header a:hover,footer a:hover{color:var(--cyan)}
+main{padding-block:54px 80px}
+.story{max-width:860px;margin:auto}
+.story h1{font-size:clamp(2rem,4.6vw,3.6rem);line-height:1.1;margin:18px 0}
+.story h2,.related{font-size:clamp(1.4rem,3vw,1.9rem);line-height:1.22;margin:40px 0 16px}
+.story img{width:100%;height:auto;border-radius:20px;margin:28px 0 12px}
+.story p,.story li,.intro{font-size:clamp(1.05rem,1.6vw,1.18rem);line-height:1.78;color:#293d5c;margin:0 0 1em;overflow-wrap:anywhere}
+.story :is(p,h2,ul,ol){max-width:69ch;margin-inline:auto}
+.story h2{max-width:none}
+.story a{color:var(--deep);text-underline-offset:4px}
+.install{display:flex;align-items:center;flex-wrap:wrap;gap:12px 20px;margin:14px 0 30px}
+.story .install a{background:#0b1f44;color:white;padding:14px 20px;border-radius:24px;font:500 1rem var(--f-display);text-decoration:none}
+.story .install a:hover{background:#0066a8}
+.story small{color:var(--ink-2)}
+.story :is(ul,ol){padding-left:24px}
+.story li{margin-bottom:.65em}
+.story code{background:#e2ebf7;padding:2px 5px}
+.intro{max-width:65ch;margin-bottom:35px}
+footer div{flex-wrap:wrap;padding-block:20px}
+</style><link rel="stylesheet" href="/assets/blog/blog.css"><script defer src="/assets/blog/blog.js"></script>
+ <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","url":"https://www.tinano.com.br/blog/respiro-ram-extensao-chrome","name":"Respiro RAM: escolha quando o Chrome deve pausar abas | Tinano","description":"Conheça o Respiro RAM, extensão da Tinano para Google Chrome. Defina um limite de memória disponível e escolha quais sites podem ter abas pausadas.","image":"https://www.tinano.com.br/assets/blog/respiro-ram.png","publisher":{"@type":"Organization","name":"Tinano","url":"https://www.tinano.com.br"},"headline":"Respiro RAM: escolha quando o Chrome deve pausar abas","author":{"@type":"Organization","name":"Tinano","url":"https://www.tinano.com.br"},"datePublished":"2026-12-17","mainEntityOfPage":"https://www.tinano.com.br/blog/respiro-ram-extensao-chrome"}</script></head>
+ <body class="light"><header><div class="wrap"><a href="/"><img src="/assets/tinano-header-logo.png" alt="Tinano — Início"></a><a href="/blog">← Todos os artigos</a></div></header>
+ <main class="wrap"><article class="story"><a class="eyebrow" href="/blog">Blog Tinano</a>　/　Desempenho
+ <h1>Respiro RAM: escolha quando o Chrome deve pausar abas</h1><small>Equipe Tinano · <time datetime="2026-12-17">17 de dezembro de 2026</time></small>
+ <img src="/assets/blog/respiro-ram.png" width="1280" height="800" alt="Painel do Respiro RAM com economia automática ativada e limite de 18% de memória disponível">
+ <div class="install"><a href="https://chromewebstore.google.com/detail/respiro-ram/ceglojbjfcleiaaebmpgdpfgaaoiehak">Adicionar Respiro RAM ao Chrome ↗</a><small>Abre a Chrome Web Store</small></div><p>Seu navegador ficou lento bem na hora de alternar entre uma planilha e uma reunião? Antes de fechar todas as páginas da pesquisa que você passou a manhã fazendo, vale separar as abas que precisam continuar ativas daquelas que podem esperar.</p>
+<p>O <strong>Respiro RAM</strong> é uma extensão da Tinano para Google Chrome que acompanha a memória disponível no computador. Você escolhe quais sites podem entrar na pausa automática e em que momento a extensão deve agir.</p>
+<h2>O que significa o limite de 18% na imagem?</h2>
+<p>Na tela de exemplo, o computador tem 11,9 GB de memória RAM e apenas 0,7 GB livres. Isso equivale a cerca de 6% do total. Como a economia automática está configurada para agir abaixo de 18%, a extensão já pode procurar abas inativas nos sites autorizados.</p>
+<p>Os 18% representam o ponto em que a pausa pode começar. A quantidade de memória liberada depende das páginas abertas. Se nenhuma aba atender aos critérios, o contador pode continuar em zero, como na imagem.</p>
+<h2>Configure a primeira pausa</h2>
+<ol><li><strong>Escolha uma página de consulta.</strong> Abra um site que você costuma deixar em segundo plano, como um catálogo ou um artigo de referência.</li><li><strong>Autorize o site.</strong> Abra o Respiro RAM e selecione “Autorizar o site desta aba”. Confira o endereço na lista.</li><li><strong>Defina o limite.</strong> Ative “Economia automática” e escolha em “Agir abaixo de” o percentual de memória disponível que deseja usar.</li><li><strong>Acompanhe o resultado.</strong> Volte ao painel durante o trabalho e consulte “Abas pausadas pelo Respiro”. Para retirar um site da lista, use “Remover”.</li></ol>
+<h2>O que acontece quando você volta à aba?</h2>
+<p>A aba permanece na barra do Chrome e a página recarrega quando você volta. Para quem estuda com várias fontes abertas, isso permite manter as referências à vista sem precisar procurar os links de novo.</p>
+<p>Comece com páginas que possam ser recarregadas sem perder trabalho. Deixe de fora sistemas com formulários em andamento ou painéis que precisam receber atualizações contínuas. Se você voltar a uma página com muita frequência e a espera incomodar, retire o site da lista.</p>
+<p>Para comparar o desempenho antes e depois, siga nosso <a href="/blog/chrome-lento-extensoes-memoria-ram">roteiro de teste com várias abas abertas</a>.</p>
+ <div class="install"><a href="https://chromewebstore.google.com/detail/respiro-ram/ceglojbjfcleiaaebmpgdpfgaaoiehak">Adicionar Respiro RAM ao Chrome ↗</a><small>Abre a Chrome Web Store</small></div><h2>Referências</h2><ul><li><a href="/privacidade/respiro-ram">Como o Respiro RAM usa os dados das abas</a></li></ul></article>
+ <h2 class="related">Continue lendo</h2><div class="j-grid">
+ <article class="j-item"><a class="j-card" href="/blog/tinano-guia-extensao-criar-tutoriais">
+ <img src="/assets/blog/tinano-guia.png" width="1280" height="800" loading="lazy" alt="Apresentação do Tinano Guia com a segunda etapa de um manual de suporte e o botão Novo chamado destacado">
+ <div class="j-body"><small>Produtividade</small><h3>Tinano Guia: transforme seus cliques em tutoriais no Chrome</h3><span>Ler artigo　→</span></div>
+ </a></article>
+ <article class="j-item"><a class="j-card" href="/blog/extensoes-seo-google-chrome">
+ <img src="/assets/blog/seo.webp" width="1440" height="810" loading="lazy" alt="Profissional revisando uma página de arquitetura no Chrome">
+ <div class="j-body"><small>SEO</small><h3>Extensões de SEO para Chrome: o que verificar em uma página</h3><span>Ler artigo　→</span></div>
+ </a></article>
+ <article class="j-item"><a class="j-card" href="/blog/como-instalar-extensoes-google-chrome">
+ <img src="/assets/blog/instalar.webp" width="1440" height="810" loading="lazy" alt="Notebook com catálogo de extensões para navegador">
+ <div class="j-body"><small>Google Chrome</small><h3>Como instalar e fixar extensões no Google Chrome</h3><span>Ler artigo　→</span></div>
+ </a></article></div></main><footer><div class="wrap"><a href="/">Tinano</a><a href="/#contato">Fale com a gente ↗</a></div></footer></body></html>

@@ -1,5 +1,69 @@
 [
   [
+    "respiro-ram",
+    "respiro-ram-extensao-chrome",
+    "Desempenho",
+    "Respiro RAM: escolha quando o Chrome deve pausar abas",
+    "Conheça o Respiro RAM, extensão da Tinano para Google Chrome. Defina um limite de memória disponível e escolha quais sites podem ter abas pausadas.",
+    "Painel do Respiro RAM com economia automática ativada e limite de 18% de memória disponível",
+    [
+      "Seu navegador ficou lento bem na hora de alternar entre uma planilha e uma reunião? Antes de fechar todas as páginas da pesquisa que você passou a manhã fazendo, vale separar as abas que precisam continuar ativas daquelas que podem esperar.",
+      "O <strong>Respiro RAM</strong> é uma extensão da Tinano para Google Chrome que acompanha a memória disponível no computador. Você escolhe quais sites podem entrar na pausa automática e em que momento a extensão deve agir.",
+      "## O que significa o limite de 18% na imagem?",
+      "Na tela de exemplo, o computador tem 11,9 GB de memória RAM e apenas 0,7 GB livres. Isso equivale a cerca de 6% do total. Como a economia automática está configurada para agir abaixo de 18%, a extensão já pode procurar abas inativas nos sites autorizados.",
+      "Os 18% representam o ponto em que a pausa pode começar. A quantidade de memória liberada depende das páginas abertas. Se nenhuma aba atender aos critérios, o contador pode continuar em zero, como na imagem.",
+      "## Configure a primeira pausa",
+      "<ol><li><strong>Escolha uma página de consulta.</strong> Abra um site que você costuma deixar em segundo plano, como um catálogo ou um artigo de referência.</li><li><strong>Autorize o site.</strong> Abra o Respiro RAM e selecione “Autorizar o site desta aba”. Confira o endereço na lista.</li><li><strong>Defina o limite.</strong> Ative “Economia automática” e escolha em “Agir abaixo de” o percentual de memória disponível que deseja usar.</li><li><strong>Acompanhe o resultado.</strong> Volte ao painel durante o trabalho e consulte “Abas pausadas pelo Respiro”. Para retirar um site da lista, use “Remover”.</li></ol>",
+      "## O que acontece quando você volta à aba?",
+      "A aba permanece na barra do Chrome e a página recarrega quando você volta. Para quem estuda com várias fontes abertas, isso permite manter as referências à vista sem precisar procurar os links de novo.",
+      "Comece com páginas que possam ser recarregadas sem perder trabalho. Deixe de fora sistemas com formulários em andamento ou painéis que precisam receber atualizações contínuas. Se você voltar a uma página com muita frequência e a espera incomodar, retire o site da lista.",
+      "Para comparar o desempenho antes e depois, siga nosso <a href=\"/blog/chrome-lento-extensoes-memoria-ram\">roteiro de teste com várias abas abertas</a>."
+    ],
+    [
+      [
+        "Como o Respiro RAM usa os dados das abas",
+        "/privacidade/respiro-ram"
+      ]
+    ],
+    {
+      "date": "2026-12-17",
+      "name": "Respiro RAM",
+      "store": "https://chromewebstore.google.com/detail/respiro-ram/ceglojbjfcleiaaebmpgdpfgaaoiehak"
+    }
+  ],
+  [
+    "tinano-guia",
+    "tinano-guia-extensao-criar-tutoriais",
+    "Produtividade",
+    "Tinano Guia: transforme seus cliques em tutoriais no Chrome",
+    "Veja como criar tutoriais, manuais, apresentações e vídeos com o Tinano Guia. Acompanhe um exemplo de treinamento para equipes de suporte.",
+    "Apresentação do Tinano Guia com a segunda etapa de um manual de suporte e o botão Novo chamado destacado",
+    [
+      "“Onde eu clico para abrir um chamado?” Se a sua equipe responde a essa pergunta toda semana, vale registrar o caminho uma vez e deixar o passo a passo à disposição de quem precisar.",
+      "O <strong>Tinano Guia</strong> é uma extensão da Tinano para Google Chrome que registra ações no navegador. Enquanto você executa uma tarefa, pode capturar imagens das etapas ou gravar um vídeo do procedimento. Depois, use esse material para criar um manual ou conduzir uma apresentação.",
+      "## Um exemplo de treinamento em sete etapas",
+      "Na imagem, o manual de suporte está na etapa 2 de 7. A legenda pede que a pessoa clique em “Novo chamado” e a captura destaca o botão. Quem está aprendendo consegue comparar a instrução com a tela do sistema.",
+      "Para criar um treinamento parecido, escolha uma tarefa curta e defina o resultado esperado. Neste exemplo, a pessoa precisa abrir uma solicitação e encontrar o número do protocolo.",
+      "<ol><li><strong>Prepare uma demonstração.</strong> Entre com uma conta de teste e use dados fictícios. Comece na mesma página que o aluno verá após entrar no sistema.</li><li><strong>Registre a tarefa.</strong> Inicie a captura no Tinano Guia, abra “Meus chamados”, clique em “Novo chamado” e preencha o exemplo.</li><li><strong>Explique os pontos de decisão.</strong> Na legenda do campo de prioridade, indique quando escolher cada opção. É nessa hora que uma explicação faz mais diferença do que repetir o nome do botão.</li><li><strong>Mostre a confirmação.</strong> Termine com a tela do protocolo e indique onde acompanhar a resposta.</li></ol>",
+      "## Manual, apresentação ou vídeo?",
+      "Para uma equipe de suporte, um <strong>manual com imagens</strong> facilita a consulta a uma etapa específica. Em uma aula ao vivo, o professor pode usar a <strong>apresentação</strong> para avançar, voltar, ajustar a velocidade e exibir as legendas. Para demonstrar um movimento, como arrastar um item entre colunas, prefira o <strong>vídeo</strong>.",
+      "## Antes de enviar ao cliente",
+      "Revise as capturas e confira se há nomes, e-mails ou informações internas visíveis. Peça a alguém que nunca fez a tarefa para seguir o guia sem ajuda. Se a pessoa conseguir localizar o protocolo ao final, o material cumpriu seu objetivo.",
+      "Quer começar com outro exemplo? Veja <a href=\"/blog/extensao-gravar-tutorial-navegador\">como documentar a exportação de um relatório em PDF</a>."
+    ],
+    [
+      [
+        "Como o Tinano Guia captura e armazena seus materiais",
+        "/privacidade/tinano-guia"
+      ]
+    ],
+    {
+      "date": "2026-12-17",
+      "name": "Tinano Guia",
+      "store": "https://chromewebstore.google.com/detail/tinano-guia/aeipdkgoihpkmljjfpbebioigefofcfk"
+    }
+  ],
+  [
     "seo",
     "extensoes-seo-google-chrome",
     "SEO",
