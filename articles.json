@@ -1,5 +1,162 @@
 [
   [
+    "cursos-gratuitos-inteligencia-artificial",
+    "cursos-gratuitos-inteligencia-artificial",
+    "Inteligência artificial",
+    "Cursos gratuitos de inteligência artificial em 10 sites oficiais",
+    "Conheça 10 sites para aprender IA de graça, com opções em português, exercícios práticos e dicas para verificar certificados e custos antes da inscrição.",
+    "Guia de estudos da Tinano com dez sites para aprender IA",
+    [
+      "Se você quer fazer um curso gratuito de inteligência artificial e ainda não sabe por onde começar, experimente o <a href=\"https://learn.microsoft.com/pt-br/training/modules/get-started-with-ai/\">Microsoft Learn em português</a>. Se já trabalha com Python e quer entender como um modelo processa texto, vá direto ao <a href=\"#site10\">curso da Hugging Face</a>.",
+      "Na Tinano, nossa sugestão é escolher uma tarefa que você gostaria de resolver nesta semana. Para cada plataforma abaixo, indicamos uma porta de entrada e um exercício que você pode fazer por conta própria.",
+      "## Como escolher um curso de IA gratuito?",
+      "<ul><li><strong>Primeiro contato em português</strong> — <a href=\"#site5\">Microsoft</a> e <a href=\"#site7\">IBM</a>.</li><li><strong>Produtividade e criação de textos</strong> — <a href=\"#site1\">Anthropic</a>, <a href=\"#site2\">Google</a> e <a href=\"#site6\">OpenAI</a>.</li><li><strong>Modelos, programação e infraestrutura</strong> — <a href=\"#site3\">Meta</a>, <a href=\"#site4\">NVIDIA</a>, <a href=\"#site8\">AWS</a>, <a href=\"#site9\">DeepLearning.AI</a> e <a href=\"#site10\">Hugging Face</a>.</li></ul>",
+      "<h2 id=\"site1\" style=\"scroll-margin-top:90px\">1. Anthropic — Como fazer pedidos melhores ao Claude</h2>",
+      "Procure por <strong>Claude 101</strong> ou <strong>AI Fluency</strong>. Para praticar, peça um resumo de uma reunião fictícia. Depois, especifique que o resumo precisa separar decisões, responsáveis e prazos. Confira se o modelo inventou algum compromisso.",
+      "<p><a href=\"https://anthropic.skilljar.com/\">Acessar Anthropic ↗</a></p>",
+      "<h2 id=\"site2\" style=\"scroll-margin-top:90px\">2. Google Skills — O que é IA generativa</h2>",
+      "A aula introdutória <strong>Introduction to Generative AI</strong> ajuda a entender a diferença entre classificar e gerar conteúdo. Tente explicar por que identificar um e-mail como spam e redigir uma resposta são tarefas diferentes. Confira as condições de acesso antes de iniciar laboratórios.",
+      "<p><a href=\"https://www.skills.google/paths/118/course_templates/536?locale=pt_BR\">Acessar Google Skills ↗</a></p>",
+      "<h2 id=\"site3\" style=\"scroll-margin-top:90px\">3. Meta AI — Modelos e bibliotecas para explorar</h2>",
+      "Aqui você encontra um catálogo técnico. Abra as descrições de Llama e SeamlessM4T e compare as tarefas de linguagem, tradução e fala. Para um projeto de legendas, quais dados entram e qual resultado precisa sair? Consulte também a licença do modelo escolhido.",
+      "<p><a href=\"https://ai.meta.com/resources/models-and-libraries/\">Acessar Meta AI ↗</a></p>",
+      "<h2 id=\"site4\" style=\"scroll-margin-top:90px\">4. NVIDIA — Como entender o papel da GPU</h2>",
+      "Entre em <strong>Free Courses</strong> e procure uma introdução, como <em>Generative AI Explained</em>. Se já programa, avance para o <a href=\"https://developer.nvidia.com/cuda\">portal CUDA</a> e estude por que uma GPU consegue realizar muitas operações semelhantes em paralelo.",
+      "<p><a href=\"https://www.nvidia.com/en-us/training/online/\">Acessar NVIDIA ↗</a></p>",
+      "<h2 id=\"site5\" style=\"scroll-margin-top:90px\">5. Microsoft Learn — Por onde começar em português</h2>",
+      "O módulo <strong>Introdução à IA</strong> organiza os conceitos em unidades curtas. Depois de estudar, liste três funções de uma loja virtual, como recomendar produtos, reconhecer uma foto e responder dúvidas. Identifique qual tipo de tarefa cada função exige.",
+      "<p><a href=\"https://learn.microsoft.com/pt-br/training/modules/get-started-with-ai/\">Acessar Microsoft Learn ↗</a></p>",
+      "<h2 id=\"site6\" style=\"scroll-margin-top:90px\">6. OpenAI Academy — Como usar IA no trabalho</h2>",
+      "Comece por <strong>AI Foundations</strong>. Experimente transformar cinco perguntas frequentes de clientes fictícios em uma página de ajuda. Peça ao modelo que sinalize toda informação ausente e revise a resposta antes de usar o texto.",
+      "<p><a href=\"https://academy.openai.com/public/courses/ai-foundations-dnq5w\">Acessar OpenAI Academy ↗</a></p>",
+      "<h2 id=\"site7\" style=\"scroll-margin-top:90px\">7. IBM SkillsBuild — Como montar uma base em IA</h2>",
+      "No catálogo em português, procure por fundamentos de inteligência artificial. Uma forma de testar o aprendizado é imaginar um sistema que recomenda cursos. Se ele só conhece as escolhas de quem já programa, como isso pode afetar as recomendações para iniciantes?",
+      "<p><a href=\"https://skillsbuild.org/pt-br\">Acessar IBM SkillsBuild ↗</a></p>",
+      "<h2 id=\"site8\" style=\"scroll-margin-top:90px\">8. AWS Skill Builder — IA generativa na nuvem</h2>",
+      "Filtre o catálogo por cursos digitais gratuitos e busque por <em>Generative AI</em>. Desenhe o caminho de uma pergunta até a resposta em um assistente de atendimento. Antes de iniciar uma prática, confira se exige assinatura ou uso de recursos pagos na nuvem.",
+      "<p><a href=\"https://skillbuilder.aws/\">Acessar AWS Skill Builder ↗</a></p>",
+      "<h2 id=\"site9\" style=\"scroll-margin-top:90px\">9. DeepLearning.AI — Aulas curtas para aprofundar um tema</h2>",
+      "Escolha um curso curto sobre criação de prompts. O plano gratuito dá acesso aos vídeos. Confira as condições de exercícios e certificados. Como prática, faça três versões do mesmo pedido e avalie precisão, clareza e tempo de revisão.",
+      "<p><a href=\"https://www.deeplearning.ai/short-courses/\">Acessar DeepLearning.AI ↗</a></p>",
+      "<h2 id=\"site10\" style=\"scroll-margin-top:90px\">10. Hugging Face — Como funcionam os modelos de linguagem</h2>",
+      "O <strong>LLM Course</strong> é gratuito e rende mais para quem já conhece Python. Comece pela introdução aos Transformers. Ao chegar à tokenização, compare como uma frase em português é dividida com e sem acentos.",
+      "<p><a href=\"https://huggingface.co/learn/llm-course/chapter1/1\">Acessar Hugging Face ↗</a></p>",
+      "## Curso gratuito de IA dá direito a certificado?",
+      "Depende da oferta. Antes de se cadastrar, confira se a inscrição inclui as aulas, o laboratório e a emissão do certificado. São três itens que podem ter preços diferentes. Um período de teste também pode ter data de cobrança. Se você precisa comprovar horas de estudo, verifique a carga horária e o documento disponível antes de começar.",
+      "## Preciso saber programar para aprender IA?",
+      "Para aprender a resumir documentos, comparar respostas e identificar erros, você pode começar sem escrever código. Python passa a fazer diferença quando você quer automatizar tarefas ou experimentar modelos em um projeto próprio.",
+      "## Um projeto para a primeira semana",
+      "Escolha uma política fictícia de entrega e escreva cinco perguntas de clientes. Inclua uma que o texto não responde. Peça à IA que responda usando apenas a política. Conte quantas respostas estão corretas e se ela soube dizer quando faltavam dados. Ajuste o pedido e repita com as mesmas perguntas.",
+      "Para escolher onde fazer o teste, veja a seleção da Tinano com <a href=\"/blog/50-ferramentas-de-ia\">50 ferramentas de IA para programação, vídeo e áudio</a>. Quem prefere criar objetos em três dimensões pode começar pelo <a href=\"/blog/tripo-studio-threejs\">guia de Tripo Studio e Three.js</a>."
+    ],
+    [
+      [
+        "Anthropic",
+        "https://anthropic.skilljar.com/"
+      ],
+      [
+        "Google Skills",
+        "https://www.skills.google/paths/118/course_templates/536?locale=pt_BR"
+      ],
+      [
+        "Meta AI",
+        "https://ai.meta.com/resources/models-and-libraries/"
+      ],
+      [
+        "NVIDIA",
+        "https://www.nvidia.com/en-us/training/online/"
+      ],
+      [
+        "Microsoft Learn",
+        "https://learn.microsoft.com/pt-br/training/modules/get-started-with-ai/"
+      ],
+      [
+        "OpenAI Academy",
+        "https://academy.openai.com/public/courses/ai-foundations-dnq5w"
+      ],
+      [
+        "IBM SkillsBuild",
+        "https://skillsbuild.org/pt-br"
+      ],
+      [
+        "AWS Skill Builder",
+        "https://skillbuilder.aws/"
+      ],
+      [
+        "DeepLearning.AI",
+        "https://www.deeplearning.ai/short-courses/"
+      ],
+      [
+        "Hugging Face",
+        "https://huggingface.co/learn/llm-course/chapter1/1"
+      ],
+      [
+        "AWS — condições dos treinamentos",
+        "https://aws.amazon.com/pt/training/faqs/"
+      ],
+      [
+        "DeepLearning.AI — planos de acesso",
+        "https://info.deeplearning.ai/knowledge-base/types-of-memberships"
+      ]
+    ],
+    {
+      "date": "2026-12-18"
+    }
+  ],
+  [
+    "tripo-studio-threejs",
+    "tripo-studio-threejs",
+    "Design 3D",
+    "Tripo Studio e Three.js: como usar modelos 3D com IA na web",
+    "Aprenda a exportar modelos 3D em GLB, avaliar texturas 8K e decidir quando usar o Blender antes de publicar uma cena com Three.js.",
+    "Cubo com malha 3D no guia da Tinano sobre Tripo Studio e Three.js",
+    [
+      "<strong>Um modelo criado no Tripo Studio pode ir direto para um site com Three.js?</strong> Pode, se o arquivo exportado carregar corretamente e o resultado funcionar bem no aparelho do visitante. O Blender entra quando você precisa corrigir a geometria, ajustar a escala ou editar partes do objeto.",
+      "Imagine uma loja que quer mostrar uma cadeira em 3D. Quem compra precisa girar a peça, ver o acabamento do tecido e conferir o encosto. Se a página demora para abrir no celular, o cliente talvez nem chegue a tocar no modelo.",
+      "## Como criar um modelo 3D com IA no Tripo Studio",
+      "Comece com uma foto em que o objeto esteja bem separado do fundo ou descreva a peça em texto. Um exemplo de pedido seria <em>cadeira com quatro pés de madeira clara, assento de tecido azul, encosto curvo e sem braços</em>.",
+      "Gire o resultado e observe as áreas escondidas na foto original. Confira se os quatro pés tocam o chão e se o encosto se conecta ao assento. Ao trabalhar com um produto real, compare também com fotos de outros ângulos antes de publicar.",
+      "## O que muda com Smart Mesh, High Detail e Segment V2?",
+      "<ul><li><strong>High Detail Model</strong> prioriza detalhes da forma. Compare o contorno da peça de perto e à distância em que ela vai aparecer na página.</li><li><strong>Smart Mesh</strong> ajuda a reorganizar a malha. Observe se a simplificação preservou curvas e espaços vazios.</li><li><strong>Segmentation V2</strong> permite separar partes. Na cadeira, isso ajuda a trabalhar o estofado sem alterar os pés.</li><li><strong>Textura 8K</strong> oferece mais resolução para detalhes de superfície. A disponibilidade dos recursos depende da versão e do plano.</li></ul>",
+      "## Quanto de memória uma textura 8K usa no navegador?",
+      "O tamanho do arquivo para download conta só uma parte da história. Segundo o <a href=\"https://threejs.org/manual/pages/textures.html\">manual do Three.js</a>, uma estimativa para texturas RGBA de 8 bits por canal, sem compressão na GPU e com níveis de resolução adicionais (mipmaps), é multiplicar largura por altura, por 4 e por aproximadamente 1,33.",
+      "<ul><li><strong>2K</strong> — 2.048 × 2.048 pixels ocupam cerca de 21 MiB.</li><li><strong>4K</strong> — 4.096 × 4.096 pixels ocupam cerca de 85 MiB.</li><li><strong>8K</strong> — 8.192 × 8.192 pixels ocupam cerca de 341 MiB.</li></ul>",
+      "Esses valores são para uma única textura. Mapas de cor, normal e rugosidade podem somar outros custos. A compressão própria para GPU muda a conta. Para uma vitrine, comece com 2K e compare com 4K no zoom máximo que o cliente consegue usar.",
+      "## Como levar o arquivo GLB para o Three.js",
+      "Exporte uma cópia em GLB e mantenha o original. Em um projeto com Three.js já configurado, o exemplo abaixo carrega a cadeira em uma cena existente. Ele pressupõe câmera, iluminação e renderização configuradas.",
+      "<pre style=\"overflow:auto;background:#081733;color:#fff;padding:1em;border-radius:12px\"><code>import { GLTFLoader } from \"three/addons/loaders/GLTFLoader.js\";\n\nconst loader = new GLTFLoader();\nconst modelo = await loader.loadAsync(\"/modelos/cadeira.glb\");\nscene.add(modelo.scene);</code></pre>",
+      "Teste a primeira abertura sem cache e gire o objeto em um celular. Se o download demora, compare o tamanho dos arquivos. Se a rotação trava depois que tudo abriu, teste reduzir a resolução das texturas e, em seguida, a complexidade da malha. Mude uma coisa por vez para descobrir o que resolveu.",
+      "## Quando vale abrir o Blender?",
+      "Se o ponto de rotação ficou longe da peça, a cadeira gira como se estivesse presa a um braço invisível. Ajuste a origem no Blender ou reposicione o modelo dentro de um grupo no Three.js. Para corrigir faces abertas e separar peças que vieram coladas, prefira o editor 3D.",
+      "Na página do produto, mantenha uma foto de capa e carregue a cena quando o visitante escolher ver em 3D. Para preparar essa imagem, confira o <a href=\"/blog/5-sites-gratuitos\">guia da Tinano sobre edição e compressão de imagens</a>."
+    ],
+    [
+      [
+        "Tripo — Smart Mesh",
+        "https://www.tripo3d.ai/blog/introducing-smart-mesh-v1"
+      ],
+      [
+        "Tripo — texturas 8K e segmentação",
+        "https://www.tripo3d.ai/blog/may-update-on-tripo"
+      ],
+      [
+        "Tripo — exportação de modelos",
+        "https://www.tripo3d.ai/product-doc/studio/export-and-integration/export-dcc"
+      ],
+      [
+        "Three.js — GLTFLoader",
+        "https://threejs.org/docs/pages/GLTFLoader.html"
+      ],
+      [
+        "Three.js — texturas",
+        "https://threejs.org/manual/pages/textures.html"
+      ]
+    ],
+    {
+      "date": "2026-12-18"
+    }
+  ],
+  [
     "5-sites-gratuitos",
     "5-sites-gratuitos",
     "Tinano em 1 Minuto",

@@ -1,0 +1,95 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta property="og:image:alt" content="Cubo com malha 3D no guia da Tinano sobre Tripo Studio e Three.js"><meta name="robots" content="max-image-preview:large"><title>Tripo Studio e Three.js: como usar modelos 3D com IA na web | Tinano</title><meta name="description" content="Aprenda a exportar modelos 3D em GLB, avaliar texturas 8K e decidir quando usar o Blender antes de publicar uma cena com Three.js."><link rel="canonical" href="https://www.tinano.com.br/blog/tripo-studio-threejs">
+ <meta property="og:title" content="Tripo Studio e Three.js: como usar modelos 3D com IA na web | Tinano"><meta property="og:description" content="Aprenda a exportar modelos 3D em GLB, avaliar texturas 8K e decidir quando usar o Blender antes de publicar uma cena com Three.js."><meta property="og:image" content="https://www.tinano.com.br/assets/blog/tripo-studio-threejs.webp"><meta property="og:url" content="https://www.tinano.com.br/blog/tripo-studio-threejs"><meta property="og:type" content="article">
+ <link rel="icon" href="/favicon.svg"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Cormorant+Garamond:ital,wght@0,500;1,500&display=swap"><style>:root{
+  --navy:#0B1F44; --abyss:#081733; --deep:#0066A8; --blue:#0288D1; --cyan:#00C2E7; --coral:#FF8B61;
+  --paper:#F5F8FC; --white:#FFFFFF; --ink:#0B1F44; --ink-2:#47597A; --mist:#C0CEE4;
+  --line-d:rgba(0,194,231,.18); --line-l:rgba(11,31,68,.12);
+  --f-display:'Lexend','Segoe UI',system-ui,sans-serif;
+  --f-body:'Manrope',system-ui,-apple-system,sans-serif;
+  --f-mono:'JetBrains Mono',ui-monospace,Menlo,monospace;
+  --gutter:clamp(16px,5vw,72px);
+  --seam:clamp(110px,17vh,210px);
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--navy);color:var(--paper);font-family:var(--f-body);font-size:16px;line-height:1.6;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+h1,h2,h3{font-family:var(--f-display);text-wrap:balance;margin:0;letter-spacing:-.02em}
+p{margin:0}
+:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
+::selection{background:var(--cyan);color:var(--navy)}
+.wrap{max-width:1320px;margin-inline:auto;padding-inline:var(--gutter)}
+.eyebrow{font-family:var(--f-mono);font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;display:inline-flex;align-items:center;gap:.7em;color:var(--cyan)}
+.light .eyebrow{color:var(--deep)}
+.eyebrow::before{content:"";width:11px;height:12px;background:currentColor;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+
+
+body{background:var(--paper);color:var(--ink)}
+header,footer{background:var(--abyss);color:white}
+header div,footer div{display:flex;align-items:center;justify-content:space-between;min-height:82px;gap:15px}
+header img{display:block;width:clamp(128px,20vw,162px)}
+header a,footer a{font:500 14px var(--f-display);text-decoration:none}
+header a:hover,footer a:hover{color:var(--cyan)}
+main{padding-block:54px 80px}
+.story{max-width:860px;margin:auto}
+.story h1{font-size:clamp(2rem,4.6vw,3.6rem);line-height:1.1;margin:18px 0}
+.story h2,.related{font-size:clamp(1.4rem,3vw,1.9rem);line-height:1.22;margin:40px 0 16px}
+.story nav{background:white;padding:22px;border-radius:16px;margin-block:28px}.story nav ul{columns:2;column-width:230px;margin-bottom:0}.story nav li{break-inside:avoid}.story ol li::marker{font-weight:700;color:var(--deep)}.story ol[start]{padding-left:38px}.story h2[id]{scroll-margin-top:25px}
+.story img{width:100%;height:auto;border-radius:20px;margin:28px 0 12px}
+.story p,.story li,.intro{font-size:clamp(1.05rem,1.6vw,1.18rem);line-height:1.78;color:#293d5c;margin:0 0 1em;overflow-wrap:anywhere}
+.story :is(p,h2,ul,ol){max-width:69ch;margin-inline:auto}
+.story h2{max-width:none}
+.story a{color:var(--deep);text-underline-offset:4px}
+.install{display:flex;align-items:center;flex-wrap:wrap;gap:12px 20px;margin:14px 0 30px}
+.story .install a{background:#0b1f44;color:white;padding:14px 20px;border-radius:24px;font:500 1rem var(--f-display);text-decoration:none}
+.story .install a:hover{background:#0066a8}
+.story small{color:var(--ink-2)}
+.story :is(ul,ol){padding-left:24px}
+.story li{margin-bottom:.65em}
+.story code{background:#e2ebf7;padding:2px 5px}
+.intro{max-width:65ch;margin-bottom:35px}
+footer div{flex-wrap:wrap;padding-block:20px}
+</style><script defer src="/assets/analytics.js"></script><link rel="stylesheet" href="/assets/blog/blog.css"><script defer src="/assets/blog/blog.js"></script>
+ <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","url":"https://www.tinano.com.br/blog/tripo-studio-threejs","name":"Tripo Studio e Three.js: como usar modelos 3D com IA na web | Tinano","description":"Aprenda a exportar modelos 3D em GLB, avaliar texturas 8K e decidir quando usar o Blender antes de publicar uma cena com Three.js.","image":"https://www.tinano.com.br/assets/blog/tripo-studio-threejs.webp","publisher":{"@type":"Organization","name":"Tinano","url":"https://www.tinano.com.br"},"headline":"Tripo Studio e Three.js: como usar modelos 3D com IA na web","articleSection":"Design 3D","inLanguage":"pt-BR","author":{"@type":"Organization","name":"Tinano","url":"https://www.tinano.com.br"},"datePublished":"2026-12-18","mainEntityOfPage":"https://www.tinano.com.br/blog/tripo-studio-threejs"}</script></head>
+ <body class="light"><header><div class="wrap"><a href="/"><img src="/assets/tinano-header-logo.png" alt="Tinano — Início"></a><a href="/blog">← Todos os artigos</a></div></header>
+ <main class="wrap"><article class="story"><a class="eyebrow" href="/blog">Blog Tinano</a>　/　Design 3D
+ <h1>Tripo Studio e Three.js: como usar modelos 3D com IA na web</h1><small>Equipe Tinano · <time datetime="2026-12-18">18 de dezembro de 2026</time></small>
+ <img src="/assets/blog/tripo-studio-threejs.webp" width="1440" height="810" alt="Cubo com malha 3D no guia da Tinano sobre Tripo Studio e Three.js">
+ <strong>Um modelo criado no Tripo Studio pode ir direto para um site com Three.js?</strong> Pode, se o arquivo exportado carregar corretamente e o resultado funcionar bem no aparelho do visitante. O Blender entra quando você precisa corrigir a geometria, ajustar a escala ou editar partes do objeto.
+<p>Imagine uma loja que quer mostrar uma cadeira em 3D. Quem compra precisa girar a peça, ver o acabamento do tecido e conferir o encosto. Se a página demora para abrir no celular, o cliente talvez nem chegue a tocar no modelo.</p>
+<h2>Como criar um modelo 3D com IA no Tripo Studio</h2>
+<p>Comece com uma foto em que o objeto esteja bem separado do fundo ou descreva a peça em texto. Um exemplo de pedido seria <em>cadeira com quatro pés de madeira clara, assento de tecido azul, encosto curvo e sem braços</em>.</p>
+<p>Gire o resultado e observe as áreas escondidas na foto original. Confira se os quatro pés tocam o chão e se o encosto se conecta ao assento. Ao trabalhar com um produto real, compare também com fotos de outros ângulos antes de publicar.</p>
+<h2>O que muda com Smart Mesh, High Detail e Segment V2?</h2>
+<ul><li><strong>High Detail Model</strong> prioriza detalhes da forma. Compare o contorno da peça de perto e à distância em que ela vai aparecer na página.</li><li><strong>Smart Mesh</strong> ajuda a reorganizar a malha. Observe se a simplificação preservou curvas e espaços vazios.</li><li><strong>Segmentation V2</strong> permite separar partes. Na cadeira, isso ajuda a trabalhar o estofado sem alterar os pés.</li><li><strong>Textura 8K</strong> oferece mais resolução para detalhes de superfície. A disponibilidade dos recursos depende da versão e do plano.</li></ul>
+<h2>Quanto de memória uma textura 8K usa no navegador?</h2>
+<p>O tamanho do arquivo para download conta só uma parte da história. Segundo o <a href="https://threejs.org/manual/pages/textures.html">manual do Three.js</a>, uma estimativa para texturas RGBA de 8 bits por canal, sem compressão na GPU e com níveis de resolução adicionais (mipmaps), é multiplicar largura por altura, por 4 e por aproximadamente 1,33.</p>
+<ul><li><strong>2K</strong> — 2.048 × 2.048 pixels ocupam cerca de 21 MiB.</li><li><strong>4K</strong> — 4.096 × 4.096 pixels ocupam cerca de 85 MiB.</li><li><strong>8K</strong> — 8.192 × 8.192 pixels ocupam cerca de 341 MiB.</li></ul>
+<p>Esses valores são para uma única textura. Mapas de cor, normal e rugosidade podem somar outros custos. A compressão própria para GPU muda a conta. Para uma vitrine, comece com 2K e compare com 4K no zoom máximo que o cliente consegue usar.</p>
+<h2>Como levar o arquivo GLB para o Three.js</h2>
+<p>Exporte uma cópia em GLB e mantenha o original. Em um projeto com Three.js já configurado, o exemplo abaixo carrega a cadeira em uma cena existente. Ele pressupõe câmera, iluminação e renderização configuradas.</p>
+<pre style="overflow:auto;background:#081733;color:#fff;padding:1em;border-radius:12px"><code>import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
+
+const loader = new GLTFLoader();
+const modelo = await loader.loadAsync("/modelos/cadeira.glb");
+scene.add(modelo.scene);</code></pre>
+<p>Teste a primeira abertura sem cache e gire o objeto em um celular. Se o download demora, compare o tamanho dos arquivos. Se a rotação trava depois que tudo abriu, teste reduzir a resolução das texturas e, em seguida, a complexidade da malha. Mude uma coisa por vez para descobrir o que resolveu.</p>
+<h2>Quando vale abrir o Blender?</h2>
+<p>Se o ponto de rotação ficou longe da peça, a cadeira gira como se estivesse presa a um braço invisível. Ajuste a origem no Blender ou reposicione o modelo dentro de um grupo no Three.js. Para corrigir faces abertas e separar peças que vieram coladas, prefira o editor 3D.</p>
+<p>Na página do produto, mantenha uma foto de capa e carregue a cena quando o visitante escolher ver em 3D. Para preparar essa imagem, confira o <a href="/blog/5-sites-gratuitos">guia da Tinano sobre edição e compressão de imagens</a>.</p>
+ <h2>Referências</h2><ul><li><a href="https://www.tripo3d.ai/blog/introducing-smart-mesh-v1">Tripo — Smart Mesh</a></li><li><a href="https://www.tripo3d.ai/blog/may-update-on-tripo">Tripo — texturas 8K e segmentação</a></li><li><a href="https://www.tripo3d.ai/product-doc/studio/export-and-integration/export-dcc">Tripo — exportação de modelos</a></li><li><a href="https://threejs.org/docs/pages/GLTFLoader.html">Three.js — GLTFLoader</a></li><li><a href="https://threejs.org/manual/pages/textures.html">Three.js — texturas</a></li></ul></article>
+ <h2 class="related">Continue lendo</h2><div class="j-grid">
+ <article class="j-item"><a class="j-card" href="/blog/5-sites-gratuitos">
+ <div style="display:flex;align-items:center;justify-content:center;gap:5%;aspect-ratio:16/9;background:linear-gradient(115deg,#061630,#063e74);border-radius:20px 20px 0 0;overflow:hidden;container-type:inline-size"><img src="/assets/blog/5-sites-gratuitos.jpg" alt="" style="width:31.64%;border-radius:0"><div style="font:700 7cqw/1.15 Lexend,sans-serif;color:white">5 sites<br>gratuitos<div style="color:#26efff;font-size:3.6cqw;margin-top:1em">▶ Assistir · 50 s</div></div></div>
+ <div class="j-body"><small>Tinano em 1 Minuto</small><h3>5 sites gratuitos para editar fotos, juntar PDFs e mais</h3><span>Ler artigo　→</span></div>
+ </a></article>
+ <article class="j-item"><a class="j-card" href="/blog/50-ferramentas-de-ia">
+ <img src="/assets/blog/guia-ia.webp" width="1440" height="810" loading="lazy" alt="Cérebro azul com circuitos em ciano">
+ <div class="j-body"><small>Inteligência artificial</small><h3>50 ferramentas de IA para programação, vídeo e áudio</h3><span>Ler artigo　→</span></div>
+ </a></article>
+ <article class="j-item"><a class="j-card" href="/blog/50-ferramentas-para-windows">
+ <img src="/assets/blog/guia-windows.webp" width="1440" height="810" loading="lazy" alt="Símbolo do Windows em vidro azul com circuitos">
+ <div class="j-body"><small>Windows</small><h3>50 ferramentas para Windows: PowerToys e Sysinternals</h3><span>Ler artigo　→</span></div>
+ </a></article></div></main><footer><div class="wrap"><a href="/">Tinano</a><a href="/#contato">Fale com a gente ↗</a></div></footer></body></html>
