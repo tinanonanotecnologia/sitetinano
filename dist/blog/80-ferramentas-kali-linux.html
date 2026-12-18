@@ -1,0 +1,105 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta property="og:image:alt" content="Dragão azul estilizado com trilhas de circuitos"><meta name="robots" content="max-image-preview:large"><title>80 ferramentas do Kali Linux para análise e recuperação | Tinano</title><meta name="description" content="Consulte 80 ferramentas do Kali Linux por tarefa, da recuperação de arquivos à perícia digital. Entenda diferenças entre TestDisk, PhotoRec e Wireshark."><link rel="canonical" href="https://www.tinano.com.br/blog/80-ferramentas-kali-linux">
+ <meta property="og:title" content="80 ferramentas do Kali Linux para análise e recuperação | Tinano"><meta property="og:description" content="Consulte 80 ferramentas do Kali Linux por tarefa, da recuperação de arquivos à perícia digital. Entenda diferenças entre TestDisk, PhotoRec e Wireshark."><meta property="og:image" content="https://www.tinano.com.br/assets/blog/guia-kali-linux.webp"><meta property="og:url" content="https://www.tinano.com.br/blog/80-ferramentas-kali-linux"><meta property="og:type" content="article">
+ <link rel="icon" href="/favicon.svg"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Cormorant+Garamond:ital,wght@0,500;1,500&display=swap"><style>:root{
+  --navy:#0B1F44; --abyss:#081733; --deep:#0066A8; --blue:#0288D1; --cyan:#00C2E7; --coral:#FF8B61;
+  --paper:#F5F8FC; --white:#FFFFFF; --ink:#0B1F44; --ink-2:#47597A; --mist:#C0CEE4;
+  --line-d:rgba(0,194,231,.18); --line-l:rgba(11,31,68,.12);
+  --f-display:'Lexend','Segoe UI',system-ui,sans-serif;
+  --f-body:'Manrope',system-ui,-apple-system,sans-serif;
+  --f-mono:'JetBrains Mono',ui-monospace,Menlo,monospace;
+  --gutter:clamp(16px,5vw,72px);
+  --seam:clamp(110px,17vh,210px);
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--navy);color:var(--paper);font-family:var(--f-body);font-size:16px;line-height:1.6;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+h1,h2,h3{font-family:var(--f-display);text-wrap:balance;margin:0;letter-spacing:-.02em}
+p{margin:0}
+:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
+::selection{background:var(--cyan);color:var(--navy)}
+.wrap{max-width:1320px;margin-inline:auto;padding-inline:var(--gutter)}
+.eyebrow{font-family:var(--f-mono);font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;display:inline-flex;align-items:center;gap:.7em;color:var(--cyan)}
+.light .eyebrow{color:var(--deep)}
+.eyebrow::before{content:"";width:11px;height:12px;background:currentColor;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+
+
+body{background:var(--paper);color:var(--ink)}
+header,footer{background:var(--abyss);color:white}
+header div,footer div{display:flex;align-items:center;justify-content:space-between;min-height:82px;gap:15px}
+header img{display:block;width:clamp(128px,20vw,162px)}
+header a,footer a{font:500 14px var(--f-display);text-decoration:none}
+header a:hover,footer a:hover{color:var(--cyan)}
+main{padding-block:54px 80px}
+.story{max-width:860px;margin:auto}
+.story h1{font-size:clamp(2rem,4.6vw,3.6rem);line-height:1.1;margin:18px 0}
+.story h2,.related{font-size:clamp(1.4rem,3vw,1.9rem);line-height:1.22;margin:40px 0 16px}
+.story nav{background:white;padding:22px;border-radius:16px;margin-block:28px}.story nav ul{columns:2;column-width:230px;margin-bottom:0}.story nav li{break-inside:avoid}.story ol li::marker{font-weight:700;color:var(--deep)}.story ol[start]{padding-left:38px}.story h2[id]{scroll-margin-top:25px}
+.story img{width:100%;height:auto;border-radius:20px;margin:28px 0 12px}
+.story p,.story li,.intro{font-size:clamp(1.05rem,1.6vw,1.18rem);line-height:1.78;color:#293d5c;margin:0 0 1em;overflow-wrap:anywhere}
+.story :is(p,h2,ul,ol){max-width:69ch;margin-inline:auto}
+.story h2{max-width:none}
+.story a{color:var(--deep);text-underline-offset:4px}
+.install{display:flex;align-items:center;flex-wrap:wrap;gap:12px 20px;margin:14px 0 30px}
+.story .install a{background:#0b1f44;color:white;padding:14px 20px;border-radius:24px;font:500 1rem var(--f-display);text-decoration:none}
+.story .install a:hover{background:#0066a8}
+.story small{color:var(--ink-2)}
+.story :is(ul,ol){padding-left:24px}
+.story li{margin-bottom:.65em}
+.story code{background:#e2ebf7;padding:2px 5px}
+.intro{max-width:65ch;margin-bottom:35px}
+footer div{flex-wrap:wrap;padding-block:20px}
+</style><script defer src="/assets/analytics.js"></script><link rel="stylesheet" href="/assets/blog/blog.css"><script defer src="/assets/blog/blog.js"></script>
+ <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","url":"https://www.tinano.com.br/blog/80-ferramentas-kali-linux","name":"80 ferramentas do Kali Linux para análise e recuperação | Tinano","description":"Consulte 80 ferramentas do Kali Linux por tarefa, da recuperação de arquivos à perícia digital. Entenda diferenças entre TestDisk, PhotoRec e Wireshark.","image":"https://www.tinano.com.br/assets/blog/guia-kali-linux.webp","publisher":{"@type":"Organization","name":"Tinano","url":"https://www.tinano.com.br"},"headline":"80 ferramentas do Kali Linux para análise e recuperação","articleSection":"Segurança","inLanguage":"pt-BR","author":{"@type":"Organization","name":"Tinano","url":"https://www.tinano.com.br"},"datePublished":"2026-12-18","mainEntityOfPage":"https://www.tinano.com.br/blog/80-ferramentas-kali-linux"}</script></head>
+ <body class="light"><header><div class="wrap"><a href="/"><img src="/assets/tinano-header-logo.png" alt="Tinano — Início"></a><a href="/blog">← Todos os artigos</a></div></header>
+ <main class="wrap"><article class="story"><a class="eyebrow" href="/blog">Blog Tinano</a>　/　Segurança
+ <h1>80 ferramentas do Kali Linux para análise e recuperação</h1><small>Equipe Tinano · <time datetime="2026-12-18">18 de dezembro de 2026</time></small>
+ <img src="/assets/blog/guia-kali-linux.webp" width="1440" height="810" alt="Dragão azul estilizado com trilhas de circuitos">
+ <p>Você apagou fotos de um cartão ou o computador deixou de reconhecer a partição inteira? Nos dois casos os arquivos somem da tela, mas a primeira ferramenta a consultar pode mudar. O PhotoRec procura conteúdo reconhecível. O TestDisk ajuda a examinar a estrutura das partições.</p>
+<p>Este guia reúne 80 ferramentas e comandos do catálogo do Kali Linux para análise defensiva. Alguns fazem parte do mesmo pacote e podem exigir instalação separada. Use apenas dados, equipamentos e redes próprios ou com autorização.</p>
+<nav aria-label="Índice do guia"><strong>Ir direto à categoria</strong><ul><li><a href="#grupo-1">Discos e imagens</a></li><li><a href="#grupo-2">Recuperação</a></li><li><a href="#grupo-3">Perícia digital</a></li><li><a href="#grupo-4">Arquivos e metadados</a></li><li><a href="#grupo-5">Tráfego de rede</a></li><li><a href="#grupo-6">Capturas de rede</a></li><li><a href="#grupo-7">Proteção do sistema</a></li><li><a href="#grupo-8">Análise de software</a></li></ul></nav>
+<h2 id="grupo-1">Discos e imagens</h2>
+<p>Se há dados importantes em risco, interrompa novas gravações. Trabalhe em uma cópia sempre que possível. Editores de partição podem alterar a mídia original.</p>
+<ol start="1"><li><strong>Guymager</strong> · Interface gráfica para criar imagens forenses de mídias.</li><li><strong>dc3dd</strong> · Cópia de dados com registro e cálculo de hashes.</li><li><strong>dcfldd</strong> · Aquisição de mídia com recursos adicionais de verificação.</li><li><strong>GParted</strong> · Editor gráfico de partições.</li><li><strong>gdisk</strong> · Gerencia tabelas de partição GPT.</li><li><strong>affinfo</strong> · Exibe metadados de imagens no formato AFF.</li><li><strong>affverify</strong> · Verifica a integridade de imagens AFF.</li><li><strong>affconvert</strong> · Converte formatos de imagens forenses compatíveis.</li><li><strong>ewfacquire</strong> · Cria imagens no formato EWF.</li><li><strong>ewfverify</strong> · Confere a integridade de uma imagem EWF.</li></ol>
+<h2 id="grupo-2">Recuperação</h2>
+<p>Se a prioridade são fotos apagadas, o PhotoRec pode encontrar o conteúdo sem recuperar nomes e pastas. Grave o resultado em outra unidade. Se a mídia apresenta falhas físicas, evite tentativas repetidas e procure assistência especializada.</p>
+<ol start="11"><li><strong>TestDisk</strong> · Ajuda a localizar partições perdidas e avaliar estruturas do disco.</li><li><strong>PhotoRec</strong> · Recupera conteúdo por assinaturas de arquivos, inclusive fotos.</li><li><strong>Foremost</strong> · Busca arquivos por padrões de início e fim.</li><li><strong>Scalpel</strong> · Recupera arquivos por padrões configuráveis.</li><li><strong>magicrescue</strong> · Procura conteúdo reconhecível em imagens de disco.</li><li><strong>recoverjpeg</strong> · Especializado na recuperação de imagens JPEG.</li><li><strong>recoverdm</strong> · Tenta copiar dados de mídias com erros de leitura.</li><li><strong>ext4magic</strong> · Auxilia na recuperação em sistemas de arquivos ext3 e ext4.</li><li><strong>extundelete</strong> · Usa informações do diário de ext3 e ext4 para tentar recuperar arquivos apagados.</li><li><strong>tsk_recover</strong> · Exporta arquivos de uma imagem para uma pasta de destino.</li></ol>
+<h2 id="grupo-3">Perícia digital</h2>
+<p>Para responder quando um documento foi alterado, registre o fuso horário e compare os metadados com outras fontes. Uma data isolada não identifica a pessoa responsável.</p>
+<ol start="21"><li><strong>Autopsy</strong> · Interface para investigar evidências digitais.</li><li><strong>Plaso</strong> · Reúne eventos de várias fontes em uma linha do tempo.</li><li><strong>RegRipper</strong> · Extrai informações de arquivos do Registro do Windows.</li><li><strong>memdump</strong> · Copia memória acessível para análise forense autorizada.</li><li><strong>fls</strong> · Lista entradas de arquivos e diretórios de uma imagem.</li><li><strong>mmls</strong> · Apresenta o mapa de partições de uma mídia.</li><li><strong>icat</strong> · Recupera o conteúdo associado a uma entrada de metadados.</li><li><strong>istat</strong> · Exibe metadados de um arquivo específico.</li><li><strong>fsstat</strong> · Resume a estrutura de um sistema de arquivos.</li><li><strong>mactime</strong> · Organiza datas de atividade de arquivos em ordem temporal.</li></ol>
+<h2 id="grupo-4">Arquivos e metadados</h2>
+<p>Um hash criptográfico ajuda a comparar cópias. Para estimar semelhança entre versões diferentes, a finalidade do ssdeep é outra. Guarde os originais para conferência.</p>
+<ol start="31"><li><strong>ExifTool</strong> · Lê metadados de fotos, vídeos e documentos.</li><li><strong>ExifProbe</strong> · Examina a estrutura interna de imagens e informações EXIF.</li><li><strong>PDFiD</strong> · Conta elementos de um PDF úteis para triagem.</li><li><strong>pdf-parser</strong> · Examina objetos individuais de documentos PDF.</li><li><strong>Binwalk</strong> · Identifica formatos e dados incorporados em arquivos binários.</li><li><strong>bulk_extractor</strong> · Organiza vestígios encontrados em conjuntos de dados periciais.</li><li><strong>7zip</strong> · Abre e verifica arquivos compactados.</li><li><strong>GtkHash</strong> · Calcula hashes de arquivos em uma interface gráfica.</li><li><strong>hashdeep</strong> · Compara conjuntos de arquivos por valores de hash.</li><li><strong>ssdeep</strong> · Estima a semelhança entre arquivos mesmo quando há pequenas diferenças.</li></ol>
+<h2 id="grupo-5">Tráfego de rede</h2>
+<p>Para aprender, comece com uma captura didática sem dados pessoais. Compare a visualização gráfica do Wireshark com o resumo em texto do TShark.</p>
+<ol start="41"><li><strong>Wireshark</strong> · Exibe os protocolos de uma captura em uma interface gráfica.</li><li><strong>TShark</strong> · Analisa pacotes em modo texto.</li><li><strong>tcpdump</strong> · Registra e apresenta pacotes de rede.</li><li><strong>tcpflow</strong> · Organiza dados de uma captura em fluxos TCP.</li><li><strong>tcpick</strong> · Acompanha estados de conexões TCP.</li><li><strong>ngrep</strong> · Localiza padrões em pacotes de uma captura.</li><li><strong>netsniff-ng</strong> · Conjunto de utilitários para análise de tráfego.</li><li><strong>ssldump</strong> · Examina informações de sessões SSL e TLS em capturas.</li><li><strong>Snort</strong> · Analisa tráfego com regras de detecção.</li><li><strong>arpwatch</strong> · Acompanha mudanças nas associações entre endereços IP e MAC.</li></ol>
+<h2 id="grupo-6">Capturas de rede</h2>
+<p>Trate o arquivo de captura como um documento sensível. Antes de juntar duas coletas, confira o intervalo e a sincronização dos relógios. Preserve os originais.</p>
+<ol start="51"><li><strong>capinfos</strong> · Resume duração, quantidade de pacotes e tamanho de uma captura.</li><li><strong>captype</strong> · Identifica o formato do arquivo de captura.</li><li><strong>dumpcap</strong> · Grava pacotes em arquivos para análise posterior.</li><li><strong>editcap</strong> · Recorta ou converte cópias de capturas.</li><li><strong>mergecap</strong> · Combina capturas em um arquivo.</li><li><strong>reordercap</strong> · Ordena pacotes por horário.</li><li><strong>text2pcap</strong> · Converte uma representação hexadecimal em uma captura.</li><li><strong>rawshark</strong> · Lê dados brutos de pacotes e apresenta campos de protocolo.</li><li><strong>tcprewrite</strong> · Adapta cópias de capturas para simulações em laboratório.</li><li><strong>tcpprep</strong> · Classifica pacotes para preparar testes controlados.</li></ol>
+<h2 id="grupo-7">Proteção do sistema</h2>
+<p>Um alerta exige contexto. Confira a atualização das bases, a origem do arquivo e o histórico de mudanças antes de concluir que houve um incidente.</p>
+<ol start="61"><li><strong>ClamAV</strong> · Conjunto de ferramentas antivírus para examinar arquivos.</li><li><strong>FreshClam</strong> · Atualiza as bases de assinaturas do ClamAV.</li><li><strong>clamdscan</strong> · Solicita uma verificação ao serviço clamd.</li><li><strong>YARA</strong> · Classifica arquivos por regras de identificação.</li><li><strong>chkrootkit</strong> · Procura indícios associados a rootkits conhecidos.</li><li><strong>rkhunter</strong> · Verifica sinais de alterações suspeitas no sistema.</li><li><strong>Lynis</strong> · Avalia configurações de segurança e sugere revisões.</li><li><strong>Unhide</strong> · Compara fontes do sistema para identificar processos ocultos.</li><li><strong>cryptsetup</strong> · Gerencia volumes criptografados, inclusive LUKS.</li><li><strong>OpenSSL</strong> · Permite consultar certificados e verificar informações criptográficas.</li></ol>
+<h2 id="grupo-8">Análise de software</h2>
+<p>Estude um programa próprio ou de código aberto cuja licença permita a análise. Compare as informações do arquivo em repouso com o comportamento observado em um ambiente de testes.</p>
+<ol start="71"><li><strong>Ghidra</strong> · Ambiente de análise estática de programas.</li><li><strong>radare2</strong> · Conjunto de ferramentas para inspecionar binários.</li><li><strong>Cutter</strong> · Interface gráfica de análise baseada no Rizin.</li><li><strong>Rizin</strong> · Ambiente de análise de formatos executáveis.</li><li><strong>GDB</strong> · Depurador para acompanhar a execução de um programa.</li><li><strong>edb-debugger</strong> · Depurador gráfico para aplicações nativas.</li><li><strong>APKTool</strong> · Decodifica recursos de aplicativos Android.</li><li><strong>JADX</strong> · Apresenta uma representação legível do código de aplicativos Android.</li><li><strong>dex2jar</strong> · Converte arquivos DEX para o formato JAR.</li><li><strong>smali</strong> · Representa instruções Dalvik em formato textual para montagem.</li></ol>
+<h2>Como montar um primeiro exercício de perícia digital?</h2>
+<p>Use uma cópia de uma foto sua, sem informações pessoais. Registre o tamanho e o hash SHA-256 com o GtkHash. Crie uma segunda versão em outra resolução e compare os metadados no ExifTool. As imagens podem parecer iguais em uma miniatura e ainda assim ter conteúdos digitais diferentes.</p>
+<p>Anote a ferramenta, a versão, o arquivo examinado e o resultado. A meta é que outra pessoa consiga repetir a comparação. Para entender a proteção das informações ao longo do tempo, leia sobre <a href="/blog/seguranca-quantica-criptografia-pos-quantica">segurança quântica e sigilo de dados</a>.</p>
+<h2>Outros guias da Tinano</h2>
+<ul><li><a href="/blog/50-ferramentas-de-ia">50 ferramentas de IA para programação, vídeo e áudio</a></li><li><a href="/blog/50-ferramentas-para-windows">50 ferramentas para Windows: PowerToys e Sysinternals</a></li></ul>
+ <h2>Referências</h2><ul><li><a href="https://www.kali.org/tools/all-tools/">Kali Linux · Catálogo de ferramentas</a></li><li><a href="https://www.cgsecurity.org/wiki/PhotoRec">CGSecurity · PhotoRec</a></li><li><a href="https://www.cgsecurity.org/wiki/TestDisk">CGSecurity · TestDisk</a></li><li><a href="https://www.wireshark.org/docs/wsug_html_chunked/AppTools.html">Wireshark · Utilitários relacionados</a></li></ul></article>
+ <h2 class="related">Continue lendo</h2><div class="j-grid">
+ <article class="j-item"><a class="j-card" href="/blog/onde-divulgar-extensoes-google-chrome">
+ <img src="/assets/blog/divulgar-extensoes.webp" width="1440" height="810" loading="lazy" alt="Dez sites para divulgar extensões, do Product Hunt ao GitHub Discussions, ao lado de uma peça de quebra-cabeça azul">
+ <div class="j-body"><small>Marketing digital</small><h3>10 sites para divulgar extensões do Google Chrome</h3><span>Ler artigo　→</span></div>
+ </a></article>
+ <article class="j-item"><a class="j-card" href="/blog/seguranca-quantica-criptografia-pos-quantica">
+ <img src="/assets/blog/seguranca-quantica.webp" width="1440" height="810" loading="lazy" alt="Ilustração de um sistema de refrigeração de computador quântico ao lado de servidores">
+ <div class="j-body"><small>Segurança</small><h3>Segurança quântica: como proteger dados de longo prazo</h3><span>Ler artigo　→</span></div>
+ </a></article>
+ <article class="j-item"><a class="j-card" href="/blog/respiro-ram-extensao-chrome">
+ <img src="/assets/blog/respiro-ram.png" width="1280" height="800" loading="lazy" alt="Painel do Respiro RAM com economia automática ativada e limite de 18% de memória disponível">
+ <div class="j-body"><small>Desempenho</small><h3>Respiro RAM: escolha quando o Chrome deve pausar abas</h3><span>Ler artigo　→</span></div>
+ </a></article></div></main><footer><div class="wrap"><a href="/">Tinano</a><a href="/#contato">Fale com a gente ↗</a></div></footer></body></html>

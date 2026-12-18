@@ -35,6 +35,7 @@ main{padding-block:54px 80px}
 .story{max-width:860px;margin:auto}
 .story h1{font-size:clamp(2rem,4.6vw,3.6rem);line-height:1.1;margin:18px 0}
 .story h2,.related{font-size:clamp(1.4rem,3vw,1.9rem);line-height:1.22;margin:40px 0 16px}
+.story nav{background:white;padding:22px;border-radius:16px;margin-block:28px}.story nav ul{columns:2;column-width:230px;margin-bottom:0}.story nav li{break-inside:avoid}.story ol li::marker{font-weight:700;color:var(--deep)}.story ol[start]{padding-left:38px}.story h2[id]{scroll-margin-top:25px}
 .story img{width:100%;height:auto;border-radius:20px;margin:28px 0 12px}
 .story p,.story li,.intro{font-size:clamp(1.05rem,1.6vw,1.18rem);line-height:1.78;color:#293d5c;margin:0 0 1em;overflow-wrap:anywhere}
 .story :is(p,h2,ul,ol){max-width:69ch;margin-inline:auto}
@@ -53,8 +54,8 @@ footer div{flex-wrap:wrap;padding-block:20px}
 function page(p){
  const product=p?.[8],date=product?.date||defaultDate;
  const install=product?.store?`<div class="install"><a href="${product.store}">Adicionar ${product.name} ao Chrome ↗</a><small>Abre a Chrome Web Store</small></div>`:'';
- const path=p?url(p):'/blog',title=p?p[3]+' | Tinano':'Blog Tinano | Extensões para navegadores e Google Chrome';
- const desc=p?p[4]:'Guias práticos para escolher e usar extensões do Chrome, revisar SEO, gerenciar abas, gravar tutoriais e configurar permissões.';
+ const path=p?url(p):'/blog',title=p?p[3]+' | Tinano':'Blog Tinano | IA, Windows, segurança e extensões';
+ const desc=p?p[4]:'Guias de inteligência artificial, Windows, Kali Linux, segurança digital e extensões do Chrome. Compare ferramentas e encontre soluções para tarefas do dia a dia.';
  const photo=root+image(p||posts[0]);
  const schema={'@context':'https://schema.org','@type':p?'BlogPosting':'Blog',url:root+path,name:title,description:desc,image:photo, publisher:{'@type':'Organization',name:'Tinano',url:root}};
  if(p)Object.assign(schema,{headline:p[3],articleSection:p[2],inLanguage:"pt-BR",author:schema.publisher,datePublished:date,mainEntityOfPage:root+path});
@@ -65,7 +66,7 @@ function page(p){
  ${install}<h2>Referências</h2><ul>${p[7].map(([label,href])=>'<li><a href="'+href+'">'+label+'</a></li>').join('')}</ul></article>
  <h2 class="related">Continue lendo</h2>${cards([...posts.slice(posts.indexOf(p)+1),...posts].slice(0,3),'h3')}`:
  `<div class="j-top"><div><span class="eyebrow">Tecnologia na prática</span><h1>Blog Tinano<b>.</b></h1></div></div>
- <p class="intro">Extensões para navegadores e Google Chrome. Aprenda a revisar o SEO do seu site, organizar abas e criar tutoriais para sua equipe.</p>${cards(posts)}`;
+ <p class="intro">Explore guias de IA, Windows, segurança e extensões para navegadores. Encontre ferramentas por tarefa e veja exemplos de uso.</p>${cards(posts)}`;
  return `<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
  ${p?`<meta property="og:image:alt" content="${p[5]}"><meta name="robots" content="max-image-preview:large">`:""}<title>${title}</title><meta name="description" content="${desc}"><link rel="canonical" href="${root+path}">
  <meta property="og:title" content="${title}"><meta property="og:description" content="${desc}"><meta property="og:image" content="${photo}"><meta property="og:url" content="${root+path}"><meta property="og:type" content="${p?'article':'website'}">

@@ -1,5 +1,172 @@
 [
   [
+    "guia-ia",
+    "50-ferramentas-de-ia",
+    "Inteligência artificial",
+    "50 ferramentas de IA para programação, vídeo e áudio",
+    "Compare 50 ferramentas de inteligência artificial para programar, criar vídeos, tratar áudio, editar imagens e pesquisar. Veja como testar antes de escolher.",
+    "Cérebro azul com circuitos em ciano",
+    [
+      "Para escolher uma ferramenta de inteligência artificial, comece pela entrega. Um vídeo de treinamento pode precisar de uma voz mais clara, de legendas ou de cenas que ainda não existem. Cada tarefa pede uma escolha diferente.",
+      "Reunimos 50 opções em cinco grupos. A seleção inclui assistentes de IA e programas de edição com recursos inteligentes. Os números seguem a ordem das artes da Tinano e servem para localizar os nomes. Recursos e limites podem variar conforme o plano.",
+      "<nav aria-label=\"Índice do guia\"><strong>Ir direto à categoria</strong><ul><li><a href=\"#grupo-1\">Programação</a></li><li><a href=\"#grupo-2\">Vídeo</a></li><li><a href=\"#grupo-3\">Áudio e música</a></li><li><a href=\"#grupo-4\">Edição de imagens</a></li><li><a href=\"#grupo-5\">Pesquisa e trabalho</a></li></ul></nav>",
+      "<h2 id=\"grupo-1\">Programação</h2>",
+      "Para avaliar um assistente de código, use um projeto de teste com uma pequena falha conhecida. Peça uma correção e um teste que reproduza o erro. Para prototipar uma tela, compare também o resultado no celular.",
+      "<ol start=\"1\"><li><strong>Cursor</strong> · Editor de código com sugestões e alterações em vários arquivos.</li><li><strong>Claude Code</strong> · Assistente de terminal para trabalhar em um repositório de código.</li><li><strong>Codex</strong> · Agente para implementar mudanças, investigar falhas e executar testes.</li><li><strong>GitHub Copilot</strong> · Sugere trechos de código e responde a perguntas no ambiente de desenvolvimento.</li><li><strong>Gemini CLI</strong> · Leva a assistência do Gemini ao terminal.</li><li><strong>Replit</strong> · Permite criar e executar aplicativos pelo navegador.</li><li><strong>Lovable</strong> · Gera protótipos de aplicações web a partir de uma descrição.</li><li><strong>Bolt.new</strong> · Cria e edita projetos web em um ambiente no navegador.</li><li><strong>v0</strong> · Gera interfaces e aplicações a partir de instruções visuais ou escritas.</li><li><strong>Cline</strong> · Assistente de programação que pode propor edições e comandos no editor.</li></ol>",
+      "<h2 id=\"grupo-2\">Vídeo</h2>",
+      "Se o roteiro já está gravado, experimente um editor com legendas. Para criar uma cena do zero, compare os geradores com a mesma descrição e observe se os objetos mantêm a aparência entre quadros.",
+      "<ol start=\"11\"><li><strong>Runway</strong> · Gera e transforma cenas a partir de imagens ou instruções.</li><li><strong>Kling AI</strong> · Anima imagens e cria sequências de vídeo.</li><li><strong>Veo</strong> · Modelo do Google para geração de vídeo.</li><li><strong>Dream Machine</strong> · Ferramenta da Luma para experimentar movimentos de câmera e animação.</li><li><strong>HeyGen</strong> · Cria apresentações com avatares e oferece tradução de vídeo.</li><li><strong>Synthesia</strong> · Produz vídeos explicativos com apresentadores virtuais.</li><li><strong>Pika</strong> · Cria clipes curtos com efeitos visuais.</li><li><strong>CapCut</strong> · Editor de vídeo com legendas automáticas e recursos de recorte.</li><li><strong>Adobe Firefly</strong> · Inclui geração de vídeo e recursos para criar elementos visuais.</li><li><strong>Hailuo AI</strong> · Cria clipes a partir de texto ou de uma imagem de referência.</li></ol>",
+      "<h2 id=\"grupo-3\">Áudio e música</h2>",
+      "Para uma entrevista, use um trecho com pausas e ruído de fundo. Ouça de fone se a voz continua natural. Antes de publicar uma faixa, confira os direitos de uso e peça autorização para reproduzir a voz de terceiros.",
+      "<ol start=\"21\"><li><strong>ElevenLabs</strong> · Gera locução a partir de texto e oferece recursos de dublagem.</li><li><strong>Suno</strong> · Cria músicas a partir de descrições de estilo e letra.</li><li><strong>Adobe Podcast</strong> · Ajuda a melhorar a clareza de gravações de voz.</li><li><strong>Descript</strong> · Permite editar o áudio alterando a transcrição.</li><li><strong>Auphonic</strong> · Equilibra níveis de volume e trata ruídos de gravações.</li><li><strong>Moises</strong> · Separa voz e instrumentos de uma música.</li><li><strong>Krisp</strong> · Reduz ruído de fundo em chamadas.</li><li><strong>Murf AI</strong> · Transforma roteiros em narrações com vozes sintéticas.</li><li><strong>Speechify</strong> · Lê documentos e textos em voz alta.</li><li><strong>Otter.ai</strong> · Transcreve reuniões e organiza anotações.</li></ol>",
+      "<h2 id=\"grupo-4\">Edição de imagens</h2>",
+      "Faça o teste com um produto de bordas finas, como uma armação de óculos. Amplie a imagem e confira se as hastes e sombras sobreviveram ao recorte.",
+      "<ol start=\"31\"><li><strong>Photoshop</strong> · Permite selecionar objetos e preencher áreas de uma foto.</li><li><strong>Canva</strong> · Combina modelos de design com edição assistida de imagens.</li><li><strong>Lightroom</strong> · Facilita a criação de máscaras e a redução de ruído fotográfico.</li><li><strong>Photoroom</strong> · Cria fotos de produto com fundos personalizados.</li><li><strong>remove.bg</strong> · Recorta o assunto principal e remove o fundo.</li><li><strong>Pixlr</strong> · Oferece edição no navegador e remoção de objetos.</li><li><strong>Fotor</strong> · Reúne retoque de retratos e ajustes automáticos de fotos.</li><li><strong>Topaz Photo</strong> · Ajuda a reduzir ruído e recuperar nitidez aparente.</li><li><strong>Picsart</strong> · Combina recortes e efeitos para composições de redes sociais.</li><li><strong>Luminar Neo</strong> · Aplica ajustes seletivos a retratos e paisagens.</li></ol>",
+      "<h2 id=\"grupo-5\">Pesquisa e trabalho</h2>",
+      "Compare os resumos de um documento público que você conhece. Escolha três afirmações e tente localizar cada uma na fonte original. Evite enviar informações confidenciais a serviços sem aprovação.",
+      "<ol start=\"41\"><li><strong>ChatGPT</strong> · Ajuda a organizar ideias, comparar documentos e redigir versões de um texto.</li><li><strong>Gemini</strong> · Assistente do Google para trabalhar com texto, imagens e arquivos.</li><li><strong>Claude</strong> · Ajuda a sintetizar documentos e revisar argumentos.</li><li><strong>Perplexity</strong> · Pesquisa na web e apresenta links para conferência.</li><li><strong>NotebookLM</strong> · Organiza perguntas e respostas em torno das fontes adicionadas a um caderno.</li><li><strong>Notion AI</strong> · Resume páginas e encontra informações no espaço de trabalho.</li><li><strong>Gamma</strong> · Transforma um roteiro em uma apresentação editável.</li><li><strong>DeepSeek</strong> · Assistente para tarefas de texto, raciocínio e programação.</li><li><strong>Grok</strong> · Ajuda a explorar temas atuais e elaborar rascunhos.</li><li><strong>Microsoft Copilot</strong> · Assistente para pesquisa e produção de conteúdo no ecossistema Microsoft.</li></ol>",
+      "## Como escolher uma IA sem assinar cinco planos?",
+      "Imagine que você precisa publicar uma aula de dois minutos. Se já tem uma gravação e o som ficou ruim, teste primeiro o tratamento de voz. Se o som está bom e falta uma versão curta, priorize a edição. Se a equipe precisa de um roteiro escrito, uma transcrição pode resolver.",
+      "Cronometre a tarefa até a entrega, incluindo correção de nomes, revisão de legendas e exportação. Dez minutos para gerar e trinta para corrigir custam mais tempo do que vinte minutos de trabalho manual. Para documentar um procedimento no navegador, veja também o <a href=\"/blog/tinano-guia-extensao-criar-tutoriais\">guia de criação de tutoriais da Tinano</a>.",
+      "## Outros guias da Tinano",
+      "<ul><li><a href=\"/blog/50-ferramentas-para-windows\">50 ferramentas para Windows: PowerToys e Sysinternals</a></li><li><a href=\"/blog/80-ferramentas-kali-linux\">80 ferramentas do Kali Linux para análise e recuperação</a></li></ul>"
+    ],
+    [
+      [
+        "OpenAI · Codex",
+        "https://openai.com/codex/"
+      ],
+      [
+        "Adobe · Firefly",
+        "https://www.adobe.com/products/firefly.html"
+      ],
+      [
+        "Adobe · Podcast",
+        "https://podcast.adobe.com/"
+      ],
+      [
+        "Google · NotebookLM",
+        "https://notebooklm.google/"
+      ],
+      [
+        "a16z · Panorama de aplicativos de IA",
+        "https://a16z.com/100-gen-ai-apps-7/"
+      ]
+    ],
+    {
+      "date": "2026-12-18"
+    }
+  ],
+  [
+    "guia-windows",
+    "50-ferramentas-para-windows",
+    "Windows",
+    "50 ferramentas para Windows: PowerToys e Sysinternals",
+    "Descubra 50 utilitários da Microsoft para organizar janelas, identificar arquivos em uso, investigar lentidão e entender o consumo de memória no Windows.",
+    "Símbolo do Windows em vidro azul com circuitos",
+    [
+      "O Windows se recusa a apagar um arquivo porque ele está aberto. Você fecha o editor, tenta de novo e a mensagem continua. Antes de reiniciar a máquina, o File Locksmith pode mostrar qual programa ainda está usando o arquivo.",
+      "Esse é um dos 50 utilitários da Microsoft reunidos aqui. O <strong>PowerToys</strong> concentra recursos de uso diário. O <strong>Sysinternals</strong> oferece ferramentas de diagnóstico que você pode obter separadamente ou em conjunto. Confira os requisitos da sua versão do Windows nas páginas oficiais ao final.",
+      "<nav aria-label=\"Índice do guia\"><strong>Ir direto à categoria</strong><ul><li><a href=\"#grupo-1\">Janelas e tela</a></li><li><a href=\"#grupo-2\">Arquivos e edição</a></li><li><a href=\"#grupo-3\">Processos e memória</a></li><li><a href=\"#grupo-4\">Discos e pastas</a></li><li><a href=\"#grupo-5\">Sistema e segurança</a></li></ul></nav>",
+      "<h2 id=\"grupo-1\">Janelas e tela</h2>",
+      "Se você abre sempre as mesmas três janelas, escolha o FancyZones para dividir a tela e o Workspaces para reunir os aplicativos. Para acompanhar só um trecho de uma janela, veja o Crop And Lock.",
+      "<ol start=\"1\"><li><strong>FancyZones</strong> · Divide a tela em regiões para encaixar janelas.</li><li><strong>Always On Top</strong> · Mantém uma janela visível sobre as demais.</li><li><strong>Workspaces</strong> · Abre um conjunto de aplicativos em posições salvas.</li><li><strong>Crop And Lock</strong> · Recorta uma parte de uma janela para acompanhar apenas aquele trecho.</li><li><strong>Window Hopper</strong> · Alterna entre janelas do mesmo aplicativo.</li><li><strong>Grab And Move</strong> · Permite mover janelas sem depender da barra de título.</li><li><strong>Awake</strong> · Mantém o computador acordado por um período escolhido.</li><li><strong>Power Display</strong> · Ajusta controles de monitores compatíveis, como o brilho.</li><li><strong>Light Switch</strong> · Alterna entre temas claro e escuro conforme uma programação.</li><li><strong>Desktops</strong> · Cria áreas de trabalho separadas com o utilitário do Sysinternals.</li></ol>",
+      "<h2 id=\"grupo-2\">Arquivos e edição</h2>",
+      "Para organizar uma pasta de fotos, faça uma cópia e confira a prévia dos novos nomes no PowerRename. Se um arquivo estiver em uso, identifique o programa e salve o trabalho antes de fechá-lo.",
+      "<ol start=\"11\"><li><strong>Advanced Paste</strong> · Converte o conteúdo da área de transferência entre formatos.</li><li><strong>Quick Accent</strong> · Facilita a digitação de caracteres acentuados.</li><li><strong>Text Extractor</strong> · Extrai texto de uma área da tela por reconhecimento óptico.</li><li><strong>Color Picker</strong> · Identifica o código de uma cor exibida na tela.</li><li><strong>ZoomIt</strong> · Amplia e permite anotar a tela durante apresentações.</li><li><strong>Screen Ruler</strong> · Mede distâncias em pixels.</li><li><strong>Image Resizer</strong> · Redimensiona várias imagens pelo menu do Explorador.</li><li><strong>Peek</strong> · Mostra uma prévia de arquivos sem abrir o editor completo.</li><li><strong>PowerRename</strong> · Renomeia vários arquivos com uma regra comum.</li><li><strong>File Locksmith</strong> · Identifica processos que estão usando um arquivo ou uma pasta.</li></ol>",
+      "<h2 id=\"grupo-3\">Processos e memória</h2>",
+      "Use RAMMap para avaliar o computador inteiro. Se a suspeita recair sobre um aplicativo, o VMMap detalha aquele processo. Memória usada como cache, por si só, não comprova uma falha.",
+      "<ol start=\"21\"><li><strong>Process Explorer</strong> · Exibe a árvore de processos e seus recursos abertos.</li><li><strong>Process Monitor</strong> · Registra eventos de arquivos, Registro e processos para investigação.</li><li><strong>RAMMap</strong> · Detalha como o Windows distribui a memória física.</li><li><strong>VMMap</strong> · Mostra a composição da memória virtual de um processo.</li><li><strong>Autoruns</strong> · Lista programas e componentes configurados para iniciar automaticamente.</li><li><strong>Handle</strong> · Exibe identificadores de recursos abertos pelos processos.</li><li><strong>ListDLLs</strong> · Lista bibliotecas carregadas pelos aplicativos.</li><li><strong>PsList</strong> · Apresenta dados de processos em formato de texto.</li><li><strong>ProcDump</strong> · Cria um arquivo de diagnóstico de um processo para análise de falhas.</li><li><strong>DebugView</strong> · Mostra mensagens de depuração emitidas por programas.</li></ol>",
+      "<h2 id=\"grupo-4\">Discos e pastas</h2>",
+      "Um disco cheio e um disco ocupado são problemas diferentes. O DU ajuda a localizar diretórios grandes. O Diskmon mostra atividade de leitura e gravação.",
+      "<ol start=\"31\"><li><strong>Disk2vhd</strong> · Cria um disco virtual a partir de volumes físicos.</li><li><strong>DiskExt</strong> · Mostra em quais discos físicos estão os dados de um volume.</li><li><strong>DiskView</strong> · Exibe a disposição de arquivos nos setores de um volume.</li><li><strong>Diskmon</strong> · Registra atividade de leitura e gravação no disco.</li><li><strong>Disk Usage (DU)</strong> · Calcula o espaço ocupado por diretórios.</li><li><strong>NTFSInfo</strong> · Exibe informações sobre um volume NTFS.</li><li><strong>FindLinks</strong> · Localiza outros caminhos ligados ao mesmo arquivo por links físicos.</li><li><strong>Junction</strong> · Permite consultar e administrar junções entre diretórios.</li><li><strong>PendMoves</strong> · Exibe operações de arquivo previstas para a próxima inicialização.</li><li><strong>Streams</strong> · Identifica fluxos de dados alternativos em arquivos NTFS.</li></ol>",
+      "<h2 id=\"grupo-5\">Sistema e segurança</h2>",
+      "Comece pela pergunta que você quer responder. Para saber que aplicativo mantém uma conexão, consulte o TCPView. Para conferir quem assinou um executável, use o Sigcheck. Uma assinatura válida é apenas uma parte da avaliação.",
+      "<ol start=\"41\"><li><strong>Coreinfo</strong> · Mostra a topologia e os recursos do processador.</li><li><strong>PsInfo</strong> · Resume informações do sistema, como versão e tempo de atividade.</li><li><strong>BgInfo</strong> · Exibe dados escolhidos do computador no papel de parede.</li><li><strong>ClockRes</strong> · Consulta a resolução do relógio do sistema.</li><li><strong>TCPView</strong> · Relaciona conexões de rede aos processos locais.</li><li><strong>PsPing</strong> · Ajuda a medir latência em redes administradas pela equipe.</li><li><strong>Sysmon</strong> · Registra eventos do sistema para monitoramento.</li><li><strong>Sigcheck</strong> · Consulta assinaturas digitais e versões de arquivos.</li><li><strong>AccessEnum</strong> · Resume permissões e destaca diferenças entre pastas ou chaves do Registro.</li><li><strong>LogonSessions</strong> · Mostra sessões de logon ativas e processos associados.</li></ol>",
+      "## Windows lento ao iniciar: qual ferramenta abrir primeiro?",
+      "Se o problema aparece logo após entrar no Windows, consulte o Autoruns para identificar o que inicia junto com o sistema. Depois, observe o consumo no Process Explorer. Anote o nome do programa e o horário antes de mudar qualquer configuração. Evite desativar componentes que você não reconhece.",
+      "Se a lentidão aparece só depois de abrir muitas abas, compare o mesmo trabalho com diferentes quantidades de páginas abertas. A Tinano preparou um <a href=\"/blog/chrome-lento-extensoes-memoria-ram\">teste de consumo de memória no Chrome</a> para esse cenário.",
+      "## Outros guias da Tinano",
+      "<ul><li><a href=\"/blog/50-ferramentas-de-ia\">50 ferramentas de IA para programação, vídeo e áudio</a></li><li><a href=\"/blog/80-ferramentas-kali-linux\">80 ferramentas do Kali Linux para análise e recuperação</a></li></ul>"
+    ],
+    [
+      [
+        "Microsoft · PowerToys",
+        "https://learn.microsoft.com/pt-br/windows/powertoys/"
+      ],
+      [
+        "Microsoft · Catálogo Sysinternals",
+        "https://learn.microsoft.com/pt-br/sysinternals/downloads/"
+      ]
+    ],
+    {
+      "date": "2026-12-18"
+    }
+  ],
+  [
+    "guia-kali-linux",
+    "80-ferramentas-kali-linux",
+    "Segurança",
+    "80 ferramentas do Kali Linux para análise e recuperação",
+    "Consulte 80 ferramentas do Kali Linux por tarefa, da recuperação de arquivos à perícia digital. Entenda diferenças entre TestDisk, PhotoRec e Wireshark.",
+    "Dragão azul estilizado com trilhas de circuitos",
+    [
+      "Você apagou fotos de um cartão ou o computador deixou de reconhecer a partição inteira? Nos dois casos os arquivos somem da tela, mas a primeira ferramenta a consultar pode mudar. O PhotoRec procura conteúdo reconhecível. O TestDisk ajuda a examinar a estrutura das partições.",
+      "Este guia reúne 80 ferramentas e comandos do catálogo do Kali Linux para análise defensiva. Alguns fazem parte do mesmo pacote e podem exigir instalação separada. Use apenas dados, equipamentos e redes próprios ou com autorização.",
+      "<nav aria-label=\"Índice do guia\"><strong>Ir direto à categoria</strong><ul><li><a href=\"#grupo-1\">Discos e imagens</a></li><li><a href=\"#grupo-2\">Recuperação</a></li><li><a href=\"#grupo-3\">Perícia digital</a></li><li><a href=\"#grupo-4\">Arquivos e metadados</a></li><li><a href=\"#grupo-5\">Tráfego de rede</a></li><li><a href=\"#grupo-6\">Capturas de rede</a></li><li><a href=\"#grupo-7\">Proteção do sistema</a></li><li><a href=\"#grupo-8\">Análise de software</a></li></ul></nav>",
+      "<h2 id=\"grupo-1\">Discos e imagens</h2>",
+      "Se há dados importantes em risco, interrompa novas gravações. Trabalhe em uma cópia sempre que possível. Editores de partição podem alterar a mídia original.",
+      "<ol start=\"1\"><li><strong>Guymager</strong> · Interface gráfica para criar imagens forenses de mídias.</li><li><strong>dc3dd</strong> · Cópia de dados com registro e cálculo de hashes.</li><li><strong>dcfldd</strong> · Aquisição de mídia com recursos adicionais de verificação.</li><li><strong>GParted</strong> · Editor gráfico de partições.</li><li><strong>gdisk</strong> · Gerencia tabelas de partição GPT.</li><li><strong>affinfo</strong> · Exibe metadados de imagens no formato AFF.</li><li><strong>affverify</strong> · Verifica a integridade de imagens AFF.</li><li><strong>affconvert</strong> · Converte formatos de imagens forenses compatíveis.</li><li><strong>ewfacquire</strong> · Cria imagens no formato EWF.</li><li><strong>ewfverify</strong> · Confere a integridade de uma imagem EWF.</li></ol>",
+      "<h2 id=\"grupo-2\">Recuperação</h2>",
+      "Se a prioridade são fotos apagadas, o PhotoRec pode encontrar o conteúdo sem recuperar nomes e pastas. Grave o resultado em outra unidade. Se a mídia apresenta falhas físicas, evite tentativas repetidas e procure assistência especializada.",
+      "<ol start=\"11\"><li><strong>TestDisk</strong> · Ajuda a localizar partições perdidas e avaliar estruturas do disco.</li><li><strong>PhotoRec</strong> · Recupera conteúdo por assinaturas de arquivos, inclusive fotos.</li><li><strong>Foremost</strong> · Busca arquivos por padrões de início e fim.</li><li><strong>Scalpel</strong> · Recupera arquivos por padrões configuráveis.</li><li><strong>magicrescue</strong> · Procura conteúdo reconhecível em imagens de disco.</li><li><strong>recoverjpeg</strong> · Especializado na recuperação de imagens JPEG.</li><li><strong>recoverdm</strong> · Tenta copiar dados de mídias com erros de leitura.</li><li><strong>ext4magic</strong> · Auxilia na recuperação em sistemas de arquivos ext3 e ext4.</li><li><strong>extundelete</strong> · Usa informações do diário de ext3 e ext4 para tentar recuperar arquivos apagados.</li><li><strong>tsk_recover</strong> · Exporta arquivos de uma imagem para uma pasta de destino.</li></ol>",
+      "<h2 id=\"grupo-3\">Perícia digital</h2>",
+      "Para responder quando um documento foi alterado, registre o fuso horário e compare os metadados com outras fontes. Uma data isolada não identifica a pessoa responsável.",
+      "<ol start=\"21\"><li><strong>Autopsy</strong> · Interface para investigar evidências digitais.</li><li><strong>Plaso</strong> · Reúne eventos de várias fontes em uma linha do tempo.</li><li><strong>RegRipper</strong> · Extrai informações de arquivos do Registro do Windows.</li><li><strong>memdump</strong> · Copia memória acessível para análise forense autorizada.</li><li><strong>fls</strong> · Lista entradas de arquivos e diretórios de uma imagem.</li><li><strong>mmls</strong> · Apresenta o mapa de partições de uma mídia.</li><li><strong>icat</strong> · Recupera o conteúdo associado a uma entrada de metadados.</li><li><strong>istat</strong> · Exibe metadados de um arquivo específico.</li><li><strong>fsstat</strong> · Resume a estrutura de um sistema de arquivos.</li><li><strong>mactime</strong> · Organiza datas de atividade de arquivos em ordem temporal.</li></ol>",
+      "<h2 id=\"grupo-4\">Arquivos e metadados</h2>",
+      "Um hash criptográfico ajuda a comparar cópias. Para estimar semelhança entre versões diferentes, a finalidade do ssdeep é outra. Guarde os originais para conferência.",
+      "<ol start=\"31\"><li><strong>ExifTool</strong> · Lê metadados de fotos, vídeos e documentos.</li><li><strong>ExifProbe</strong> · Examina a estrutura interna de imagens e informações EXIF.</li><li><strong>PDFiD</strong> · Conta elementos de um PDF úteis para triagem.</li><li><strong>pdf-parser</strong> · Examina objetos individuais de documentos PDF.</li><li><strong>Binwalk</strong> · Identifica formatos e dados incorporados em arquivos binários.</li><li><strong>bulk_extractor</strong> · Organiza vestígios encontrados em conjuntos de dados periciais.</li><li><strong>7zip</strong> · Abre e verifica arquivos compactados.</li><li><strong>GtkHash</strong> · Calcula hashes de arquivos em uma interface gráfica.</li><li><strong>hashdeep</strong> · Compara conjuntos de arquivos por valores de hash.</li><li><strong>ssdeep</strong> · Estima a semelhança entre arquivos mesmo quando há pequenas diferenças.</li></ol>",
+      "<h2 id=\"grupo-5\">Tráfego de rede</h2>",
+      "Para aprender, comece com uma captura didática sem dados pessoais. Compare a visualização gráfica do Wireshark com o resumo em texto do TShark.",
+      "<ol start=\"41\"><li><strong>Wireshark</strong> · Exibe os protocolos de uma captura em uma interface gráfica.</li><li><strong>TShark</strong> · Analisa pacotes em modo texto.</li><li><strong>tcpdump</strong> · Registra e apresenta pacotes de rede.</li><li><strong>tcpflow</strong> · Organiza dados de uma captura em fluxos TCP.</li><li><strong>tcpick</strong> · Acompanha estados de conexões TCP.</li><li><strong>ngrep</strong> · Localiza padrões em pacotes de uma captura.</li><li><strong>netsniff-ng</strong> · Conjunto de utilitários para análise de tráfego.</li><li><strong>ssldump</strong> · Examina informações de sessões SSL e TLS em capturas.</li><li><strong>Snort</strong> · Analisa tráfego com regras de detecção.</li><li><strong>arpwatch</strong> · Acompanha mudanças nas associações entre endereços IP e MAC.</li></ol>",
+      "<h2 id=\"grupo-6\">Capturas de rede</h2>",
+      "Trate o arquivo de captura como um documento sensível. Antes de juntar duas coletas, confira o intervalo e a sincronização dos relógios. Preserve os originais.",
+      "<ol start=\"51\"><li><strong>capinfos</strong> · Resume duração, quantidade de pacotes e tamanho de uma captura.</li><li><strong>captype</strong> · Identifica o formato do arquivo de captura.</li><li><strong>dumpcap</strong> · Grava pacotes em arquivos para análise posterior.</li><li><strong>editcap</strong> · Recorta ou converte cópias de capturas.</li><li><strong>mergecap</strong> · Combina capturas em um arquivo.</li><li><strong>reordercap</strong> · Ordena pacotes por horário.</li><li><strong>text2pcap</strong> · Converte uma representação hexadecimal em uma captura.</li><li><strong>rawshark</strong> · Lê dados brutos de pacotes e apresenta campos de protocolo.</li><li><strong>tcprewrite</strong> · Adapta cópias de capturas para simulações em laboratório.</li><li><strong>tcpprep</strong> · Classifica pacotes para preparar testes controlados.</li></ol>",
+      "<h2 id=\"grupo-7\">Proteção do sistema</h2>",
+      "Um alerta exige contexto. Confira a atualização das bases, a origem do arquivo e o histórico de mudanças antes de concluir que houve um incidente.",
+      "<ol start=\"61\"><li><strong>ClamAV</strong> · Conjunto de ferramentas antivírus para examinar arquivos.</li><li><strong>FreshClam</strong> · Atualiza as bases de assinaturas do ClamAV.</li><li><strong>clamdscan</strong> · Solicita uma verificação ao serviço clamd.</li><li><strong>YARA</strong> · Classifica arquivos por regras de identificação.</li><li><strong>chkrootkit</strong> · Procura indícios associados a rootkits conhecidos.</li><li><strong>rkhunter</strong> · Verifica sinais de alterações suspeitas no sistema.</li><li><strong>Lynis</strong> · Avalia configurações de segurança e sugere revisões.</li><li><strong>Unhide</strong> · Compara fontes do sistema para identificar processos ocultos.</li><li><strong>cryptsetup</strong> · Gerencia volumes criptografados, inclusive LUKS.</li><li><strong>OpenSSL</strong> · Permite consultar certificados e verificar informações criptográficas.</li></ol>",
+      "<h2 id=\"grupo-8\">Análise de software</h2>",
+      "Estude um programa próprio ou de código aberto cuja licença permita a análise. Compare as informações do arquivo em repouso com o comportamento observado em um ambiente de testes.",
+      "<ol start=\"71\"><li><strong>Ghidra</strong> · Ambiente de análise estática de programas.</li><li><strong>radare2</strong> · Conjunto de ferramentas para inspecionar binários.</li><li><strong>Cutter</strong> · Interface gráfica de análise baseada no Rizin.</li><li><strong>Rizin</strong> · Ambiente de análise de formatos executáveis.</li><li><strong>GDB</strong> · Depurador para acompanhar a execução de um programa.</li><li><strong>edb-debugger</strong> · Depurador gráfico para aplicações nativas.</li><li><strong>APKTool</strong> · Decodifica recursos de aplicativos Android.</li><li><strong>JADX</strong> · Apresenta uma representação legível do código de aplicativos Android.</li><li><strong>dex2jar</strong> · Converte arquivos DEX para o formato JAR.</li><li><strong>smali</strong> · Representa instruções Dalvik em formato textual para montagem.</li></ol>",
+      "## Como montar um primeiro exercício de perícia digital?",
+      "Use uma cópia de uma foto sua, sem informações pessoais. Registre o tamanho e o hash SHA-256 com o GtkHash. Crie uma segunda versão em outra resolução e compare os metadados no ExifTool. As imagens podem parecer iguais em uma miniatura e ainda assim ter conteúdos digitais diferentes.",
+      "Anote a ferramenta, a versão, o arquivo examinado e o resultado. A meta é que outra pessoa consiga repetir a comparação. Para entender a proteção das informações ao longo do tempo, leia sobre <a href=\"/blog/seguranca-quantica-criptografia-pos-quantica\">segurança quântica e sigilo de dados</a>.",
+      "## Outros guias da Tinano",
+      "<ul><li><a href=\"/blog/50-ferramentas-de-ia\">50 ferramentas de IA para programação, vídeo e áudio</a></li><li><a href=\"/blog/50-ferramentas-para-windows\">50 ferramentas para Windows: PowerToys e Sysinternals</a></li></ul>"
+    ],
+    [
+      [
+        "Kali Linux · Catálogo de ferramentas",
+        "https://www.kali.org/tools/all-tools/"
+      ],
+      [
+        "CGSecurity · PhotoRec",
+        "https://www.cgsecurity.org/wiki/PhotoRec"
+      ],
+      [
+        "CGSecurity · TestDisk",
+        "https://www.cgsecurity.org/wiki/TestDisk"
+      ],
+      [
+        "Wireshark · Utilitários relacionados",
+        "https://www.wireshark.org/docs/wsug_html_chunked/AppTools.html"
+      ]
+    ],
+    {
+      "date": "2026-12-18"
+    }
+  ],
+  [
     "divulgar-extensoes",
     "onde-divulgar-extensoes-google-chrome",
     "Marketing digital",
