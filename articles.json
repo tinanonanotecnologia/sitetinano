@@ -1,5 +1,51 @@
 [
   [
+    "seguranca-quantica",
+    "seguranca-quantica-criptografia-pos-quantica",
+    "Segurança",
+    "Segurança quântica: como proteger dados de longo prazo",
+    "Entenda o risco de ataques HNDL e veja como preparar VPNs, sites e sistemas da sua empresa para a criptografia pós-quântica.",
+    "Ilustração de um sistema de refrigeração de computador quântico ao lado de servidores",
+    [
+      "Uma clínica envia um exame a um laboratório por uma conexão criptografada. A transmissão leva segundos. O resultado, porém, pode continuar sensível por décadas. Se alguém guardar uma cópia ilegível desse tráfego hoje, por quanto tempo ela continuará protegida?",
+      "Essa diferença entre o tempo de uma conexão e a vida útil da informação explica por que vale incluir a <strong>segurança quântica</strong> no planejamento de uma empresa. Para escolher por onde começar, a primeira pergunta é simples. Quais dados ainda causariam prejuízo se fossem expostos daqui a dez anos?",
+      "## O que é um ataque HNDL?",
+      "Na página sobre <a href=\"https://www.fortinet.com/br/solutions/quantum-security\">segurança quântica da Fortinet</a>, a empresa destaca o risco conhecido como <em>Harvest Now, Decrypt Later</em> (HNDL). A ideia é capturar e armazenar comunicações criptografadas agora, na expectativa de conseguir decifrá-las no futuro.",
+      "Um computador quântico suficientemente poderoso poderia comprometer mecanismos de chave pública usados hoje, como RSA e certos sistemas baseados em curvas elípticas. Ainda não há uma data confiável para isso. A possibilidade de recuperar o conteúdo de uma comunicação gravada depende dos mecanismos que protegeram aquela sessão.",
+      "No exemplo da clínica, atualizar a conexão com o laboratório daqui a cinco anos protegeria as novas transmissões. A atualização não mudaria a proteção das cópias que alguém já tivesse guardado. É por isso que o prazo de sigilo importa.",
+      "## Como funciona a criptografia pós-quântica?",
+      "A criptografia pós-quântica, também chamada de PQC, reúne técnicas projetadas para resistir a ataques de computadores convencionais e quânticos. Elas podem ser implementadas nos equipamentos e programas que usamos hoje, desde que haja suporte adequado.",
+      "Em agosto de 2024, o <a href=\"https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards\">Instituto Nacional de Padrões e Tecnologia dos Estados Unidos (NIST)</a> publicou três padrões iniciais. Eles resolvem problemas diferentes de segurança da informação.",
+      "<ul><li><strong>ML-KEM (FIPS 203)</strong> ajuda duas partes a estabelecer um segredo compartilhado. Esse segredo pode ser usado para derivar as chaves que protegem uma comunicação.</li><li><strong>ML-DSA (FIPS 204) e SLH-DSA (FIPS 205)</strong> são padrões de assinatura digital. Servem, por exemplo, para verificar se uma atualização de software veio de quem a assinou e se o arquivo permaneceu íntegro.</li></ul>",
+      "Essa distinção muda a conversa com o fornecedor. Uma empresa que protege o envio de exames precisa entender como as partes estabelecem as chaves da conexão. Já uma equipe que distribui aplicativos precisa verificar como assina as versões e como os dispositivos validam essas assinaturas.",
+      "## Por onde começar em sites, VPNs e sistemas internos?",
+      "Imagine que a clínica tenha orçamento para revisar apenas uma integração neste mês. O site institucional exibe horários de atendimento. O portal do paciente entrega resultados. Uma VPN conecta o laboratório à rede interna. A equipe pode começar acompanhando o percurso de um único exame.",
+      "<ol><li><strong>Desenhe o caminho dos dados.</strong> Registre a origem, o destino e cada serviço intermediário. Se o portal usa um provedor de nuvem, verifique tanto a conexão do navegador com o provedor quanto a conexão dele com o servidor da clínica.</li><li><strong>Identifique quem controla cada trecho.</strong> Para cada conexão, anote o sistema, a versão, o responsável pelas atualizações e os mecanismos de proteção em uso. Registre o que ainda precisa ser confirmado.</li><li><strong>Priorize o sigilo de longo prazo.</strong> Neste cenário, o portal e a VPN transportam resultados médicos. Eles merecem uma avaliação antes da página pública de horários. Se essa página também receber documentos, a prioridade muda.</li><li><strong>Teste antes de ampliar.</strong> Em um ambiente separado, use dados fictícios e clientes de versões diferentes. Compare tempo de conexão, falhas e reconexões com o comportamento anterior. Defina como voltar à configuração anterior se um equipamento deixar de se conectar.</li></ol>",
+      "## O que perguntar ao fornecedor sobre segurança quântica?",
+      "A Fortinet descreve uma abordagem híbrida, que combina mecanismos tradicionais e pós-quânticos durante a transição. Para saber se essa opção protege uma conexão específica, peça ao fornecedor que identifique as versões compatíveis nas duas pontas.",
+      "Uma pergunta útil para a próxima reunião é esta. <strong>Se o equipamento do laboratório ainda usar a versão antiga, qual proteção a conexão vai negociar e onde conseguimos confirmar o resultado?</strong>",
+      "A resposta deve indicar como verificar a conexão efetiva. Uma opção disponível no painel, sozinha, não demonstra que os dois equipamentos a utilizaram.",
+      "No fim da revisão, a clínica pode registrar uma decisão concreta para cada trecho. Por exemplo, testar a VPN com o laboratório, confirmar a configuração do portal com o provedor e marcar uma data para revisar as pendências. Esse registro já dá à equipe um ponto de partida para a migração."
+    ],
+    [
+      [
+        "Fonte original: Fortinet Brasil — Segurança quântica e ataques HNDL",
+        "https://www.fortinet.com/br/solutions/quantum-security"
+      ],
+      [
+        "NIST — Publicação dos três primeiros padrões pós-quânticos",
+        "https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards"
+      ],
+      [
+        "NIST — Programa de criptografia pós-quântica",
+        "https://www.nist.gov/pqc"
+      ]
+    ],
+    {
+      "date": "2026-12-17"
+    }
+  ],
+  [
     "respiro-ram",
     "respiro-ram-extensao-chrome",
     "Desempenho",

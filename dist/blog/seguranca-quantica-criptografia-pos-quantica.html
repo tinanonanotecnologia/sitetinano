@@ -1,0 +1,91 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta property="og:image:alt" content="Ilustração de um sistema de refrigeração de computador quântico ao lado de servidores"><meta name="robots" content="max-image-preview:large"><title>Segurança quântica: como proteger dados de longo prazo | Tinano</title><meta name="description" content="Entenda o risco de ataques HNDL e veja como preparar VPNs, sites e sistemas da sua empresa para a criptografia pós-quântica."><link rel="canonical" href="https://www.tinano.com.br/blog/seguranca-quantica-criptografia-pos-quantica">
+ <meta property="og:title" content="Segurança quântica: como proteger dados de longo prazo | Tinano"><meta property="og:description" content="Entenda o risco de ataques HNDL e veja como preparar VPNs, sites e sistemas da sua empresa para a criptografia pós-quântica."><meta property="og:image" content="https://www.tinano.com.br/assets/blog/seguranca-quantica.webp"><meta property="og:url" content="https://www.tinano.com.br/blog/seguranca-quantica-criptografia-pos-quantica"><meta property="og:type" content="article">
+ <link rel="icon" href="/favicon.svg"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Cormorant+Garamond:ital,wght@0,500;1,500&display=swap"><style>:root{
+  --navy:#0B1F44; --abyss:#081733; --deep:#0066A8; --blue:#0288D1; --cyan:#00C2E7; --coral:#FF8B61;
+  --paper:#F5F8FC; --white:#FFFFFF; --ink:#0B1F44; --ink-2:#47597A; --mist:#C0CEE4;
+  --line-d:rgba(0,194,231,.18); --line-l:rgba(11,31,68,.12);
+  --f-display:'Lexend','Segoe UI',system-ui,sans-serif;
+  --f-body:'Manrope',system-ui,-apple-system,sans-serif;
+  --f-mono:'JetBrains Mono',ui-monospace,Menlo,monospace;
+  --gutter:clamp(16px,5vw,72px);
+  --seam:clamp(110px,17vh,210px);
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--navy);color:var(--paper);font-family:var(--f-body);font-size:16px;line-height:1.6;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+h1,h2,h3{font-family:var(--f-display);text-wrap:balance;margin:0;letter-spacing:-.02em}
+p{margin:0}
+:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
+::selection{background:var(--cyan);color:var(--navy)}
+.wrap{max-width:1320px;margin-inline:auto;padding-inline:var(--gutter)}
+.eyebrow{font-family:var(--f-mono);font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;display:inline-flex;align-items:center;gap:.7em;color:var(--cyan)}
+.light .eyebrow{color:var(--deep)}
+.eyebrow::before{content:"";width:11px;height:12px;background:currentColor;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+
+
+body{background:var(--paper);color:var(--ink)}
+header,footer{background:var(--abyss);color:white}
+header div,footer div{display:flex;align-items:center;justify-content:space-between;min-height:82px;gap:15px}
+header img{display:block;width:clamp(128px,20vw,162px)}
+header a,footer a{font:500 14px var(--f-display);text-decoration:none}
+header a:hover,footer a:hover{color:var(--cyan)}
+main{padding-block:54px 80px}
+.story{max-width:860px;margin:auto}
+.story h1{font-size:clamp(2rem,4.6vw,3.6rem);line-height:1.1;margin:18px 0}
+.story h2,.related{font-size:clamp(1.4rem,3vw,1.9rem);line-height:1.22;margin:40px 0 16px}
+.story img{width:100%;height:auto;border-radius:20px;margin:28px 0 12px}
+.story p,.story li,.intro{font-size:clamp(1.05rem,1.6vw,1.18rem);line-height:1.78;color:#293d5c;margin:0 0 1em;overflow-wrap:anywhere}
+.story :is(p,h2,ul,ol){max-width:69ch;margin-inline:auto}
+.story h2{max-width:none}
+.story a{color:var(--deep);text-underline-offset:4px}
+.install{display:flex;align-items:center;flex-wrap:wrap;gap:12px 20px;margin:14px 0 30px}
+.story .install a{background:#0b1f44;color:white;padding:14px 20px;border-radius:24px;font:500 1rem var(--f-display);text-decoration:none}
+.story .install a:hover{background:#0066a8}
+.story small{color:var(--ink-2)}
+.story :is(ul,ol){padding-left:24px}
+.story li{margin-bottom:.65em}
+.story code{background:#e2ebf7;padding:2px 5px}
+.intro{max-width:65ch;margin-bottom:35px}
+footer div{flex-wrap:wrap;padding-block:20px}
+</style><link rel="stylesheet" href="/assets/blog/blog.css"><script defer src="/assets/blog/blog.js"></script>
+ <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","url":"https://www.tinano.com.br/blog/seguranca-quantica-criptografia-pos-quantica","name":"Segurança quântica: como proteger dados de longo prazo | Tinano","description":"Entenda o risco de ataques HNDL e veja como preparar VPNs, sites e sistemas da sua empresa para a criptografia pós-quântica.","image":"https://www.tinano.com.br/assets/blog/seguranca-quantica.webp","publisher":{"@type":"Organization","name":"Tinano","url":"https://www.tinano.com.br"},"headline":"Segurança quântica: como proteger dados de longo prazo","articleSection":"Segurança","inLanguage":"pt-BR","author":{"@type":"Organization","name":"Tinano","url":"https://www.tinano.com.br"},"datePublished":"2026-12-17","mainEntityOfPage":"https://www.tinano.com.br/blog/seguranca-quantica-criptografia-pos-quantica"}</script></head>
+ <body class="light"><header><div class="wrap"><a href="/"><img src="/assets/tinano-header-logo.png" alt="Tinano — Início"></a><a href="/blog">← Todos os artigos</a></div></header>
+ <main class="wrap"><article class="story"><a class="eyebrow" href="/blog">Blog Tinano</a>　/　Segurança
+ <h1>Segurança quântica: como proteger dados de longo prazo</h1><small>Equipe Tinano · <time datetime="2026-12-17">17 de dezembro de 2026</time></small>
+ <img src="/assets/blog/seguranca-quantica.webp" width="1440" height="810" alt="Ilustração de um sistema de refrigeração de computador quântico ao lado de servidores">
+ <p>Uma clínica envia um exame a um laboratório por uma conexão criptografada. A transmissão leva segundos. O resultado, porém, pode continuar sensível por décadas. Se alguém guardar uma cópia ilegível desse tráfego hoje, por quanto tempo ela continuará protegida?</p>
+<p>Essa diferença entre o tempo de uma conexão e a vida útil da informação explica por que vale incluir a <strong>segurança quântica</strong> no planejamento de uma empresa. Para escolher por onde começar, a primeira pergunta é simples. Quais dados ainda causariam prejuízo se fossem expostos daqui a dez anos?</p>
+<h2>O que é um ataque HNDL?</h2>
+<p>Na página sobre <a href="https://www.fortinet.com/br/solutions/quantum-security">segurança quântica da Fortinet</a>, a empresa destaca o risco conhecido como <em>Harvest Now, Decrypt Later</em> (HNDL). A ideia é capturar e armazenar comunicações criptografadas agora, na expectativa de conseguir decifrá-las no futuro.</p>
+<p>Um computador quântico suficientemente poderoso poderia comprometer mecanismos de chave pública usados hoje, como RSA e certos sistemas baseados em curvas elípticas. Ainda não há uma data confiável para isso. A possibilidade de recuperar o conteúdo de uma comunicação gravada depende dos mecanismos que protegeram aquela sessão.</p>
+<p>No exemplo da clínica, atualizar a conexão com o laboratório daqui a cinco anos protegeria as novas transmissões. A atualização não mudaria a proteção das cópias que alguém já tivesse guardado. É por isso que o prazo de sigilo importa.</p>
+<h2>Como funciona a criptografia pós-quântica?</h2>
+<p>A criptografia pós-quântica, também chamada de PQC, reúne técnicas projetadas para resistir a ataques de computadores convencionais e quânticos. Elas podem ser implementadas nos equipamentos e programas que usamos hoje, desde que haja suporte adequado.</p>
+<p>Em agosto de 2024, o <a href="https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards">Instituto Nacional de Padrões e Tecnologia dos Estados Unidos (NIST)</a> publicou três padrões iniciais. Eles resolvem problemas diferentes de segurança da informação.</p>
+<ul><li><strong>ML-KEM (FIPS 203)</strong> ajuda duas partes a estabelecer um segredo compartilhado. Esse segredo pode ser usado para derivar as chaves que protegem uma comunicação.</li><li><strong>ML-DSA (FIPS 204) e SLH-DSA (FIPS 205)</strong> são padrões de assinatura digital. Servem, por exemplo, para verificar se uma atualização de software veio de quem a assinou e se o arquivo permaneceu íntegro.</li></ul>
+<p>Essa distinção muda a conversa com o fornecedor. Uma empresa que protege o envio de exames precisa entender como as partes estabelecem as chaves da conexão. Já uma equipe que distribui aplicativos precisa verificar como assina as versões e como os dispositivos validam essas assinaturas.</p>
+<h2>Por onde começar em sites, VPNs e sistemas internos?</h2>
+<p>Imagine que a clínica tenha orçamento para revisar apenas uma integração neste mês. O site institucional exibe horários de atendimento. O portal do paciente entrega resultados. Uma VPN conecta o laboratório à rede interna. A equipe pode começar acompanhando o percurso de um único exame.</p>
+<ol><li><strong>Desenhe o caminho dos dados.</strong> Registre a origem, o destino e cada serviço intermediário. Se o portal usa um provedor de nuvem, verifique tanto a conexão do navegador com o provedor quanto a conexão dele com o servidor da clínica.</li><li><strong>Identifique quem controla cada trecho.</strong> Para cada conexão, anote o sistema, a versão, o responsável pelas atualizações e os mecanismos de proteção em uso. Registre o que ainda precisa ser confirmado.</li><li><strong>Priorize o sigilo de longo prazo.</strong> Neste cenário, o portal e a VPN transportam resultados médicos. Eles merecem uma avaliação antes da página pública de horários. Se essa página também receber documentos, a prioridade muda.</li><li><strong>Teste antes de ampliar.</strong> Em um ambiente separado, use dados fictícios e clientes de versões diferentes. Compare tempo de conexão, falhas e reconexões com o comportamento anterior. Defina como voltar à configuração anterior se um equipamento deixar de se conectar.</li></ol>
+<h2>O que perguntar ao fornecedor sobre segurança quântica?</h2>
+<p>A Fortinet descreve uma abordagem híbrida, que combina mecanismos tradicionais e pós-quânticos durante a transição. Para saber se essa opção protege uma conexão específica, peça ao fornecedor que identifique as versões compatíveis nas duas pontas.</p>
+<p>Uma pergunta útil para a próxima reunião é esta. <strong>Se o equipamento do laboratório ainda usar a versão antiga, qual proteção a conexão vai negociar e onde conseguimos confirmar o resultado?</strong></p>
+<p>A resposta deve indicar como verificar a conexão efetiva. Uma opção disponível no painel, sozinha, não demonstra que os dois equipamentos a utilizaram.</p>
+<p>No fim da revisão, a clínica pode registrar uma decisão concreta para cada trecho. Por exemplo, testar a VPN com o laboratório, confirmar a configuração do portal com o provedor e marcar uma data para revisar as pendências. Esse registro já dá à equipe um ponto de partida para a migração.</p>
+ <h2>Referências</h2><ul><li><a href="https://www.fortinet.com/br/solutions/quantum-security">Fonte original: Fortinet Brasil — Segurança quântica e ataques HNDL</a></li><li><a href="https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards">NIST — Publicação dos três primeiros padrões pós-quânticos</a></li><li><a href="https://www.nist.gov/pqc">NIST — Programa de criptografia pós-quântica</a></li></ul></article>
+ <h2 class="related">Continue lendo</h2><div class="j-grid">
+ <article class="j-item"><a class="j-card" href="/blog/respiro-ram-extensao-chrome">
+ <img src="/assets/blog/respiro-ram.png" width="1280" height="800" loading="lazy" alt="Painel do Respiro RAM com economia automática ativada e limite de 18% de memória disponível">
+ <div class="j-body"><small>Desempenho</small><h3>Respiro RAM: escolha quando o Chrome deve pausar abas</h3><span>Ler artigo　→</span></div>
+ </a></article>
+ <article class="j-item"><a class="j-card" href="/blog/tinano-guia-extensao-criar-tutoriais">
+ <img src="/assets/blog/tinano-guia.png" width="1280" height="800" loading="lazy" alt="Apresentação do Tinano Guia com a segunda etapa de um manual de suporte e o botão Novo chamado destacado">
+ <div class="j-body"><small>Produtividade</small><h3>Tinano Guia: transforme seus cliques em tutoriais no Chrome</h3><span>Ler artigo　→</span></div>
+ </a></article>
+ <article class="j-item"><a class="j-card" href="/blog/extensoes-seo-google-chrome">
+ <img src="/assets/blog/seo.webp" width="1440" height="810" loading="lazy" alt="Profissional revisando uma página de arquitetura no Chrome">
+ <div class="j-body"><small>SEO</small><h3>Extensões de SEO para Chrome: o que verificar em uma página</h3><span>Ler artigo　→</span></div>
+ </a></article></div></main><footer><div class="wrap"><a href="/">Tinano</a><a href="/#contato">Fale com a gente ↗</a></div></footer></body></html>
