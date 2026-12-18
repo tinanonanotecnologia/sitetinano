@@ -1,5 +1,110 @@
 [
   [
+    "divulgar-extensoes",
+    "onde-divulgar-extensoes-google-chrome",
+    "Marketing digital",
+    "10 sites para divulgar extensões do Google Chrome",
+    "Veja onde divulgar extensões do Google Chrome, como adaptar sua apresentação a cada comunidade e como medir visitas, cliques e instalações.",
+    "Dez sites para divulgar extensões, do Product Hunt ao GitHub Discussions, ao lado de uma peça de quebra-cabeça azul",
+    [
+      "Você publica sua extensão na Chrome Web Store, manda o link para alguns amigos e recebe a primeira pergunta difícil. Como chegar a quem tem o problema que ela resolve e nunca ouviu falar do seu projeto?",
+      "Na Tinano, essa pergunta surgiu com o <a href=\"/blog/respiro-ram-extensao-chrome\">Respiro RAM</a> e o <a href=\"/blog/tinano-guia-extensao-criar-tutoriais\">Tinano Guia</a>. Quem quer aliviar a memória do computador costuma falar de abas abertas. Quem precisa treinar uma equipe fala de procedimentos que tem de explicar várias vezes. Embora as duas ferramentas sejam extensões do Chrome, as conversas começam em lugares diferentes.",
+      "<strong>Onde divulgar uma extensão do Google Chrome?</strong> Para um lançamento, considere o Product Hunt. Para alcançar quem já compara ferramentas, comece pelo AlternativeTo. Se você precisa descobrir por que alguém abandonou a primeira configuração, procure uma comunidade do seu público ou abra uma discussão no próprio projeto.",
+      "## Antes de divulgar, teste o caminho até a primeira ação",
+      "A <a href=\"https://developer.chrome.com/docs/webstore/publish\">Chrome Web Store</a> é a loja onde o usuário instala a extensão. Os dez canais abaixo ajudam na descoberta, na troca de experiências ou no suporte. Cada um tem regras próprias. Confira a política da comunidade antes de incluir links.",
+      "Abra a ficha da sua extensão e cubra a descrição com a mão. Só pelo título e pela primeira imagem, alguém consegue dizer para que ela serve? Para o Respiro RAM, uma captura mostrando como escolher os sites que podem ter abas pausadas esclarece uma dúvida concreta. Para o Tinano Guia, vale mostrar o manual pronto ao lado da tarefa que deu origem a ele.",
+      "## 1. Product Hunt para apresentar o lançamento",
+      "Prepare uma sequência curta de imagens que mostre a tarefa, a ferramenta em uso e o resultado. No <a href=\"https://www.producthunt.com/\">Product Hunt</a>, use a descrição curta para explicar o que muda no trabalho de quem instala. Deixe os detalhes técnicos para a apresentação e as respostas aos comentários.",
+      "Para o Tinano Guia, uma abertura possível seria “Grave o caminho para abrir um chamado e transforme os cliques em um manual para a equipe”. A pessoa já consegue imaginar quando usaria a extensão.",
+      "## 2. AlternativeTo para aparecer nas comparações",
+      "No <a href=\"https://alternativeto.net/\">AlternativeTo</a>, pesquise primeiro pelo nome do seu produto para evitar duplicidade. Se ele ainda não estiver listado, entre com uma conta de e-mail verificado, sugira o aplicativo e informe plataformas, licença e funções. A sugestão passa por análise.",
+      "Escolha alternativas que resolvam a mesma tarefa. Para um gerenciador de abas, indique se o usuário escolhe quais sites podem ser pausados e o que acontece quando ele retorna a uma aba. Isso ajuda mais na comparação do que chamar a extensão de “rápida”.",
+      "## 3. Indie Hackers para ouvir outros criadores",
+      "Uma boa conversa com outros desenvolvedores começa com uma decisão que você precisa tomar. No <a href=\"https://www.indiehackers.com/\">Indie Hackers</a>, procure discussões sobre os primeiros minutos de uso de um produto. Explique o que a pessoa vê ao instalar a extensão e onde você suspeita que ela se perde.",
+      "Exemplo de pergunta para o Respiro RAM. “Vocês explicariam o limite de memória antes ou depois de pedir que a pessoa escolha o primeiro site?” Uma resposta pode orientar o próximo teste de interface.",
+      "## 4. TabNews para falar com desenvolvedores brasileiros",
+      "O <a href=\"https://www.tabnews.com.br/\">TabNews</a> acolhe apresentações de projetos próprios quando o autor compartilha conhecimento sobre a execução. Para um pitch técnico, escolha uma decisão de desenvolvimento, explique as alternativas e mostre o que você aprendeu.",
+      "Um tema útil seria “Como evitar que um gerenciador de abas interrompa um formulário em andamento?”. Conte quais situações foram testadas, mostre os limites da solução e convide a comunidade a apontar casos que ficaram de fora.",
+      "## 5. Hacker News para oferecer uma demonstração",
+      "O <a href=\"https://news.ycombinator.com/showhn.html\">Show HN</a> é voltado a projetos que os leitores possam experimentar. Ofereça uma versão funcional, explique em inglês como começar e indique quais navegadores são compatíveis. Uma lista de espera ou um artigo de blog, por si só, não atende ao formato.",
+      "Para facilitar o teste de uma extensão de tutoriais, ofereça uma tarefa curta com dados fictícios. Peça que a pessoa crie um guia de três etapas e relate onde precisou parar para pensar.",
+      "## 6. Reddit para encontrar quem convive com o problema",
+      "No <a href=\"https://www.reddit.com/\">Reddit</a>, busque relatos sobre a tarefa antes de escolher a comunidade. Quem escreve “preciso mostrar o mesmo procedimento para cada funcionário novo” talvez nunca tenha pesquisado por “extensão de captura de tela”.",
+      "Leia as regras locais. Quando a divulgação for permitida, apresente seu vínculo com o projeto e dê uma resposta útil mesmo para quem não clicar. Se a comunidade proibir promoção, respeite a restrição. Evite repetir o mesmo texto em vários grupos.",
+      "## 7. Lemmy para conversar com grupos específicos",
+      "No <a href=\"https://lemmy.world/\">Lemmy</a>, procure uma comunidade com conversas recentes sobre navegadores ou produtividade. Leia a descrição e as regras da comunidade e do servidor. Observe quais dúvidas ficaram sem resposta.",
+      "Uma conversa sobre consumo de memória pode começar com um método para comparar o uso de RAM antes e depois de pausar abas. Apresente as condições do teste e só atribua ganhos à extensão quando tiver medições que sustentem a comparação.",
+      "## 8. DEV Community para ensinar uma técnica",
+      "Na <a href=\"https://dev.to/\">DEV Community</a>, escreva um tutorial que o leitor consiga aproveitar em outro projeto. Os termos da plataforma restringem conteúdo voltado principalmente à promoção ou à geração de links.",
+      "Um artigo sobre criar manuais visuais pode ensinar como dividir uma tarefa longa em etapas, escolher capturas e revisar informações sensíveis. Use exemplos fictícios e deixe claro quando a ferramenta demonstrada é sua.",
+      "## 9. Quora para responder a uma pergunta concreta",
+      "No <a href=\"https://www.quora.com/\">Quora</a>, escolha uma dúvida que você saiba responder por experiência própria. Se alguém pergunta como diminuir o consumo de memória do Chrome, explique primeiro como testar a economia de memória do próprio navegador.",
+      "Se a pergunta exigir controle por site, explique quando uma extensão pode ajudar. Informe que você participa do desenvolvimento e inclua um link apenas quando ele acrescentar informação relevante e as regras permitirem.",
+      "## 10. GitHub Discussions para manter o suporte acessível",
+      "Se o projeto usa o <a href=\"https://github.com/features/discussions\">GitHub Discussions</a>, reúna perguntas recorrentes, avisos e sugestões em categorias fáceis de encontrar. Esse canal é especialmente útil para quem já testou a extensão e encontrou uma dificuldade.",
+      "Abra uma discussão com instruções para relatar um problema. Peça versão do navegador, resultado esperado e o que ocorreu. Oriente a remover dados pessoais das capturas. Quando resolver, registre a solução para o próximo usuário.",
+      "## Como saber qual canal trouxe usuários?",
+      "Faça um teste pequeno. Escolha dois canais e uma ação que represente valor para quem instalou. Para o Tinano Guia, pode ser concluir o primeiro manual. Para o Respiro RAM, configurar o primeiro site autorizado.",
+      "<ol><li><strong>Registre a situação inicial.</strong> Anote as instalações e desinstalações da semana anterior no painel da Chrome Web Store.</li><li><strong>Separe as origens.</strong> Quando um link for permitido, use uma página do seu site com parâmetros de campanha, por exemplo <code>?utm_source=tabnews&amp;utm_medium=community</code>. Configure a análise para contar visitas e cliques no botão da loja, sem incluir identificadores pessoais na URL.</li><li><strong>Compare os sinais.</strong> Se houver muitas visitas e poucos cliques, revise a demonstração. Se as instalações subirem junto com as desinstalações, teste a primeira configuração com alguém que ainda não conhece o produto.</li></ol>",
+      "Imagine que uma publicação traga 80 visitas e 16 cliques para a loja. A taxa de clique é de 20%. Isso ainda não diz quantas pessoas instalaram a extensão. Os <a href=\"https://developer.chrome.com/docs/webstore/metrics/\">relatórios da Chrome Web Store</a> ajudam a acompanhar a evolução geral. Sem uma ligação verificável entre os dois eventos, atribuir as instalações a uma publicação específica seria apenas uma estimativa.",
+      "## Por qual canal começar nesta semana?",
+      "Se você só tem uma tarde, escolha um único problema e grave uma demonstração curta. Para uma extensão que já tem concorrentes conhecidos, prepare a ficha no AlternativeTo. Para uma dúvida técnica que outros desenvolvedores podem ajudar a resolver, escreva um relato no TabNews. Reserve tempo para responder e transforme a primeira dúvida recorrente em uma melhoria na ficha da loja."
+    ],
+    [
+      [
+        "Product Hunt · Lançamento",
+        "https://help.producthunt.com/en/articles/479557-how-to-post-a-product"
+      ],
+      [
+        "AlternativeTo · Comparação de ferramentas",
+        "https://alternativeto.net/faq/"
+      ],
+      [
+        "Indie Hackers · Troca entre criadores",
+        "https://www.indiehackers.com/"
+      ],
+      [
+        "TabNews · Relato técnico em português",
+        "https://www.tabnews.com.br/termos-de-uso"
+      ],
+      [
+        "Hacker News · Demonstração no Show HN",
+        "https://news.ycombinator.com/showhn.html"
+      ],
+      [
+        "Reddit · Comunidades de nicho",
+        "https://support.reddithelp.com/hc/en-us/articles/28012014962580-How-do-I-keep-spam-out-of-my-community"
+      ],
+      [
+        "Lemmy · Debates por tema",
+        "https://lemmy.world/"
+      ],
+      [
+        "DEV Community · Tutoriais técnicos",
+        "https://dev.to/terms"
+      ],
+      [
+        "Quora · Perguntas e respostas",
+        "https://help.quora.com/hc/en-us/articles/9456583756180-Question-and-Answer-Policies"
+      ],
+      [
+        "GitHub Discussions · Suporte e sugestões",
+        "https://docs.github.com/en/discussions"
+      ],
+      [
+        "Chrome Web Store · Publicação",
+        "https://developer.chrome.com/docs/webstore/publish"
+      ],
+      [
+        "Chrome Web Store · Métricas",
+        "https://developer.chrome.com/docs/webstore/metrics/"
+      ]
+    ],
+    {
+      "date": "2026-12-17"
+    }
+  ],
+  [
     "seguranca-quantica",
     "seguranca-quantica-criptografia-pos-quantica",
     "Segurança",
