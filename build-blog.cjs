@@ -1,7 +1,7 @@
 const fs=require('node:fs'), posts=require('./articles.json');
 const root='https://www.tinano.com.br', defaultDate='2026-12-16';
 const url=p=>'/blog/'+p[1], image=p=>'/assets/blog/'+p[0]+(p[8]?.store?'.png':'.webp');
-const resources='<link rel="stylesheet" href="/assets/blog/blog.css"><script defer src="/assets/blog/blog.js"></script>';
+const resources='<script defer src="/assets/analytics.js"></script><link rel="stylesheet" href="/assets/blog/blog.css"><script defer src="/assets/blog/blog.js"></script>';
 const home=fs.readFileSync('index.html','utf8');
 function cards(list,tag='h2'){
  return '<div class="j-grid">'+list.map(p=>`
@@ -83,3 +83,5 @@ for(const prefix of ['','dist/']){
  fs.writeFileSync(prefix+'robots.txt','User-agent: *\nAllow: /\nSitemap: '+root+'/sitemap.xml\n');
 }
 fs.cpSync('assets/blog','dist/assets/blog',{recursive:true});
+
+fs.copyFileSync('assets/analytics.js','dist/assets/analytics.js');
