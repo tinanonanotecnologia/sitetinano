@@ -1,12 +1,12 @@
 const fs=require('node:fs'), posts=require('./articles.json');
 const root='https://www.tinano.com.br', defaultDate='2026-12-16';
-const url=p=>'/blog/'+p[1], image=p=>'/assets/blog/'+p[0]+(p[8]?.store?'.png':'.webp');
+const url=p=>'/blog/'+p[1], image=p=>'/assets/blog/'+p[0]+(p[8]?.video?'.jpg':p[8]?.store?'.png':'.webp');
 const resources='<script defer src="/assets/analytics.js"></script><link rel="stylesheet" href="/assets/blog/blog.css"><script defer src="/assets/blog/blog.js"></script>';
 const home=fs.readFileSync('index.html','utf8');
 function cards(list,tag='h2'){
  return '<div class="j-grid">'+list.map(p=>`
  <article class="j-item"><a class="j-card" href="${url(p)}">
- <img src="${image(p)}" width="${p[8]?.store?1280:1440}" height="${p[8]?.store?800:810}" loading="lazy" alt="${p[5]}">
+ ${p[8]?.video?`<div style="display:flex;align-items:center;justify-content:center;gap:5%;aspect-ratio:16/9;background:linear-gradient(115deg,#061630,#063e74);border-radius:20px 20px 0 0;overflow:hidden;container-type:inline-size"><img src="${image(p)}" alt="" style="width:31.64%;border-radius:0"><div style="font:700 7cqw/1.15 Lexend,sans-serif;color:white">5 sites<br>gratuitos<div style="color:#26efff;font-size:3.6cqw;margin-top:1em">▶ Assistir · 50 s</div></div></div>`:`<img src="${image(p)}" width="${p[8]?.store?1280:1440}" height="${p[8]?.store?800:810}" loading="lazy" alt="${p[5]}">`}
  <div class="j-body"><small>${p[2]}</small><${tag}>${p[3]}</${tag}><span>Ler artigo　→</span></div>
  </a></article>`).join('')+'</div>';
 }
@@ -61,7 +61,7 @@ function page(p){
  if(p)Object.assign(schema,{headline:p[3],articleSection:p[2],inLanguage:"pt-BR",author:schema.publisher,datePublished:date,mainEntityOfPage:root+path});
  const content=p?`<article class="story"><a class="eyebrow" href="/blog">Blog Tinano</a>　/　${p[2]}
  <h1>${p[3]}</h1><small>Equipe Tinano · <time datetime="${date}">${new Date(date+'T12:00:00Z').toLocaleDateString('pt-BR',{dateStyle:'long'})}</time></small>
- <img src="${image(p)}" width="${p[8]?.store?1280:1440}" height="${p[8]?.store?800:810}" alt="${p[5]}">
+ ${product?.video?`<video controls playsinline preload="metadata" aria-label="Tinano em 1 Minuto — cinco sites gratuitos" poster="${image(p)}" width="1080" height="1920" style="display:block;width:min(100%,420px,40vh);height:auto;margin:24px auto;border-radius:18px;background:#061630" src="${product.video}"><a href="${product.video}">Assistir ao vídeo</a></video>`:`<img src="${image(p)}" width="${p[8]?.store?1280:1440}" height="${p[8]?.store?800:810}" alt="${p[5]}">`}
  ${install}${p[6].map(x=>x.startsWith('## ')?'<h2>'+x.slice(3)+'</h2>':x.startsWith('<')?x:'<p>'+x+'</p>').join('\n')}
  ${install}<h2>Referências</h2><ul>${p[7].map(([label,href])=>'<li><a href="'+href+'">'+label+'</a></li>').join('')}</ul></article>
  <h2 class="related">Continue lendo</h2>${cards([...posts.slice(posts.indexOf(p)+1),...posts].slice(0,3),'h3')}`:

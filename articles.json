@@ -1,5 +1,53 @@
 [
   [
+    "5-sites-gratuitos",
+    "5-sites-gratuitos",
+    "Tinano em 1 Minuto",
+    "5 sites gratuitos para editar fotos, juntar PDFs e mais",
+    "Veja em 50 segundos como editar fotos, juntar PDFs, criar fluxogramas, cortar áudio e comprimir imagens no navegador. Confira o passo a passo de cada ferramenta.",
+    "Tinano em 1 Minuto apresenta cinco sites para usar sem instalar programas",
+    [
+      "Antes de pagar por um programa, vale testar se o navegador já dá conta do trabalho. No primeiro episódio do Tinano em 1 Minuto, separamos cinco sites com recursos gratuitos. Veja qual deles resolve a sua tarefa.",
+      "## 1. Como colocar texto em uma foto com o Photopea",
+      "Quer montar uma capa para o Facebook? Abra a foto no <a href=\"https://www.photopea.com/\">Photopea</a>, ajuste o enquadramento e use a ferramenta de texto para escrever o título. Mantenha o texto em uma camada separada. Assim, se precisar mudar a frase amanhã, você preserva a foto. Salve uma cópia em PSD para continuar editando.",
+      "## 2. Como juntar arquivos PDF no iLovePDF",
+      "Para enviar uma proposta com orçamento e portfólio, abra a opção <a href=\"https://www.ilovepdf.com/pt/juntar_pdf\">Juntar PDF</a>. Adicione os arquivos, coloque a proposta primeiro e confira a ordem antes de juntar. O plano gratuito tem <a href=\"https://www.ilovepdf.com/pricing\">limites de uso</a>. Para documentos confidenciais, prefira uma ferramenta local aprovada pela sua empresa.",
+      "## 3. Como desenhar um fluxograma no draw.io",
+      "Abra o <a href=\"https://app.diagrams.net/\">draw.io</a> e crie três caixas para representar pedido, preparo e entrega. Ligue as caixas com setas. Agora pergunte à equipe o que acontece se o produto estiver em falta. Esse desvio costuma revelar uma etapa que faltava no desenho.",
+      "## 4. Como cortar o silêncio de uma gravação no AudioMass",
+      "Abra uma cópia do áudio no <a href=\"https://audiomass.co/\">AudioMass</a>. Selecione o trecho silencioso antes da primeira palavra, escute a seleção e faça o corte. Antes de exportar, confira se a primeira sílaba continua inteira.",
+      "## 5. Como reduzir o tamanho de uma imagem no Squoosh",
+      "Arraste a foto para o <a href=\"https://squoosh.app/\">Squoosh</a> e ajuste a qualidade aos poucos. Use a divisória para comparar os detalhes dos dois lados. Se a imagem tiver letras pequenas, confira a leitura no tamanho em que ela será publicada. Baixe a versão mais leve que ainda preserve esses detalhes.",
+      "Qual dessas tarefas aparece mais no seu dia a dia? Acompanhe o <a href=\"https://www.instagram.com/tinano.com.br/\">Instagram da Tinano</a> para ver os próximos episódios."
+    ],
+    [
+      [
+        "Photopea",
+        "https://www.photopea.com/"
+      ],
+      [
+        "iLovePDF",
+        "https://www.ilovepdf.com/pt/juntar_pdf"
+      ],
+      [
+        "draw.io",
+        "https://app.diagrams.net/"
+      ],
+      [
+        "AudioMass",
+        "https://audiomass.co/"
+      ],
+      [
+        "Squoosh",
+        "https://squoosh.app/"
+      ]
+    ],
+    {
+      "date": "2026-12-18",
+      "video": "/assets/blog/5-sites-gratuitos.mp4"
+    }
+  ],
+  [
     "guia-ia",
     "50-ferramentas-de-ia",
     "Inteligência artificial",
