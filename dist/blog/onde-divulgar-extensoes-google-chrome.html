@@ -27,11 +27,55 @@ p{margin:0}
 
 
 body{background:var(--paper);color:var(--ink)}
-header,footer{background:var(--abyss);color:white}
-header div,footer div{display:flex;align-items:center;justify-content:space-between;min-height:82px;gap:15px}
-header img{display:block;width:clamp(128px,20vw,162px)}
-header a,footer a{font:500 14px var(--f-display);text-decoration:none}
-header a:hover,footer a:hover{color:var(--cyan)}
+/* ---------- header ---------- */
+.hdr{position:fixed;top:0;left:0;right:0;z-index:50;padding-top:env(safe-area-inset-top,0px);transition:background .4s,color .4s,box-shadow .4s;background:rgba(11,31,68,.0)}
+.hdr.scrolled{background:rgba(11,31,68,.62);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line-d)}
+body.on-light .hdr.scrolled{background:rgba(11,31,68,.88);box-shadow:0 1px 0 var(--line-d);color:var(--paper)}
+.hdr-in{display:flex;align-items:center;justify-content:space-between;gap:20px;height:72px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand-logo{display:block;width:180px;height:auto;max-height:68px;object-fit:contain;object-position:left center;flex:none}
+.brand b{font-family:var(--f-display);font-weight:600;font-size:1.45rem;letter-spacing:-.02em;line-height:1}
+.brand small{display:block;font-size:.62rem;letter-spacing:.02em;opacity:.7;margin-top:3px;font-family:var(--f-body)}
+.nav{display:flex;gap:28px;font-family:var(--f-display);font-size:.9rem}
+.nav a{text-decoration:none;opacity:.78;position:relative;padding-block:6px}
+.nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--cyan);transform:scaleX(0);transform-origin:right;transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.nav a:hover{opacity:1}.nav a:hover::after{transform:scaleX(1);transform-origin:left}
+@media (max-width:899px){.nav{display:none}.brand small{display:none}.brand-logo{width:150px;max-height:58px}}
+
+/* ---------- buttons (hexagonais) ---------- */
+.btn{--cut:13px;display:inline-flex;align-items:center;gap:.65em;padding:1em 1.6em;font:600 .95rem/1 var(--f-display);text-decoration:none;border:0;cursor:pointer;clip-path:polygon(var(--cut) 0,calc(100% - var(--cut)) 0,100% 50%,calc(100% - var(--cut)) 100%,var(--cut) 100%,0 50%);transition:background .3s,color .3s;white-space:nowrap}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-coral{background:var(--cyan);color:var(--navy)}
+.btn-coral:hover{background:#7FE6FA}
+.light .btn-coral,body.on-light .hdr .btn-coral{background:var(--navy);color:var(--white)}
+.light .btn-coral:hover,body.on-light .hdr .btn-coral:hover{background:var(--deep)}
+.btn-ghost{background:rgba(0,194,231,.12);color:var(--cyan)}
+.btn-ghost:hover{background:rgba(0,194,231,.22)}
+.btn:focus-visible{outline:none;background:var(--cyan);color:var(--navy)}
+.btn-sm{padding:.8em 1.2em;font-size:.85rem;--cut:10px}
+
+
+html{scroll-padding-top:calc(84px + env(safe-area-inset-top,0px))}
+.hdr{position:sticky;background:var(--abyss);color:white;box-shadow:0 1px 0 var(--line-d)}
+.hdr .btn-coral{background:var(--cyan);color:var(--navy)}
+.hdr .btn-coral:hover,.hdr .btn-coral:focus-visible{background:#7FE6FA}
+.hdr .nav [aria-current]{opacity:1;color:var(--cyan)}
+.compact{display:none}
+@media(max-width:999px){
+ .hdr-in{gap:8px}
+ .hdr-in>.nav{display:none}
+ .compact{display:block;order:3;color:white;font:500 .92rem var(--f-display)}
+ .compact summary{cursor:pointer;padding:12px 5px}
+ .compact .nav{position:absolute;inset:100% 0 auto;display:grid;gap:0;background:var(--abyss);padding:10px var(--gutter);max-height:calc(100dvh - 80px);overflow:auto;box-shadow:0 12px 20px #08173333}
+ .compact .nav a{padding:14px 0;border-top:1px solid var(--line-d)}
+ .hdr .brand-logo{width:clamp(100px,32vw,150px)}
+ .hdr .btn{margin-left:auto;font-size:.8rem;padding:12px}
+}
+@media(max-width:359px){.hdr .btn svg{display:none}.hdr-in{gap:4px}}
+footer{background:var(--abyss);color:white}
+footer div{display:flex;align-items:center;justify-content:space-between;min-height:82px;gap:15px}
+footer a{font:500 14px var(--f-display);text-decoration:none}
+footer a:hover{color:var(--cyan)}
 main{padding-block:54px 80px}
 .story{max-width:860px;margin:auto}
 .story h1{font-size:clamp(2rem,4.6vw,3.6rem);line-height:1.1;margin:18px 0}
@@ -53,7 +97,19 @@ main{padding-block:54px 80px}
 footer div{flex-wrap:wrap;padding-block:20px}
 </style><script defer src="/assets/analytics.js"></script><link rel="stylesheet" href="/assets/blog/blog.css"><script defer src="/assets/blog/blog.js"></script>
  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","url":"https://www.tinano.com.br/blog/onde-divulgar-extensoes-google-chrome","name":"10 sites para divulgar extensões do Google Chrome | Tinano","description":"Veja onde divulgar extensões do Google Chrome, como adaptar sua apresentação a cada comunidade e como medir visitas, cliques e instalações.","image":"https://www.tinano.com.br/assets/blog/divulgar-extensoes.webp","publisher":{"@type":"Organization","name":"Tinano","url":"https://www.tinano.com.br"},"headline":"10 sites para divulgar extensões do Google Chrome","articleSection":"Marketing digital","inLanguage":"pt-BR","author":{"@type":"Organization","name":"Tinano","url":"https://www.tinano.com.br"},"datePublished":"2026-12-17","mainEntityOfPage":"https://www.tinano.com.br/blog/onde-divulgar-extensoes-google-chrome"}</script></head>
- <body class="light"><header><div class="wrap"><a href="/"><img src="/assets/tinano-header-logo.png" alt="Tinano — Início"></a><a href="/blog">← Todos os artigos</a></div></header>
+ <body class="light"><svg aria-hidden="true" width="0" height="0" style="position:absolute"><symbol id="ico-chat" viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-4.6 3.8c-.5.4-1.4.1-1.4-.6V5.5Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8 8.5h8M8 12h5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol></svg><header class="hdr" id="hdr">
+  <div class="wrap hdr-in">
+    <a class="brand" href="/" aria-label="Tinano, início">
+      <img class="brand-logo" src="/assets/tinano-header-logo.png" alt="Tinano — Nano Tecnologia da Informação">
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="/#solucoes">Soluções</a><a href="/#ecossistema">Ecossistema</a><a href="/#processo">Processo</a><a href="/blog" aria-current="page">Blog</a><a href="/#faq">Dúvidas</a><a href="/#contato">Contato</a>
+    </nav><details class="compact"><summary>Menu</summary><nav class="nav" aria-label="Principal">
+      <a href="/#solucoes">Soluções</a><a href="/#ecossistema">Ecossistema</a><a href="/#processo">Processo</a><a href="/blog" aria-current="page">Blog</a><a href="/#faq">Dúvidas</a><a href="/#contato">Contato</a>
+    </nav></details>
+    <a class="btn btn-coral btn-sm magnetic" href="https://wa.me/5544988395181?text=Ol%C3%A1%2C%20Tinano!%20Quero%20conversar%20sobre%20um%20projeto." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#ico-chat"/></svg>WhatsApp</a>
+  </div>
+</header>
  <main class="wrap"><article class="story"><a class="eyebrow" href="/blog">Blog Tinano</a>　/　Marketing digital
  <h1>10 sites para divulgar extensões do Google Chrome</h1><small>Equipe Tinano · <time datetime="2026-12-17">17 de dezembro de 2026</time></small>
  <img src="/assets/blog/divulgar-extensoes.webp" width="1440" height="810" alt="Dez sites para divulgar extensões, do Product Hunt ao GitHub Discussions, ao lado de uma peça de quebra-cabeça azul">

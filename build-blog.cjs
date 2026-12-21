@@ -24,13 +24,41 @@ const html=home.includes(start)?home.slice(0,home.indexOf(start))+block+home.sli
 if(!html.includes(block))throw Error('Blog section missing');
 const base=home.slice(home.indexOf(':root{'),home.indexOf('/* ---------- canvas'));
 const fonts=home.split('\n').find(x=>x.includes('fonts.googleapis.com/css'));
+// Reuse the home navigation and its styles in both blog templates.
+const headerCSS=html.slice(html.indexOf('/* ---------- header ---------- */'),html.indexOf('/* ---------- sections ---------- */'));
+const chat=html.match(/<symbol id="ico-chat"[^>]*>[\s\S]*?<\/symbol>/)[0];
+const header=html.match(/<header class="hdr"[^>]*>[\s\S]*?<\/header>/)[0]
+ .replace('src="assets/', 'src="/assets/')
+ .replace(/<a href="#blog">/, '<a href="/blog" aria-current="page">')
+ .replace(/(<a[^>]* href=")#([^"]+)"/g, '$1/#$2"')
+ .replace('href="/#topo"', 'href="/"');
+const navigation=header.match(/<nav[^>]*>[\s\S]*?<\/nav>/)[0];
+const menu='<svg aria-hidden="true" width="0" height="0" style="position:absolute">'+chat+'</svg>'+
+ header.replace(navigation,navigation+'<details class="compact"><summary>Menu</summary>'+navigation+'</details>');
 const style=`
 body{background:var(--paper);color:var(--ink)}
-header,footer{background:var(--abyss);color:white}
-header div,footer div{display:flex;align-items:center;justify-content:space-between;min-height:82px;gap:15px}
-header img{display:block;width:clamp(128px,20vw,162px)}
-header a,footer a{font:500 14px var(--f-display);text-decoration:none}
-header a:hover,footer a:hover{color:var(--cyan)}
+${headerCSS}
+html{scroll-padding-top:calc(84px + env(safe-area-inset-top,0px))}
+.hdr{position:sticky;background:var(--abyss);color:white;box-shadow:0 1px 0 var(--line-d)}
+.hdr .btn-coral{background:var(--cyan);color:var(--navy)}
+.hdr .btn-coral:hover,.hdr .btn-coral:focus-visible{background:#7FE6FA}
+.hdr .nav [aria-current]{opacity:1;color:var(--cyan)}
+.compact{display:none}
+@media(max-width:999px){
+ .hdr-in{gap:8px}
+ .hdr-in>.nav{display:none}
+ .compact{display:block;order:3;color:white;font:500 .92rem var(--f-display)}
+ .compact summary{cursor:pointer;padding:12px 5px}
+ .compact .nav{position:absolute;inset:100% 0 auto;display:grid;gap:0;background:var(--abyss);padding:10px var(--gutter);max-height:calc(100dvh - 80px);overflow:auto;box-shadow:0 12px 20px #08173333}
+ .compact .nav a{padding:14px 0;border-top:1px solid var(--line-d)}
+ .hdr .brand-logo{width:clamp(100px,32vw,150px)}
+ .hdr .btn{margin-left:auto;font-size:.8rem;padding:12px}
+}
+@media(max-width:359px){.hdr .btn svg{display:none}.hdr-in{gap:4px}}
+footer{background:var(--abyss);color:white}
+footer div{display:flex;align-items:center;justify-content:space-between;min-height:82px;gap:15px}
+footer a{font:500 14px var(--f-display);text-decoration:none}
+footer a:hover{color:var(--cyan)}
 main{padding-block:54px 80px}
 .story{max-width:860px;margin:auto}
 .story h1{font-size:clamp(2rem,4.6vw,3.6rem);line-height:1.1;margin:18px 0}
@@ -72,7 +100,7 @@ function page(p){
  <meta property="og:title" content="${title}"><meta property="og:description" content="${desc}"><meta property="og:image" content="${photo}"><meta property="og:url" content="${root+path}"><meta property="og:type" content="${p?'article':'website'}">
  <link rel="icon" href="/favicon.svg">${fonts}<style>${base+style}</style>${resources}
  <script type="application/ld+json">${JSON.stringify(schema)}</script></head>
- <body class="light"><header><div class="wrap"><a href="/"><img src="/assets/tinano-header-logo.png" alt="Tinano — Início"></a><a href="${p?'/blog':'/'}">← ${p?'Todos os artigos':'Página inicial'}</a></div></header>
+ <body class="light">${menu}
  <main class="wrap">${content}</main><footer><div class="wrap"><a href="/">Tinano</a><a href="/#contato">Fale com a gente ↗</a></div></footer></body></html>`;
 }
 for(const prefix of ['','dist/']){
