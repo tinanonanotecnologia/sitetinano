@@ -1,0 +1,7 @@
+@media (hover: hover) and (pointer: fine) and (forced-colors: none) {
+  html, body { cursor: url("/assets/nano.png") 1 1, auto; }
+  body :is(a[href],button,summary,[role="button"],.btn,.copy,.burger,.faq summary,.compact summary):not(:disabled) {
+    cursor: url("/assets/nano-link.png") 1 1, pointer;
+  }
+  :is(input,textarea,select,video,[contenteditable="true"]) { cursor: auto; }
+}

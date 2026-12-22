@@ -336,16 +336,9 @@ body.on-light .hud b{color:var(--deep)}
 @keyframes pulse{0%{opacity:.6;transform:scale(.6)}70%,100%{opacity:0;transform:scale(1.05)}}
 .wa-float:focus-visible{outline:none;background:var(--cyan)}
 
-/* ---------- cursor ---------- */
-.cur,.cur-ring{position:fixed;top:0;left:0;z-index:100;pointer-events:none;display:none}
-.has-cursor .cur,.has-cursor .cur-ring{display:block}
-.cur{width:8px;height:8px;margin:-4px 0 0 -4px;border-radius:50%;background:var(--cyan);box-shadow:0 0 0 2px rgba(11,31,68,.35)}
-.cur-ring{width:38px;height:38px;margin:-19px 0 0 -19px;border:1.5px solid var(--cyan);clip-path:none;border-radius:50%;transition:width .3s,height .3s,margin .3s,border-color .3s,opacity .3s;opacity:.7}
-.cur-ring.big{width:64px;height:64px;margin:-32px 0 0 -32px;border-color:var(--blue)}
-
 @media (prefers-reduced-motion:reduce){.wa-float::after{animation:none}*{scroll-behavior:auto}}
 </style>
-<link rel="stylesheet" href="/assets/blog/blog.css"><script defer src="/assets/blog/blog.js"></script><script defer src="/assets/analytics.js"></script></head>
+<link rel="stylesheet" href="/assets/blog/blog.css"><script defer src="/assets/blog/blog.js"></script><script defer src="/assets/analytics.js"></script><link rel="stylesheet" href="/assets/nano.css"></head>
 <body>
 
 
@@ -370,7 +363,6 @@ body.on-light .hud b{color:var(--deep)}
 </svg>
 
 <canvas id="gl" aria-hidden="true"></canvas>
-<div class="cur" aria-hidden="true"></div><div class="cur-ring" aria-hidden="true"></div>
 
 <header class="hdr" id="hdr">
   <div class="wrap hdr-in">
@@ -1033,12 +1025,6 @@ if(!reduce){
 
 /* ---------- microinterações ---------- */
 if(fine&&!reduce){
-  document.body.classList.add('has-cursor');
-  const dot=$('.cur'),ringEl=$('.cur-ring');
-  const dx=gsap.quickTo(dot,'x',{duration:.08}),dy=gsap.quickTo(dot,'y',{duration:.08});
-  const rxq=gsap.quickTo(ringEl,'x',{duration:.45,ease:M.out}),ryq=gsap.quickTo(ringEl,'y',{duration:.45,ease:M.out});
-  addEventListener('pointermove',e=>{dx(e.clientX);dy(e.clientY);rxq(e.clientX);ryq(e.clientY)},{passive:true});
-  $$('a,button,summary,.hcard').forEach(el=>{el.addEventListener('pointerenter',()=>ringEl.classList.add('big'));el.addEventListener('pointerleave',()=>ringEl.classList.remove('big'))});
   $$('.magnetic').forEach(el=>{
     el.addEventListener('pointermove',e=>{const r=el.getBoundingClientRect();gsap.to(el,{x:(e.clientX-r.left-r.width/2)*.28,y:(e.clientY-r.top-r.height/2)*.35,duration:.4,ease:M.out})});
     el.addEventListener('pointerleave',()=>gsap.to(el,{x:0,y:0,duration:.7,ease:'elastic.out(1,.45)'}));
