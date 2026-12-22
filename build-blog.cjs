@@ -1,12 +1,34 @@
 const fs=require('node:fs'), posts=require('./articles.json');
 const root='https://www.tinano.com.br', defaultDate='2026-12-16';
+
+// Preserve the first publication time across builds. Backdated videos need an explicit timestamp.
+const videoDates = require('./video-dates.json');
+const brazilTime = new Intl.DateTimeFormat('sv-SE', {
+  timeZone:'America/Sao_Paulo', dateStyle:'short', timeStyle:'medium', hourCycle:'h23'
+});
+const now = brazilTime.format(new Date()).replace(' ','T')+'-03:00';
+let added=false;
+for(const post of posts){
+ const data=post[8];
+ if(!data?.video) continue;
+ const stamp=data.uploadDate || videoDates[data.video] || now;
+ if(!/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}-03:00$/.test(stamp) ||
+    !Number.isFinite(Date.parse(stamp)) ||
+    brazilTime.format(new Date(stamp)).replace(' ','T')+'-03:00'!==stamp ||
+    (!data.uploadDate && !videoDates[data.video] && data.date && !stamp.startsWith(data.date+'T'))){
+   throw new Error('Informe uploadDate no formato AAAA-MM-DDTHH:mm:ss-03:00 para '+data.video);
+ }
+ if(videoDates[data.video]!==stamp){videoDates[data.video]=stamp;added=true}
+ data.date ||= stamp.slice(0,10);
+}
+if(added) fs.writeFileSync('video-dates.json',JSON.stringify(videoDates,null,2)+'\n');
 const url=p=>'/blog/'+p[1], image=p=>'/assets/blog/'+p[0]+(p[8]?.video?'.jpg':p[8]?.store?'.png':'.webp');
 const resources='<script defer src="/assets/analytics.js"></script><link rel="stylesheet" href="/assets/blog/blog.css"><script defer src="/assets/blog/blog.js"></script>';
 const home=fs.readFileSync('index.html','utf8');
 function cards(list,tag='h2'){
  return '<div class="j-grid">'+list.map(p=>`
  <article class="j-item"><a class="j-card" href="${url(p)}">
- ${p[8]?.video?`<div style="display:flex;align-items:center;justify-content:center;gap:5%;aspect-ratio:16/9;background:linear-gradient(115deg,#061630,#063e74);border-radius:20px 20px 0 0;overflow:hidden;container-type:inline-size"><img src="${image(p)}" alt="" style="width:31.64%;border-radius:0"><div style="font:700 7cqw/1.15 Lexend,sans-serif;color:white">${p[8].card||'5 sites<br>gratuitos'}<div style="color:#26efff;font-size:3.6cqw;margin-top:1em">▶ Assistir · ${p[8].duration||50} s</div></div></div>`:`<img src="${image(p)}" width="${p[8]?.store?1280:1440}" height="${p[8]?.store?800:810}" loading="lazy" alt="${p[5]}">`}
+ ${p[8]?.video?`<div style="display:flex;align-items:center;justify-content:center;gap:5%;aspect-ratio:16/9;background:linear-gradient(115deg,#061630,#063e74);border-radius:20px 20px 0 0;overflow:hidden;container-type:inline-size"><img src="${image(p)}" alt="" style="width:31.64%;border-radius:0"><div style="font:700 7cqw/1.15 Lexend,sans-serif;color:white">${p[8].card||'5 sites<br>gratuitos'}<div style="color:#26efff;font-size:3.6cqw;margin-top:1em">▶ Assistir${p[8].duration?' · '+p[8].duration+' s':''}</div></div></div>`:`<img src="${image(p)}" width="${p[8]?.store?1280:1440}" height="${p[8]?.store?800:810}" loading="lazy" alt="${p[5]}">`}
  <div class="j-body"><small>${p[2]}</small><${tag}>${p[3]}</${tag}><span>Ler artigo　→</span></div>
  </a></article>`).join('')+'</div>';
 }
@@ -111,9 +133,9 @@ function page(p){
  const photo=root+image(p||posts[0]);
  const schema={'@context':'https://schema.org','@type':p?'BlogPosting':'Blog',url:root+path,name:title,description:desc,image:photo, publisher:{'@type':'Organization',name:'Tinano',url:root+'/', '@id':root+'/#tinano',logo:root+'/assets/tinano-header-logo.png'}};
  if(p)Object.assign(schema,{headline:p[3],articleSection:p[2],inLanguage:"pt-BR",author:{'@type':'Organization',name:'Equipe Tinano',url:root+'/blog#equipe'},isPartOf:{'@type':'Blog',url:root+'/blog',name:'Blog Tinano'},datePublished:date,mainEntityOfPage:root+path});
- if(product?.video && product.duration) schema.video={
+ if(product?.video) schema.video={
    '@type':'VideoObject',name:p[5],description:desc,thumbnailUrl:photo,
-   contentUrl:root+product.video,uploadDate:date,duration:'PT'+product.duration+'S'
+   contentUrl:root+product.video,uploadDate:videoDates[product.video],duration:product.duration?'PT'+product.duration+'S':undefined
  };
  const content=p?`<article class="story"><a class="eyebrow" href="/blog">Blog Tinano</a>　/　${p[2]}
  <h1>${p[3]}</h1><small><a rel="author" href="/blog#equipe">Equipe Tinano</a> · <time datetime="${date}">${new Date(date+'T12:00:00Z').toLocaleDateString('pt-BR',{dateStyle:'long'})}</time></small>
