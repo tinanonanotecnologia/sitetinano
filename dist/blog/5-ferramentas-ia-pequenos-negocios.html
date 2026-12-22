@@ -1,0 +1,155 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta property="og:image:alt" content="Tinano em 1 Minuto — episódio 02 sobre cinco ferramentas de IA"><meta name="robots" content="max-image-preview:large"><title>5 ferramentas de IA para divulgar seu pequeno negócio | Tinano</title><meta name="description" content="Veja como usar ChatGPT, Claude, Perplexity, ElevenLabs e Runway para criar posts e vídeos para sua empresa, com cinco exemplos de comandos para testar."><link rel="canonical" href="https://www.tinano.com.br/blog/5-ferramentas-ia-pequenos-negocios">
+ <meta property="og:title" content="5 ferramentas de IA para divulgar seu pequeno negócio | Tinano"><meta property="og:description" content="Veja como usar ChatGPT, Claude, Perplexity, ElevenLabs e Runway para criar posts e vídeos para sua empresa, com cinco exemplos de comandos para testar."><meta property="og:image" content="https://www.tinano.com.br/assets/blog/tinano-ep02.jpg"><meta property="og:url" content="https://www.tinano.com.br/blog/5-ferramentas-ia-pequenos-negocios"><meta property="og:type" content="article">
+ <link rel="icon" href="/favicon.svg"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Cormorant+Garamond:ital,wght@0,500;1,500&display=swap"><style>:root{
+  --navy:#0B1F44; --abyss:#081733; --deep:#0066A8; --blue:#0288D1; --cyan:#00C2E7; --coral:#FF8B61;
+  --paper:#F5F8FC; --white:#FFFFFF; --ink:#0B1F44; --ink-2:#47597A; --mist:#C0CEE4;
+  --line-d:rgba(0,194,231,.18); --line-l:rgba(11,31,68,.12);
+  --f-display:'Lexend','Segoe UI',system-ui,sans-serif;
+  --f-body:'Manrope',system-ui,-apple-system,sans-serif;
+  --f-mono:'JetBrains Mono',ui-monospace,Menlo,monospace;
+  --gutter:clamp(16px,5vw,72px);
+  --seam:clamp(110px,17vh,210px);
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--navy);color:var(--paper);font-family:var(--f-body);font-size:16px;line-height:1.6;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+h1,h2,h3{font-family:var(--f-display);text-wrap:balance;margin:0;letter-spacing:-.02em}
+p{margin:0}
+:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
+::selection{background:var(--cyan);color:var(--navy)}
+.wrap{max-width:1320px;margin-inline:auto;padding-inline:var(--gutter)}
+.eyebrow{font-family:var(--f-mono);font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;display:inline-flex;align-items:center;gap:.7em;color:var(--cyan)}
+.light .eyebrow{color:var(--deep)}
+.eyebrow::before{content:"";width:11px;height:12px;background:currentColor;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+
+
+body{background:var(--paper);color:var(--ink)}
+/* ---------- header ---------- */
+.hdr{position:fixed;top:0;left:0;right:0;z-index:50;padding-top:env(safe-area-inset-top,0px);transition:background .4s,color .4s,box-shadow .4s;background:rgba(11,31,68,.0)}
+.hdr.scrolled{background:rgba(11,31,68,.62);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line-d)}
+body.on-light .hdr.scrolled{background:rgba(11,31,68,.88);box-shadow:0 1px 0 var(--line-d);color:var(--paper)}
+.hdr-in{display:flex;align-items:center;justify-content:space-between;gap:20px;height:72px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand-logo{display:block;width:180px;height:auto;max-height:68px;object-fit:contain;object-position:left center;flex:none}
+.brand b{font-family:var(--f-display);font-weight:600;font-size:1.45rem;letter-spacing:-.02em;line-height:1}
+.brand small{display:block;font-size:.62rem;letter-spacing:.02em;opacity:.7;margin-top:3px;font-family:var(--f-body)}
+.nav{display:flex;gap:28px;font-family:var(--f-display);font-size:.9rem}
+.nav a{text-decoration:none;opacity:.78;position:relative;padding-block:6px}
+.nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--cyan);transform:scaleX(0);transform-origin:right;transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.nav a:hover{opacity:1}.nav a:hover::after{transform:scaleX(1);transform-origin:left}
+@media (max-width:899px){.nav{display:none}.brand small{display:none}.brand-logo{width:150px;max-height:58px}}
+
+/* ---------- buttons (hexagonais) ---------- */
+.btn{--cut:13px;display:inline-flex;align-items:center;gap:.65em;padding:1em 1.6em;font:600 .95rem/1 var(--f-display);text-decoration:none;border:0;cursor:pointer;clip-path:polygon(var(--cut) 0,calc(100% - var(--cut)) 0,100% 50%,calc(100% - var(--cut)) 100%,var(--cut) 100%,0 50%);transition:background .3s,color .3s;white-space:nowrap}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-coral{background:var(--cyan);color:var(--navy)}
+.btn-coral:hover{background:#7FE6FA}
+.light .btn-coral,body.on-light .hdr .btn-coral{background:var(--navy);color:var(--white)}
+.light .btn-coral:hover,body.on-light .hdr .btn-coral:hover{background:var(--deep)}
+.btn-ghost{background:rgba(0,194,231,.12);color:var(--cyan)}
+.btn-ghost:hover{background:rgba(0,194,231,.22)}
+.btn:focus-visible{outline:none;background:var(--cyan);color:var(--navy)}
+.btn-sm{padding:.8em 1.2em;font-size:.85rem;--cut:10px}
+
+
+html{scroll-padding-top:calc(84px + env(safe-area-inset-top,0px))}
+.hdr{position:sticky;background:var(--abyss);color:white;box-shadow:0 1px 0 var(--line-d)}
+.hdr .btn-coral{background:var(--cyan);color:var(--navy)}
+.hdr .btn-coral:hover,.hdr .btn-coral:focus-visible{background:#7FE6FA}
+.hdr .nav [aria-current]{opacity:1;color:var(--cyan)}
+.compact{display:none}
+@media(max-width:999px){
+ .hdr-in{gap:8px}
+ .hdr-in>.nav{display:none}
+ .compact{display:block;order:3;color:white;font:500 .92rem var(--f-display)}
+ .compact summary{cursor:pointer;padding:12px 5px}
+ .compact .nav{position:absolute;inset:100% 0 auto;display:grid;gap:0;background:var(--abyss);padding:10px var(--gutter);max-height:calc(100dvh - 80px);overflow:auto;box-shadow:0 12px 20px #08173333}
+ .compact .nav a{padding:14px 0;border-top:1px solid var(--line-d)}
+ .hdr .brand-logo{width:clamp(100px,32vw,150px)}
+ .hdr .btn{margin-left:auto;font-size:.8rem;padding:12px}
+}
+@media(max-width:359px){.hdr .btn svg{display:none}.hdr-in{gap:4px}}
+footer{background:var(--abyss);color:white}
+footer div{display:flex;align-items:center;justify-content:space-between;min-height:82px;gap:15px}
+footer a{font:500 14px var(--f-display);text-decoration:none}
+footer a:hover{color:var(--cyan)}
+main{padding-block:54px 80px}
+.story{max-width:860px;margin:auto}
+.story h1{font-size:clamp(2rem,4.6vw,3.6rem);line-height:1.1;margin:18px 0}
+.story h2,.related{font-size:clamp(1.4rem,3vw,1.9rem);line-height:1.22;margin:40px 0 16px}
+.story nav{background:white;padding:22px;border-radius:16px;margin-block:28px}.story nav ul{columns:2;column-width:230px;margin-bottom:0}.story nav li{break-inside:avoid}.story ol li::marker{font-weight:700;color:var(--deep)}.story ol[start]{padding-left:38px}.story h2[id]{scroll-margin-top:25px}
+.story img{width:100%;height:auto;border-radius:20px;margin:28px 0 12px}
+.story p,.story li,.intro{font-size:clamp(1.05rem,1.6vw,1.18rem);line-height:1.78;color:#293d5c;margin:0 0 1em;overflow-wrap:anywhere}
+.story :is(p,h2,ul,ol){max-width:69ch;margin-inline:auto}
+.story h2{max-width:none}
+.story a{color:var(--deep);text-underline-offset:4px}
+.install{display:flex;align-items:center;flex-wrap:wrap;gap:12px 20px;margin:14px 0 30px}
+.story .install a{background:#0b1f44;color:white;padding:14px 20px;border-radius:24px;font:500 1rem var(--f-display);text-decoration:none}
+.story .install a:hover{background:#0066a8}
+.story small{color:var(--ink-2)}
+.story :is(ul,ol){padding-left:24px}
+.story li{margin-bottom:.65em}
+.story code{background:#e2ebf7;padding:2px 5px}
+.intro{max-width:65ch;margin-bottom:35px}
+footer div{flex-wrap:wrap;padding-block:20px}
+</style><script defer src="/assets/analytics.js"></script><link rel="stylesheet" href="/assets/blog/blog.css"><script defer src="/assets/blog/blog.js"></script>
+ <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","url":"https://www.tinano.com.br/blog/5-ferramentas-ia-pequenos-negocios","name":"5 ferramentas de IA para divulgar seu pequeno negócio | Tinano","description":"Veja como usar ChatGPT, Claude, Perplexity, ElevenLabs e Runway para criar posts e vídeos para sua empresa, com cinco exemplos de comandos para testar.","image":"https://www.tinano.com.br/assets/blog/tinano-ep02.jpg","publisher":{"@type":"Organization","name":"Tinano","url":"https://www.tinano.com.br"},"headline":"5 ferramentas de IA para divulgar seu pequeno negócio","articleSection":"Tinano em 1 Minuto","inLanguage":"pt-BR","author":{"@type":"Organization","name":"Tinano","url":"https://www.tinano.com.br"},"datePublished":"2026-12-22","mainEntityOfPage":"https://www.tinano.com.br/blog/5-ferramentas-ia-pequenos-negocios","video":{"@type":"VideoObject","name":"Tinano em 1 Minuto — episódio 02 sobre cinco ferramentas de IA","description":"Veja como usar ChatGPT, Claude, Perplexity, ElevenLabs e Runway para criar posts e vídeos para sua empresa, com cinco exemplos de comandos para testar.","thumbnailUrl":"https://www.tinano.com.br/assets/blog/tinano-ep02.jpg","contentUrl":"https://www.tinano.com.br/assets/blog/tinano-ep02.mp4","uploadDate":"2026-12-22","duration":"PT41S"}}</script></head>
+ <body class="light"><svg aria-hidden="true" width="0" height="0" style="position:absolute"><symbol id="ico-chat" viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-4.6 3.8c-.5.4-1.4.1-1.4-.6V5.5Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8 8.5h8M8 12h5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol></svg><header class="hdr" id="hdr">
+  <div class="wrap hdr-in">
+    <a class="brand" href="/" aria-label="Tinano, início">
+      <img class="brand-logo" src="/assets/tinano-header-logo.png" alt="Tinano — Nano Tecnologia da Informação">
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="/#solucoes">Soluções</a><a href="/#ecossistema">Ecossistema</a><a href="/#processo">Processo</a><a href="/blog" aria-current="page">Blog</a><a href="/#faq">Dúvidas</a><a href="/#contato">Contato</a>
+    </nav><details class="compact"><summary>Menu</summary><nav class="nav" aria-label="Principal">
+      <a href="/#solucoes">Soluções</a><a href="/#ecossistema">Ecossistema</a><a href="/#processo">Processo</a><a href="/blog" aria-current="page">Blog</a><a href="/#faq">Dúvidas</a><a href="/#contato">Contato</a>
+    </nav></details>
+    <a class="btn btn-coral btn-sm magnetic" href="https://wa.me/5544988395181?text=Ol%C3%A1%2C%20Tinano!%20Quero%20conversar%20sobre%20um%20projeto." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#ico-chat"/></svg>WhatsApp</a>
+  </div>
+</header>
+ <main class="wrap"><article class="story"><a class="eyebrow" href="/blog">Blog Tinano</a>　/　Tinano em 1 Minuto
+ <h1>5 ferramentas de IA para divulgar seu pequeno negócio</h1><small>Equipe Tinano · <time datetime="2026-12-22">22 de dezembro de 2026</time></small>
+ <video controls playsinline preload="metadata" aria-label="Tinano em 1 Minuto — episódio 02 sobre cinco ferramentas de IA" poster="/assets/blog/tinano-ep02.jpg" width="1080" height="1920" style="display:block;width:min(100%,420px,40vh);height:auto;margin:24px auto;border-radius:18px;background:#061630" src="/assets/blog/tinano-ep02.mp4"><a href="/assets/blog/tinano-ep02.mp4">Assistir ao vídeo</a></video>
+ <p>São sete da manhã, o pão de queijo acaba de sair e você tem uma foto boa no celular. O que escrever para que alguém resolva passar na cafeteria antes do trabalho? No episódio 02 do Tinano em 1 Minuto, usamos uma cafeteria fictícia para mostrar como cinco ferramentas de inteligência artificial podem ajudar a divulgar um pequeno negócio.</p>
+<p>Você pode começar pela tarefa que mais toma tempo. Para ter ideias, experimente o ChatGPT. Para organizar informações que já estão no cardápio, comece pelo Claude. Se a ideia é contar a história do produto, pesquise com o Perplexity. Para o vídeo, escolha entre narrar o texto com ElevenLabs ou animar a foto com Runway.</p>
+<h2>1. ChatGPT para criar posts que respondem a uma dúvida</h2>
+<p>Uma pessoa a caminho do trabalho quer saber se dá tempo de tomar café. Quem planeja um encontro procura um lugar agradável. A mesma foto pode render duas legendas bem diferentes.</p>
+<p><strong>Comando para testar</strong> — “Escreva três legendas de até 35 palavras para uma foto de café com pão de queijo. Uma para quem está indo trabalhar, outra para quem vai encontrar amigos e outra sobre o preparo. Não invente descontos, preços ou horários.”</p>
+<p>Escolha a versão que combina com os clientes do dia. Se a ideia é atrair quem está com pressa, inclua o horário real de abertura e explique como pedir para retirar.</p>
+<h2>2. Claude para transformar o cardápio em perguntas frequentes</h2>
+<p>Se a equipe responde várias vezes por dia o que vem no combo, vale deixar essa informação no site. Use uma cópia atualizada do cardápio, sem conversas privadas de clientes.</p>
+<p><strong>Comando para testar</strong> — “Com base apenas neste cardápio, crie perguntas e respostas sobre itens, preços e tamanhos. Marque como pendente tudo que não estiver informado. Não deduza ingredientes nem a presença ou ausência de alergênicos.”</p>
+<p>No vídeo, o preço é ilustrativo. Confira os valores com a equipe antes de publicar e defina quem vai atualizar a página quando o cardápio mudar.</p>
+<h2>3. Perplexity para pesquisar a história do café</h2>
+<p>Olhe primeiro a embalagem. Anote a fazenda, o município e a torrefação. Esses dados ajudam a distinguir a origem do grão do local onde ele foi torrado.</p>
+<p><strong>Comando para testar</strong> — “Pesquise a região produtora de [município]. Priorize fontes do produtor e de instituições agrícolas. Liste os links e separe fatos sobre a região de informações confirmadas sobre [fazenda].”</p>
+<p>Abra as fontes. Uma premiação da região não significa que o lote servido na cafeteria ganhou um prêmio.</p>
+<h2>4. ElevenLabs para narrar um vídeo curto</h2>
+<p>Leia o roteiro em voz alta antes de gerar o áudio. Se você precisar correr para terminar a frase, corte palavras. Teste primeiro o nome da marca e da cidade.</p>
+<p><strong>Texto para narrar</strong> — “Bom dia, Café da Praça! O pão de queijo acabou de sair. Vai um cafezinho pra acompanhar?”</p>
+<p>Ouça pelo alto-falante do celular e confira as condições de uso comercial da voz escolhida. A narração do episódio usa a voz Antônio. O ElevenLabs aparece como uma das ferramentas apresentadas.</p>
+<h2>5. Runway para animar uma foto do produto</h2>
+<p>Escolha uma imagem própria, nítida e com espaço ao redor da xícara. Descreva o movimento que deseja ver. Um único movimento facilita perceber se o resultado preservou o produto.</p>
+<p><strong>Comando para testar</strong> — “A câmera se aproxima lentamente da xícara. Um fio de vapor sobe. A xícara e o prato ficam parados, com a luz da manhã constante.”</p>
+<p>Confira se a alça, o logotipo e os alimentos mantiveram a forma. Acrescente preços e textos na edição final para evitar letras deformadas.</p>
+<h2>Como saber se o post trouxe clientes?</h2>
+<p>Escolha uma ação para acompanhar, como pedidos de retirada recebidos pelo WhatsApp. Compare o resultado com o mesmo dia da semana anterior e registre mudanças de horário ou promoção. Se muita gente perguntar o preço, coloque o valor em destaque no próximo post.</p>
+<p>Para continuar, veja o <a href="/blog/5-sites-gratuitos">primeiro episódio do Tinano em 1 Minuto</a> e o <a href="/blog/50-ferramentas-de-ia">guia com 50 ferramentas de IA</a>.</p>
+<p>Se o cliente gosta da publicação, mas tem dificuldade para encontrar o cardápio ou fazer o pedido, <a href="https://wa.me/5544988395181">converse com a Tinano</a>. Podemos integrar o site da sua empresa ao atendimento pelo WhatsApp.</p>
+ <h2>Referências</h2><ul><li><a href="https://openai.com/academy/brainstorming/">OpenAI — ideias com ChatGPT</a></li><li><a href="https://support.claude.com/en/articles/16923645-get-started-with-claude-docs">Claude — documentos</a></li><li><a href="https://www.perplexity.ai/en-GB/hub/blog/getting-started-with-perplexity">Perplexity — pesquisa e referências</a></li><li><a href="https://elevenlabs.io/pt/text-to-speech">ElevenLabs — texto em voz</a></li><li><a href="https://help.runwayml.com/hc/en-us/articles/48324313115155-Image-to-Video-Prompting-Guide">Runway — da imagem ao vídeo</a></li></ul></article>
+ <h2 class="related">Continue lendo</h2><div class="j-grid">
+ <article class="j-item"><a class="j-card" href="/blog/everything-alternativas-gratuitas">
+ <img src="/assets/blog/everything.webp" width="1440" height="810" loading="lazy" alt="Projeto Everything com ferramentas para escritório, criação, gestão e desenvolvimento">
+ <div class="j-body"><small>Software livre</small><h3>Everything: 47 alternativas gratuitas a softwares famosos e 5 jogos</h3><span>Ler artigo　→</span></div>
+ </a></article>
+ <article class="j-item"><a class="j-card" href="/blog/cursos-gratuitos-inteligencia-artificial">
+ <img src="/assets/blog/cursos-gratuitos-inteligencia-artificial.webp" width="1440" height="810" loading="lazy" alt="Guia de estudos da Tinano com dez sites para aprender IA">
+ <div class="j-body"><small>Inteligência artificial</small><h3>Cursos gratuitos de inteligência artificial em 10 sites oficiais</h3><span>Ler artigo　→</span></div>
+ </a></article>
+ <article class="j-item"><a class="j-card" href="/blog/tripo-studio-threejs">
+ <img src="/assets/blog/tripo-studio-threejs.webp" width="1440" height="810" loading="lazy" alt="Cubo com malha 3D no guia da Tinano sobre Tripo Studio e Three.js">
+ <div class="j-body"><small>Design 3D</small><h3>Tripo Studio e Three.js: como usar modelos 3D com IA na web</h3><span>Ler artigo　→</span></div>
+ </a></article></div></main><footer><div class="wrap"><a href="/">Tinano</a><a href="/#contato">Fale com a gente ↗</a></div></footer></body></html>

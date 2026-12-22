@@ -1,5 +1,69 @@
 [
   [
+    "tinano-ep02",
+    "5-ferramentas-ia-pequenos-negocios",
+    "Tinano em 1 Minuto",
+    "5 ferramentas de IA para divulgar seu pequeno negócio",
+    "Veja como usar ChatGPT, Claude, Perplexity, ElevenLabs e Runway para criar posts e vídeos para sua empresa, com cinco exemplos de comandos para testar.",
+    "Tinano em 1 Minuto — episódio 02 sobre cinco ferramentas de IA",
+    [
+      "São sete da manhã, o pão de queijo acaba de sair e você tem uma foto boa no celular. O que escrever para que alguém resolva passar na cafeteria antes do trabalho? No episódio 02 do Tinano em 1 Minuto, usamos uma cafeteria fictícia para mostrar como cinco ferramentas de inteligência artificial podem ajudar a divulgar um pequeno negócio.",
+      "Você pode começar pela tarefa que mais toma tempo. Para ter ideias, experimente o ChatGPT. Para organizar informações que já estão no cardápio, comece pelo Claude. Se a ideia é contar a história do produto, pesquise com o Perplexity. Para o vídeo, escolha entre narrar o texto com ElevenLabs ou animar a foto com Runway.",
+      "## 1. ChatGPT para criar posts que respondem a uma dúvida",
+      "Uma pessoa a caminho do trabalho quer saber se dá tempo de tomar café. Quem planeja um encontro procura um lugar agradável. A mesma foto pode render duas legendas bem diferentes.",
+      "<p><strong>Comando para testar</strong> — “Escreva três legendas de até 35 palavras para uma foto de café com pão de queijo. Uma para quem está indo trabalhar, outra para quem vai encontrar amigos e outra sobre o preparo. Não invente descontos, preços ou horários.”</p>",
+      "Escolha a versão que combina com os clientes do dia. Se a ideia é atrair quem está com pressa, inclua o horário real de abertura e explique como pedir para retirar.",
+      "## 2. Claude para transformar o cardápio em perguntas frequentes",
+      "Se a equipe responde várias vezes por dia o que vem no combo, vale deixar essa informação no site. Use uma cópia atualizada do cardápio, sem conversas privadas de clientes.",
+      "<p><strong>Comando para testar</strong> — “Com base apenas neste cardápio, crie perguntas e respostas sobre itens, preços e tamanhos. Marque como pendente tudo que não estiver informado. Não deduza ingredientes nem a presença ou ausência de alergênicos.”</p>",
+      "No vídeo, o preço é ilustrativo. Confira os valores com a equipe antes de publicar e defina quem vai atualizar a página quando o cardápio mudar.",
+      "## 3. Perplexity para pesquisar a história do café",
+      "Olhe primeiro a embalagem. Anote a fazenda, o município e a torrefação. Esses dados ajudam a distinguir a origem do grão do local onde ele foi torrado.",
+      "<p><strong>Comando para testar</strong> — “Pesquise a região produtora de [município]. Priorize fontes do produtor e de instituições agrícolas. Liste os links e separe fatos sobre a região de informações confirmadas sobre [fazenda].”</p>",
+      "Abra as fontes. Uma premiação da região não significa que o lote servido na cafeteria ganhou um prêmio.",
+      "## 4. ElevenLabs para narrar um vídeo curto",
+      "Leia o roteiro em voz alta antes de gerar o áudio. Se você precisar correr para terminar a frase, corte palavras. Teste primeiro o nome da marca e da cidade.",
+      "<p><strong>Texto para narrar</strong> — “Bom dia, Café da Praça! O pão de queijo acabou de sair. Vai um cafezinho pra acompanhar?”</p>",
+      "Ouça pelo alto-falante do celular e confira as condições de uso comercial da voz escolhida. A narração do episódio usa a voz Antônio. O ElevenLabs aparece como uma das ferramentas apresentadas.",
+      "## 5. Runway para animar uma foto do produto",
+      "Escolha uma imagem própria, nítida e com espaço ao redor da xícara. Descreva o movimento que deseja ver. Um único movimento facilita perceber se o resultado preservou o produto.",
+      "<p><strong>Comando para testar</strong> — “A câmera se aproxima lentamente da xícara. Um fio de vapor sobe. A xícara e o prato ficam parados, com a luz da manhã constante.”</p>",
+      "Confira se a alça, o logotipo e os alimentos mantiveram a forma. Acrescente preços e textos na edição final para evitar letras deformadas.",
+      "## Como saber se o post trouxe clientes?",
+      "Escolha uma ação para acompanhar, como pedidos de retirada recebidos pelo WhatsApp. Compare o resultado com o mesmo dia da semana anterior e registre mudanças de horário ou promoção. Se muita gente perguntar o preço, coloque o valor em destaque no próximo post.",
+      "Para continuar, veja o <a href=\"/blog/5-sites-gratuitos\">primeiro episódio do Tinano em 1 Minuto</a> e o <a href=\"/blog/50-ferramentas-de-ia\">guia com 50 ferramentas de IA</a>.",
+      "Se o cliente gosta da publicação, mas tem dificuldade para encontrar o cardápio ou fazer o pedido, <a href=\"https://wa.me/5544988395181\">converse com a Tinano</a>. Podemos integrar o site da sua empresa ao atendimento pelo WhatsApp."
+    ],
+    [
+      [
+        "OpenAI — ideias com ChatGPT",
+        "https://openai.com/academy/brainstorming/"
+      ],
+      [
+        "Claude — documentos",
+        "https://support.claude.com/en/articles/16923645-get-started-with-claude-docs"
+      ],
+      [
+        "Perplexity — pesquisa e referências",
+        "https://www.perplexity.ai/en-GB/hub/blog/getting-started-with-perplexity"
+      ],
+      [
+        "ElevenLabs — texto em voz",
+        "https://elevenlabs.io/pt/text-to-speech"
+      ],
+      [
+        "Runway — da imagem ao vídeo",
+        "https://help.runwayml.com/hc/en-us/articles/48324313115155-Image-to-Video-Prompting-Guide"
+      ]
+    ],
+    {
+      "video": "/assets/blog/tinano-ep02.mp4",
+      "date": "2026-12-22",
+      "duration": 41,
+      "card": "5 ferramentas<br>de IA"
+    }
+  ],
+  [
     "everything",
     "everything-alternativas-gratuitas",
     "Software livre",
