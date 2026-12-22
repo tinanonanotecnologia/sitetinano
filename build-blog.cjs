@@ -36,6 +36,15 @@ const navigation=header.match(/<nav[^>]*>[\s\S]*?<\/nav>/)[0];
 const menu='<svg aria-hidden="true" width="0" height="0" style="position:absolute">'+chat+'</svg>'+
  header.replace(navigation,navigation+'<details class="compact"><summary>Menu</summary>'+navigation+'</details>');
 const style=`
+.follow{display:flex;gap:18px;align-items:flex-start;background:#0b1f44;color:white;padding:clamp(18px,4vw,32px);border-radius:22px;max-width:860px;margin:36px auto}
+.follow img{border-radius:50%;border:2px solid #00c2e7;flex:none}
+.follow strong{font:600 1.4rem var(--f-display)}
+.follow p{color:#e1efff;line-height:1.55;margin:8px 0 14px}
+.follow a{display:inline-block;color:#8cecff;padding:12px;text-underline-offset:4px}
+.follow a:first-of-type{background:#55e4fa;color:#0b1f44;font-weight:700;border-radius:14px;text-decoration:none}
+.follow a:focus-visible,.follow a:hover{outline:3px solid #ff8b61;outline-offset:3px}
+@media(max-width:540px){.follow{display:block;text-align:center}.follow img{display:block;margin:0 auto 12px}}
+
 body{background:var(--paper);color:var(--ink)}
 ${headerCSS}
 html{scroll-padding-top:calc(84px + env(safe-area-inset-top,0px))}
@@ -79,27 +88,42 @@ main{padding-block:54px 80px}
 .intro{max-width:65ch;margin-bottom:35px}
 footer div{flex-wrap:wrap;padding-block:20px}
 `;
+
+const follow = `<aside class="follow" aria-label="Acompanhe a Tinano">
+<img src="/assets/blog/nano-perfil.jpg" alt="" width="72" height="72" loading="lazy">
+<div><strong>Gostou do conteúdo?</strong>
+<p>Para acompanhar a Tinano na Pesquisa Google, procure nosso domínio e marque a caixa ao lado do nome. Se ele ainda não aparecer, acompanhe pelo feed RSS.</p>
+<a href="https://www.google.com/preferences/favorites?q=tinano.com.br" target="_blank" rel="noopener noreferrer">☆ Adicionar aos favoritos do Google</a>
+<a href="/feed.xml">Feed RSS</a></div></aside>`;
+const xml=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+const feed=`<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
+<title>Blog Tinano</title><link>${root}/blog</link><language>pt-BR</language>
+<description>Guias de tecnologia, segurança digital e inteligência artificial da Tinano.</description>
+<atom:link href="${root}/feed.xml" rel="self" type="application/rss+xml"/>
+${posts.map(p=>`<item><title>${xml(p[3])}</title><link>${root+url(p)}</link><guid>${root+url(p)}</guid><description>${xml(p[4])}</description><category>${xml(p[2])}</category><pubDate>${new Date((p[8]?.date||defaultDate)+'T00:00:00-03:00').toUTCString()}</pubDate></item>`).join('\n')}
+</channel></rss>`;
 function page(p){
  const product=p?.[8],date=product?.date||defaultDate;
  const install=product?.store?`<div class="install"><a href="${product.store}">Adicionar ${product.name} ao Chrome ↗</a><small>Abre a Chrome Web Store</small></div>`:'';
  const path=p?url(p):'/blog',title=p?p[3]+' | Tinano':'Blog Tinano | IA, Windows, segurança e extensões';
  const desc=p?p[4]:'Guias de inteligência artificial, Windows, Kali Linux, segurança digital e extensões do Chrome. Compare ferramentas e encontre soluções para tarefas do dia a dia.';
  const photo=root+image(p||posts[0]);
- const schema={'@context':'https://schema.org','@type':p?'BlogPosting':'Blog',url:root+path,name:title,description:desc,image:photo, publisher:{'@type':'Organization',name:'Tinano',url:root}};
- if(p)Object.assign(schema,{headline:p[3],articleSection:p[2],inLanguage:"pt-BR",author:schema.publisher,datePublished:date,mainEntityOfPage:root+path});
+ const schema={'@context':'https://schema.org','@type':p?'BlogPosting':'Blog',url:root+path,name:title,description:desc,image:photo, publisher:{'@type':'Organization',name:'Tinano',url:root+'/', '@id':root+'/#tinano',logo:root+'/assets/tinano-header-logo.png'}};
+ if(p)Object.assign(schema,{headline:p[3],articleSection:p[2],inLanguage:"pt-BR",author:{'@type':'Organization',name:'Equipe Tinano',url:root+'/blog#equipe'},isPartOf:{'@type':'Blog',url:root+'/blog',name:'Blog Tinano'},datePublished:date,mainEntityOfPage:root+path});
  if(product?.video && product.duration) schema.video={
    '@type':'VideoObject',name:p[5],description:desc,thumbnailUrl:photo,
    contentUrl:root+product.video,uploadDate:date,duration:'PT'+product.duration+'S'
  };
  const content=p?`<article class="story"><a class="eyebrow" href="/blog">Blog Tinano</a>　/　${p[2]}
- <h1>${p[3]}</h1><small>Equipe Tinano · <time datetime="${date}">${new Date(date+'T12:00:00Z').toLocaleDateString('pt-BR',{dateStyle:'long'})}</time></small>
+ <h1>${p[3]}</h1><small><a rel="author" href="/blog#equipe">Equipe Tinano</a> · <time datetime="${date}">${new Date(date+'T12:00:00Z').toLocaleDateString('pt-BR',{dateStyle:'long'})}</time></small>
  ${product?.video?`<video controls playsinline preload="metadata" aria-label="${p[5]}" poster="${image(p)}" width="1080" height="1920" style="display:block;width:min(100%,420px,40vh);height:auto;margin:24px auto;border-radius:18px;background:#061630" src="${product.video}"><a href="${product.video}">Assistir ao vídeo</a></video>`:`<img src="${image(p)}" width="${p[8]?.store?1280:1440}" height="${p[8]?.store?800:810}" alt="${p[5]}">`}
  ${install}${p[6].map(x=>x.startsWith('## ')?'<h2>'+x.slice(3)+'</h2>':x.startsWith('<')?x:'<p>'+x+'</p>').join('\n')}
  ${install}<h2>Referências</h2><ul>${p[7].map(([label,href])=>'<li><a href="'+href+'">'+label+'</a></li>').join('')}</ul></article>
- <h2 class="related">Continue lendo</h2>${cards([...posts.slice(posts.indexOf(p)+1),...posts].slice(0,3),'h3')}`:
+ ${follow}<h2 class="related">Continue lendo</h2>${cards([...posts.slice(posts.indexOf(p)+1),...posts].slice(0,3),'h3')}`:
  `<div class="j-top"><div><span class="eyebrow">Tecnologia na prática</span><h1>Blog Tinano<b>.</b></h1></div></div>
- <p class="intro">Explore guias de IA, Windows, segurança e extensões para navegadores. Encontre ferramentas por tarefa e veja exemplos de uso.</p>${cards(posts)}`;
- return `<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+ <p class="intro">Explore guias de IA, Windows, segurança e extensões para navegadores. Encontre ferramentas por tarefa e veja exemplos de uso.</p>${cards(posts)}<section id="equipe" style="scroll-margin-top:120px"><h2 class="related">Equipe Tinano</h2><p class="intro">A equipe da Tinano, em Maringá (PR), escreve guias de tecnologia, segurança digital e inteligência artificial. Consulte as referências no fim de cada artigo. Para sugerir uma correção, escreva para <a href="mailto:contato@tinano.com.br">contato@tinano.com.br</a>.</p></section>${follow}`;
+ return `<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><link rel="alternate" type="application/rss+xml" title="Blog Tinano" href="/feed.xml">${p?`<meta name="author" content="Equipe Tinano"><meta property="article:published_time" content="${date}">`:""}<meta name="viewport" content="width=device-width,initial-scale=1">
  ${p?`<meta property="og:image:alt" content="${p[5]}"><meta name="robots" content="max-image-preview:large">`:""}<title>${title}</title><meta name="description" content="${desc}"><link rel="canonical" href="${root+path}">
  <meta property="og:title" content="${title}"><meta property="og:description" content="${desc}"><meta property="og:image" content="${photo}"><meta property="og:url" content="${root+path}"><meta property="og:type" content="${p?'article':'website'}">
  <link rel="icon" href="/favicon.svg">${fonts}<style>${base+style}</style>${resources}<link rel="stylesheet" href="/assets/nano.css"><script defer src="/assets/nano.js"></script>
@@ -113,6 +137,7 @@ for(const prefix of ['','dist/']){
  fs.writeFileSync(prefix+'blog.html',page(null));
  for(const p of posts)fs.writeFileSync(prefix+url(p).slice(1)+'.html',page(p));
  fs.writeFileSync(prefix+'sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+['/','/blog',...posts.map(url)].map(x=>'\n<url><loc>'+root+x+'</loc></url>').join('')+'\n</urlset>');
+ fs.writeFileSync(prefix+'feed.xml',feed);
  fs.writeFileSync(prefix+'robots.txt','User-agent: *\nAllow: /\nSitemap: '+root+'/sitemap.xml\n');
 }
 fs.cpSync('assets/blog','dist/assets/blog',{recursive:true});

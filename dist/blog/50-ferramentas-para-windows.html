@@ -1,4 +1,4 @@
-<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><link rel="alternate" type="application/rss+xml" title="Blog Tinano" href="/feed.xml"><meta name="author" content="Equipe Tinano"><meta property="article:published_time" content="2026-12-18"><meta name="viewport" content="width=device-width,initial-scale=1">
  <meta property="og:image:alt" content="Símbolo do Windows em vidro azul com circuitos"><meta name="robots" content="max-image-preview:large"><title>50 ferramentas para Windows: PowerToys e Sysinternals | Tinano</title><meta name="description" content="Descubra 50 utilitários da Microsoft para organizar janelas, identificar arquivos em uso, investigar lentidão e entender o consumo de memória no Windows."><link rel="canonical" href="https://www.tinano.com.br/blog/50-ferramentas-para-windows">
  <meta property="og:title" content="50 ferramentas para Windows: PowerToys e Sysinternals | Tinano"><meta property="og:description" content="Descubra 50 utilitários da Microsoft para organizar janelas, identificar arquivos em uso, investigar lentidão e entender o consumo de memória no Windows."><meta property="og:image" content="https://www.tinano.com.br/assets/blog/guia-windows.webp"><meta property="og:url" content="https://www.tinano.com.br/blog/50-ferramentas-para-windows"><meta property="og:type" content="article">
  <link rel="icon" href="/favicon.svg"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Cormorant+Garamond:ital,wght@0,500;1,500&display=swap"><style>:root{
@@ -25,6 +25,15 @@ p{margin:0}
 .light .eyebrow{color:var(--deep)}
 .eyebrow::before{content:"";width:11px;height:12px;background:currentColor;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
 
+
+.follow{display:flex;gap:18px;align-items:flex-start;background:#0b1f44;color:white;padding:clamp(18px,4vw,32px);border-radius:22px;max-width:860px;margin:36px auto}
+.follow img{border-radius:50%;border:2px solid #00c2e7;flex:none}
+.follow strong{font:600 1.4rem var(--f-display)}
+.follow p{color:#e1efff;line-height:1.55;margin:8px 0 14px}
+.follow a{display:inline-block;color:#8cecff;padding:12px;text-underline-offset:4px}
+.follow a:first-of-type{background:#55e4fa;color:#0b1f44;font-weight:700;border-radius:14px;text-decoration:none}
+.follow a:focus-visible,.follow a:hover{outline:3px solid #ff8b61;outline-offset:3px}
+@media(max-width:540px){.follow{display:block;text-align:center}.follow img{display:block;margin:0 auto 12px}}
 
 body{background:var(--paper);color:var(--ink)}
 /* ---------- header ---------- */
@@ -96,7 +105,7 @@ main{padding-block:54px 80px}
 .intro{max-width:65ch;margin-bottom:35px}
 footer div{flex-wrap:wrap;padding-block:20px}
 </style><script defer src="/assets/analytics.js"></script><link rel="stylesheet" href="/assets/blog/blog.css"><script defer src="/assets/blog/blog.js"></script><link rel="stylesheet" href="/assets/nano.css"><script defer src="/assets/nano.js"></script>
- <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","url":"https://www.tinano.com.br/blog/50-ferramentas-para-windows","name":"50 ferramentas para Windows: PowerToys e Sysinternals | Tinano","description":"Descubra 50 utilitários da Microsoft para organizar janelas, identificar arquivos em uso, investigar lentidão e entender o consumo de memória no Windows.","image":"https://www.tinano.com.br/assets/blog/guia-windows.webp","publisher":{"@type":"Organization","name":"Tinano","url":"https://www.tinano.com.br"},"headline":"50 ferramentas para Windows: PowerToys e Sysinternals","articleSection":"Windows","inLanguage":"pt-BR","author":{"@type":"Organization","name":"Tinano","url":"https://www.tinano.com.br"},"datePublished":"2026-12-18","mainEntityOfPage":"https://www.tinano.com.br/blog/50-ferramentas-para-windows"}</script></head>
+ <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","url":"https://www.tinano.com.br/blog/50-ferramentas-para-windows","name":"50 ferramentas para Windows: PowerToys e Sysinternals | Tinano","description":"Descubra 50 utilitários da Microsoft para organizar janelas, identificar arquivos em uso, investigar lentidão e entender o consumo de memória no Windows.","image":"https://www.tinano.com.br/assets/blog/guia-windows.webp","publisher":{"@type":"Organization","name":"Tinano","url":"https://www.tinano.com.br/","@id":"https://www.tinano.com.br/#tinano","logo":"https://www.tinano.com.br/assets/tinano-header-logo.png"},"headline":"50 ferramentas para Windows: PowerToys e Sysinternals","articleSection":"Windows","inLanguage":"pt-BR","author":{"@type":"Organization","name":"Equipe Tinano","url":"https://www.tinano.com.br/blog#equipe"},"isPartOf":{"@type":"Blog","url":"https://www.tinano.com.br/blog","name":"Blog Tinano"},"datePublished":"2026-12-18","mainEntityOfPage":"https://www.tinano.com.br/blog/50-ferramentas-para-windows"}</script></head>
  <body class="light"><svg aria-hidden="true" width="0" height="0" style="position:absolute"><symbol id="ico-chat" viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-4.6 3.8c-.5.4-1.4.1-1.4-.6V5.5Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8 8.5h8M8 12h5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol></svg><header class="hdr" id="hdr">
   <div class="wrap hdr-in">
     <a class="brand" href="/" aria-label="Tinano, início">
@@ -111,7 +120,7 @@ footer div{flex-wrap:wrap;padding-block:20px}
   </div>
 </header>
  <main class="wrap"><article class="story"><a class="eyebrow" href="/blog">Blog Tinano</a>　/　Windows
- <h1>50 ferramentas para Windows: PowerToys e Sysinternals</h1><small>Equipe Tinano · <time datetime="2026-12-18">18 de dezembro de 2026</time></small>
+ <h1>50 ferramentas para Windows: PowerToys e Sysinternals</h1><small><a rel="author" href="/blog#equipe">Equipe Tinano</a> · <time datetime="2026-12-18">18 de dezembro de 2026</time></small>
  <img src="/assets/blog/guia-windows.webp" width="1440" height="810" alt="Símbolo do Windows em vidro azul com circuitos">
  <p>O Windows se recusa a apagar um arquivo porque ele está aberto. Você fecha o editor, tenta de novo e a mensagem continua. Antes de reiniciar a máquina, o File Locksmith pode mostrar qual programa ainda está usando o arquivo.</p>
 <p>Esse é um dos 50 utilitários da Microsoft reunidos aqui. O <strong>PowerToys</strong> concentra recursos de uso diário. O <strong>Sysinternals</strong> oferece ferramentas de diagnóstico que você pode obter separadamente ou em conjunto. Confira os requisitos da sua versão do Windows nas páginas oficiais ao final.</p>
@@ -137,7 +146,12 @@ footer div{flex-wrap:wrap;padding-block:20px}
 <h2>Outros guias da Tinano</h2>
 <ul><li><a href="/blog/50-ferramentas-de-ia">50 ferramentas de IA para programação, vídeo e áudio</a></li><li><a href="/blog/80-ferramentas-kali-linux">80 ferramentas do Kali Linux para análise e recuperação</a></li></ul>
  <h2>Referências</h2><ul><li><a href="https://learn.microsoft.com/pt-br/windows/powertoys/">Microsoft · PowerToys</a></li><li><a href="https://learn.microsoft.com/pt-br/sysinternals/downloads/">Microsoft · Catálogo Sysinternals</a></li></ul></article>
- <h2 class="related">Continue lendo</h2><div class="j-grid">
+ <aside class="follow" aria-label="Acompanhe a Tinano">
+<img src="/assets/blog/nano-perfil.jpg" alt="" width="72" height="72" loading="lazy">
+<div><strong>Gostou do conteúdo?</strong>
+<p>Para acompanhar a Tinano na Pesquisa Google, procure nosso domínio e marque a caixa ao lado do nome. Se ele ainda não aparecer, acompanhe pelo feed RSS.</p>
+<a href="https://www.google.com/preferences/favorites?q=tinano.com.br" target="_blank" rel="noopener noreferrer">☆ Adicionar aos favoritos do Google</a>
+<a href="/feed.xml">Feed RSS</a></div></aside><h2 class="related">Continue lendo</h2><div class="j-grid">
  <article class="j-item"><a class="j-card" href="/blog/80-ferramentas-kali-linux">
  <img src="/assets/blog/guia-kali-linux.webp" width="1440" height="810" loading="lazy" alt="Dragão azul estilizado com trilhas de circuitos">
  <div class="j-body"><small>Segurança</small><h3>80 ferramentas do Kali Linux para análise e recuperação</h3><span>Ler artigo　→</span></div>

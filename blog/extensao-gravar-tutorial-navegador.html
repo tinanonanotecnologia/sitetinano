@@ -1,4 +1,4 @@
-<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><link rel="alternate" type="application/rss+xml" title="Blog Tinano" href="/feed.xml"><meta name="author" content="Equipe Tinano"><meta property="article:published_time" content="2026-12-16"><meta name="viewport" content="width=device-width,initial-scale=1">
  <meta property="og:image:alt" content="Profissional apresentando uma sequência de capturas de tela"><meta name="robots" content="max-image-preview:large"><title>Como gravar um tutorial no navegador com uma extensão | Tinano</title><meta name="description" content="Crie um guia visual com o Tinano Guia, desde a preparação de uma conta de teste até a revisão das capturas antes de compartilhar."><link rel="canonical" href="https://www.tinano.com.br/blog/extensao-gravar-tutorial-navegador">
  <meta property="og:title" content="Como gravar um tutorial no navegador com uma extensão | Tinano"><meta property="og:description" content="Crie um guia visual com o Tinano Guia, desde a preparação de uma conta de teste até a revisão das capturas antes de compartilhar."><meta property="og:image" content="https://www.tinano.com.br/assets/blog/tutorial.webp"><meta property="og:url" content="https://www.tinano.com.br/blog/extensao-gravar-tutorial-navegador"><meta property="og:type" content="article">
  <link rel="icon" href="/favicon.svg"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Cormorant+Garamond:ital,wght@0,500;1,500&display=swap"><style>:root{
@@ -25,6 +25,15 @@ p{margin:0}
 .light .eyebrow{color:var(--deep)}
 .eyebrow::before{content:"";width:11px;height:12px;background:currentColor;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
 
+
+.follow{display:flex;gap:18px;align-items:flex-start;background:#0b1f44;color:white;padding:clamp(18px,4vw,32px);border-radius:22px;max-width:860px;margin:36px auto}
+.follow img{border-radius:50%;border:2px solid #00c2e7;flex:none}
+.follow strong{font:600 1.4rem var(--f-display)}
+.follow p{color:#e1efff;line-height:1.55;margin:8px 0 14px}
+.follow a{display:inline-block;color:#8cecff;padding:12px;text-underline-offset:4px}
+.follow a:first-of-type{background:#55e4fa;color:#0b1f44;font-weight:700;border-radius:14px;text-decoration:none}
+.follow a:focus-visible,.follow a:hover{outline:3px solid #ff8b61;outline-offset:3px}
+@media(max-width:540px){.follow{display:block;text-align:center}.follow img{display:block;margin:0 auto 12px}}
 
 body{background:var(--paper);color:var(--ink)}
 /* ---------- header ---------- */
@@ -96,7 +105,7 @@ main{padding-block:54px 80px}
 .intro{max-width:65ch;margin-bottom:35px}
 footer div{flex-wrap:wrap;padding-block:20px}
 </style><script defer src="/assets/analytics.js"></script><link rel="stylesheet" href="/assets/blog/blog.css"><script defer src="/assets/blog/blog.js"></script><link rel="stylesheet" href="/assets/nano.css"><script defer src="/assets/nano.js"></script>
- <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","url":"https://www.tinano.com.br/blog/extensao-gravar-tutorial-navegador","name":"Como gravar um tutorial no navegador com uma extensão | Tinano","description":"Crie um guia visual com o Tinano Guia, desde a preparação de uma conta de teste até a revisão das capturas antes de compartilhar.","image":"https://www.tinano.com.br/assets/blog/tutorial.webp","publisher":{"@type":"Organization","name":"Tinano","url":"https://www.tinano.com.br"},"headline":"Como gravar um tutorial no navegador com uma extensão","articleSection":"Produtividade","inLanguage":"pt-BR","author":{"@type":"Organization","name":"Tinano","url":"https://www.tinano.com.br"},"datePublished":"2026-12-16","mainEntityOfPage":"https://www.tinano.com.br/blog/extensao-gravar-tutorial-navegador"}</script></head>
+ <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","url":"https://www.tinano.com.br/blog/extensao-gravar-tutorial-navegador","name":"Como gravar um tutorial no navegador com uma extensão | Tinano","description":"Crie um guia visual com o Tinano Guia, desde a preparação de uma conta de teste até a revisão das capturas antes de compartilhar.","image":"https://www.tinano.com.br/assets/blog/tutorial.webp","publisher":{"@type":"Organization","name":"Tinano","url":"https://www.tinano.com.br/","@id":"https://www.tinano.com.br/#tinano","logo":"https://www.tinano.com.br/assets/tinano-header-logo.png"},"headline":"Como gravar um tutorial no navegador com uma extensão","articleSection":"Produtividade","inLanguage":"pt-BR","author":{"@type":"Organization","name":"Equipe Tinano","url":"https://www.tinano.com.br/blog#equipe"},"isPartOf":{"@type":"Blog","url":"https://www.tinano.com.br/blog","name":"Blog Tinano"},"datePublished":"2026-12-16","mainEntityOfPage":"https://www.tinano.com.br/blog/extensao-gravar-tutorial-navegador"}</script></head>
  <body class="light"><svg aria-hidden="true" width="0" height="0" style="position:absolute"><symbol id="ico-chat" viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-4.6 3.8c-.5.4-1.4.1-1.4-.6V5.5Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8 8.5h8M8 12h5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol></svg><header class="hdr" id="hdr">
   <div class="wrap hdr-in">
     <a class="brand" href="/" aria-label="Tinano, início">
@@ -111,7 +120,7 @@ footer div{flex-wrap:wrap;padding-block:20px}
   </div>
 </header>
  <main class="wrap"><article class="story"><a class="eyebrow" href="/blog">Blog Tinano</a>　/　Produtividade
- <h1>Como gravar um tutorial no navegador com uma extensão</h1><small>Equipe Tinano · <time datetime="2026-12-16">16 de dezembro de 2026</time></small>
+ <h1>Como gravar um tutorial no navegador com uma extensão</h1><small><a rel="author" href="/blog#equipe">Equipe Tinano</a> · <time datetime="2026-12-16">16 de dezembro de 2026</time></small>
  <img src="/assets/blog/tutorial.webp" width="1440" height="810" alt="Profissional apresentando uma sequência de capturas de tela">
  <p>Quando uma pessoa nova pergunta como exportar um relatório, é tentador gravar a tela inteira durante cinco minutos. Para quem vai repetir a tarefa toda sexta-feira, três imagens com instruções claras podem ser mais úteis. Veja como escolher o formato e produzir o guia.</p>
 <h2>Defina onde o tutorial começa e termina</h2>
@@ -125,7 +134,12 @@ footer div{flex-wrap:wrap;padding-block:20px}
 <h2>Faça um teste sem dar dicas</h2>
 <p>Peça a um colega para seguir o material sozinho. Se ele parar no filtro, acrescente uma imagem do menu aberto. Revise cada captura e o arquivo exportado antes de compartilhar. Se um dado confidencial ficou visível, refaça a etapa com dados fictícios.</p>
  <h2>Referências</h2><ul><li><a href="/privacidade/tinano-guia">Tinano — captura e armazenamento no Tinano Guia</a></li></ul></article>
- <h2 class="related">Continue lendo</h2><div class="j-grid">
+ <aside class="follow" aria-label="Acompanhe a Tinano">
+<img src="/assets/blog/nano-perfil.jpg" alt="" width="72" height="72" loading="lazy">
+<div><strong>Gostou do conteúdo?</strong>
+<p>Para acompanhar a Tinano na Pesquisa Google, procure nosso domínio e marque a caixa ao lado do nome. Se ele ainda não aparecer, acompanhe pelo feed RSS.</p>
+<a href="https://www.google.com/preferences/favorites?q=tinano.com.br" target="_blank" rel="noopener noreferrer">☆ Adicionar aos favoritos do Google</a>
+<a href="/feed.xml">Feed RSS</a></div></aside><h2 class="related">Continue lendo</h2><div class="j-grid">
  <article class="j-item"><a class="j-card" href="/blog/permissoes-extensoes-chrome">
  <img src="/assets/blog/permissoes.webp" width="1440" height="810" loading="lazy" alt="Cadeado sobre teclado com configurações de extensões ao fundo">
  <div class="j-body"><small>Privacidade</small><h3>Permissões de extensões no Chrome: como limitar o acesso</h3><span>Ler artigo　→</span></div>

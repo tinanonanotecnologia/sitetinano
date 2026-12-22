@@ -1,4 +1,4 @@
-<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><link rel="alternate" type="application/rss+xml" title="Blog Tinano" href="/feed.xml"><meta name="author" content="Equipe Tinano"><meta property="article:published_time" content="2026-12-18"><meta name="viewport" content="width=device-width,initial-scale=1">
  <meta property="og:image:alt" content="Cubo com malha 3D no guia da Tinano sobre Tripo Studio e Three.js"><meta name="robots" content="max-image-preview:large"><title>Tripo Studio e Three.js: como usar modelos 3D com IA na web | Tinano</title><meta name="description" content="Aprenda a exportar modelos 3D em GLB, avaliar texturas 8K e decidir quando usar o Blender antes de publicar uma cena com Three.js."><link rel="canonical" href="https://www.tinano.com.br/blog/tripo-studio-threejs">
  <meta property="og:title" content="Tripo Studio e Three.js: como usar modelos 3D com IA na web | Tinano"><meta property="og:description" content="Aprenda a exportar modelos 3D em GLB, avaliar texturas 8K e decidir quando usar o Blender antes de publicar uma cena com Three.js."><meta property="og:image" content="https://www.tinano.com.br/assets/blog/tripo-studio-threejs.webp"><meta property="og:url" content="https://www.tinano.com.br/blog/tripo-studio-threejs"><meta property="og:type" content="article">
  <link rel="icon" href="/favicon.svg"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Cormorant+Garamond:ital,wght@0,500;1,500&display=swap"><style>:root{
@@ -25,6 +25,15 @@ p{margin:0}
 .light .eyebrow{color:var(--deep)}
 .eyebrow::before{content:"";width:11px;height:12px;background:currentColor;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
 
+
+.follow{display:flex;gap:18px;align-items:flex-start;background:#0b1f44;color:white;padding:clamp(18px,4vw,32px);border-radius:22px;max-width:860px;margin:36px auto}
+.follow img{border-radius:50%;border:2px solid #00c2e7;flex:none}
+.follow strong{font:600 1.4rem var(--f-display)}
+.follow p{color:#e1efff;line-height:1.55;margin:8px 0 14px}
+.follow a{display:inline-block;color:#8cecff;padding:12px;text-underline-offset:4px}
+.follow a:first-of-type{background:#55e4fa;color:#0b1f44;font-weight:700;border-radius:14px;text-decoration:none}
+.follow a:focus-visible,.follow a:hover{outline:3px solid #ff8b61;outline-offset:3px}
+@media(max-width:540px){.follow{display:block;text-align:center}.follow img{display:block;margin:0 auto 12px}}
 
 body{background:var(--paper);color:var(--ink)}
 /* ---------- header ---------- */
@@ -96,7 +105,7 @@ main{padding-block:54px 80px}
 .intro{max-width:65ch;margin-bottom:35px}
 footer div{flex-wrap:wrap;padding-block:20px}
 </style><script defer src="/assets/analytics.js"></script><link rel="stylesheet" href="/assets/blog/blog.css"><script defer src="/assets/blog/blog.js"></script><link rel="stylesheet" href="/assets/nano.css"><script defer src="/assets/nano.js"></script>
- <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","url":"https://www.tinano.com.br/blog/tripo-studio-threejs","name":"Tripo Studio e Three.js: como usar modelos 3D com IA na web | Tinano","description":"Aprenda a exportar modelos 3D em GLB, avaliar texturas 8K e decidir quando usar o Blender antes de publicar uma cena com Three.js.","image":"https://www.tinano.com.br/assets/blog/tripo-studio-threejs.webp","publisher":{"@type":"Organization","name":"Tinano","url":"https://www.tinano.com.br"},"headline":"Tripo Studio e Three.js: como usar modelos 3D com IA na web","articleSection":"Design 3D","inLanguage":"pt-BR","author":{"@type":"Organization","name":"Tinano","url":"https://www.tinano.com.br"},"datePublished":"2026-12-18","mainEntityOfPage":"https://www.tinano.com.br/blog/tripo-studio-threejs"}</script></head>
+ <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","url":"https://www.tinano.com.br/blog/tripo-studio-threejs","name":"Tripo Studio e Three.js: como usar modelos 3D com IA na web | Tinano","description":"Aprenda a exportar modelos 3D em GLB, avaliar texturas 8K e decidir quando usar o Blender antes de publicar uma cena com Three.js.","image":"https://www.tinano.com.br/assets/blog/tripo-studio-threejs.webp","publisher":{"@type":"Organization","name":"Tinano","url":"https://www.tinano.com.br/","@id":"https://www.tinano.com.br/#tinano","logo":"https://www.tinano.com.br/assets/tinano-header-logo.png"},"headline":"Tripo Studio e Three.js: como usar modelos 3D com IA na web","articleSection":"Design 3D","inLanguage":"pt-BR","author":{"@type":"Organization","name":"Equipe Tinano","url":"https://www.tinano.com.br/blog#equipe"},"isPartOf":{"@type":"Blog","url":"https://www.tinano.com.br/blog","name":"Blog Tinano"},"datePublished":"2026-12-18","mainEntityOfPage":"https://www.tinano.com.br/blog/tripo-studio-threejs"}</script></head>
  <body class="light"><svg aria-hidden="true" width="0" height="0" style="position:absolute"><symbol id="ico-chat" viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-4.6 3.8c-.5.4-1.4.1-1.4-.6V5.5Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8 8.5h8M8 12h5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol></svg><header class="hdr" id="hdr">
   <div class="wrap hdr-in">
     <a class="brand" href="/" aria-label="Tinano, início">
@@ -111,7 +120,7 @@ footer div{flex-wrap:wrap;padding-block:20px}
   </div>
 </header>
  <main class="wrap"><article class="story"><a class="eyebrow" href="/blog">Blog Tinano</a>　/　Design 3D
- <h1>Tripo Studio e Three.js: como usar modelos 3D com IA na web</h1><small>Equipe Tinano · <time datetime="2026-12-18">18 de dezembro de 2026</time></small>
+ <h1>Tripo Studio e Three.js: como usar modelos 3D com IA na web</h1><small><a rel="author" href="/blog#equipe">Equipe Tinano</a> · <time datetime="2026-12-18">18 de dezembro de 2026</time></small>
  <img src="/assets/blog/tripo-studio-threejs.webp" width="1440" height="810" alt="Cubo com malha 3D no guia da Tinano sobre Tripo Studio e Three.js">
  <strong>Um modelo criado no Tripo Studio pode ir direto para um site com Three.js?</strong> Pode, se o arquivo exportado carregar corretamente e o resultado funcionar bem no aparelho do visitante. O Blender entra quando você precisa corrigir a geometria, ajustar a escala ou editar partes do objeto.
 <p>Imagine uma loja que quer mostrar uma cadeira em 3D. Quem compra precisa girar a peça, ver o acabamento do tecido e conferir o encosto. Se a página demora para abrir no celular, o cliente talvez nem chegue a tocar no modelo.</p>
@@ -136,7 +145,12 @@ scene.add(modelo.scene);</code></pre>
 <p>Se o ponto de rotação ficou longe da peça, a cadeira gira como se estivesse presa a um braço invisível. Ajuste a origem no Blender ou reposicione o modelo dentro de um grupo no Three.js. Para corrigir faces abertas e separar peças que vieram coladas, prefira o editor 3D.</p>
 <p>Na página do produto, mantenha uma foto de capa e carregue a cena quando o visitante escolher ver em 3D. Para preparar essa imagem, confira o <a href="/blog/5-sites-gratuitos">guia da Tinano sobre edição e compressão de imagens</a>.</p>
  <h2>Referências</h2><ul><li><a href="https://www.tripo3d.ai/blog/introducing-smart-mesh-v1">Tripo — Smart Mesh</a></li><li><a href="https://www.tripo3d.ai/blog/may-update-on-tripo">Tripo — texturas 8K e segmentação</a></li><li><a href="https://www.tripo3d.ai/product-doc/studio/export-and-integration/export-dcc">Tripo — exportação de modelos</a></li><li><a href="https://threejs.org/docs/pages/GLTFLoader.html">Three.js — GLTFLoader</a></li><li><a href="https://threejs.org/manual/pages/textures.html">Three.js — texturas</a></li></ul></article>
- <h2 class="related">Continue lendo</h2><div class="j-grid">
+ <aside class="follow" aria-label="Acompanhe a Tinano">
+<img src="/assets/blog/nano-perfil.jpg" alt="" width="72" height="72" loading="lazy">
+<div><strong>Gostou do conteúdo?</strong>
+<p>Para acompanhar a Tinano na Pesquisa Google, procure nosso domínio e marque a caixa ao lado do nome. Se ele ainda não aparecer, acompanhe pelo feed RSS.</p>
+<a href="https://www.google.com/preferences/favorites?q=tinano.com.br" target="_blank" rel="noopener noreferrer">☆ Adicionar aos favoritos do Google</a>
+<a href="/feed.xml">Feed RSS</a></div></aside><h2 class="related">Continue lendo</h2><div class="j-grid">
  <article class="j-item"><a class="j-card" href="/blog/5-sites-gratuitos">
  <div style="display:flex;align-items:center;justify-content:center;gap:5%;aspect-ratio:16/9;background:linear-gradient(115deg,#061630,#063e74);border-radius:20px 20px 0 0;overflow:hidden;container-type:inline-size"><img src="/assets/blog/5-sites-gratuitos.jpg" alt="" style="width:31.64%;border-radius:0"><div style="font:700 7cqw/1.15 Lexend,sans-serif;color:white">5 sites<br>gratuitos<div style="color:#26efff;font-size:3.6cqw;margin-top:1em">▶ Assistir · 50 s</div></div></div>
  <div class="j-body"><small>Tinano em 1 Minuto</small><h3>5 sites gratuitos para editar fotos, juntar PDFs e mais</h3><span>Ler artigo　→</span></div>
