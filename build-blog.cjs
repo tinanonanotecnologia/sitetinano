@@ -102,7 +102,7 @@ function page(p){
  return `<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
  ${p?`<meta property="og:image:alt" content="${p[5]}"><meta name="robots" content="max-image-preview:large">`:""}<title>${title}</title><meta name="description" content="${desc}"><link rel="canonical" href="${root+path}">
  <meta property="og:title" content="${title}"><meta property="og:description" content="${desc}"><meta property="og:image" content="${photo}"><meta property="og:url" content="${root+path}"><meta property="og:type" content="${p?'article':'website'}">
- <link rel="icon" href="/favicon.svg">${fonts}<style>${base+style}</style>${resources}<link rel="stylesheet" href="/assets/nano.css">
+ <link rel="icon" href="/favicon.svg">${fonts}<style>${base+style}</style>${resources}<link rel="stylesheet" href="/assets/nano.css"><script defer src="/assets/nano.js"></script>
  <script type="application/ld+json">${JSON.stringify(schema)}</script></head>
  <body class="light">${menu}
  <main class="wrap">${content}</main><footer><div class="wrap"><a href="/">Tinano</a><a href="/#contato">Fale com a gente ↗</a></div></footer></body></html>`;
@@ -118,3 +118,5 @@ for(const prefix of ['','dist/']){
 fs.cpSync('assets/blog','dist/assets/blog',{recursive:true});
 
 fs.copyFileSync('assets/analytics.js','dist/assets/analytics.js');
+
+for(const file of ['nano.css','nano.js']) fs.copyFileSync('assets/'+file,'dist/assets/'+file);

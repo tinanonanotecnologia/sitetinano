@@ -5,3 +5,13 @@
   }
   :is(input,textarea,select,video,[contenteditable="true"]) { cursor: auto; }
 }
+#nano-tip {
+  position:fixed; z-index:2147483647; pointer-events:none; user-select:none;
+  width:min(282px,calc(100vw - 16px)); box-sizing:border-box;
+  background:#071d39; color:#f5f8fc; border:1px solid #00c2e78c;
+  border-radius:16px; padding:13px 16px; box-shadow:0 9px 28px #00142e40;
+  font:500 14px/1.45 system-ui,sans-serif; text-align:left; overflow-wrap:anywhere;
+}
+#nano-tip[hidden]{display:none}
+#nano-tip strong{display:block;color:#57eaff;margin-bottom:4px;font-size:13px}
+#nano-tip strong::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:#ff8b61;margin-right:7px}
