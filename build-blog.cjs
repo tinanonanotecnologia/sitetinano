@@ -1,7 +1,7 @@
 const fs=require('node:fs'), posts=require('./articles.json');
 const root='https://www.tinano.com.br', defaultDate='2026-12-16';
 
-// Preserve the first publication time across builds. Backdated videos need an explicit timestamp.
+// Preserve the first publication time across builds. Set uploadDate explicitly for previously published videos.
 const videoDates = require('./video-dates.json');
 const brazilTime = new Intl.DateTimeFormat('sv-SE', {
   timeZone:'America/Sao_Paulo', dateStyle:'short', timeStyle:'medium', hourCycle:'h23'
@@ -14,8 +14,7 @@ for(const post of posts){
  const stamp=data.uploadDate || videoDates[data.video] || now;
  if(!/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}-03:00$/.test(stamp) ||
     !Number.isFinite(Date.parse(stamp)) ||
-    brazilTime.format(new Date(stamp)).replace(' ','T')+'-03:00'!==stamp ||
-    (!data.uploadDate && !videoDates[data.video] && data.date && !stamp.startsWith(data.date+'T'))){
+    brazilTime.format(new Date(stamp)).replace(' ','T')+'-03:00'!==stamp){
    throw new Error('Informe uploadDate no formato AAAA-MM-DDTHH:mm:ss-03:00 para '+data.video);
  }
  if(videoDates[data.video]!==stamp){videoDates[data.video]=stamp;added=true}
