@@ -1,5 +1,59 @@
 [
   [
+    "golpes-natal",
+    "5-golpes-de-natal-compras-online",
+    "Segurança Digital",
+    "5 golpes de Natal e como comprar online com segurança",
+    "Aprenda a identificar ofertas falsas, taxas de entrega, fraudes no Pix e roubo de WhatsApp. Veja como agir se já pagou ao golpista.",
+    "5 golpes de Natal e como se proteger nas compras online",
+    [
+      "<p>Faltam dois dias para o Natal. O presente ainda não chegou e o celular vibra. “Seu pacote está retido. Pague a taxa para receber hoje.” A mensagem chega na hora certa e até acerta seu nome. Você pagaria?</p>",
+      "<p>Antes de decidir, feche a mensagem. Abra o aplicativo onde fez a compra e consulte o pedido. Essa troca de canal tira das mãos de quem enviou a cobrança a escolha de onde você vai conferir a história.</p>",
+      "<h2>1. A promoção que só existe no anúncio</h2>",
+      "<p>O anúncio mostra o fone que você queria pela metade do preço. Um relógio marca dois minutos para a oferta acabar. Em vez de disputar a contagem, abra a loja pelo aplicativo que você já usa e busque o mesmo modelo.</p>",
+      "<p>Compare o vendedor, o frete e o valor final. Se a promoção só aparece no link recebido, confirme com o atendimento oficial antes de passar seus dados.</p>",
+      "<h2>2. A taxa para liberar uma encomenda</h2>",
+      "<p>Uma cobrança pode parecer legítima porque traz o endereço da entrega. O que confirma a pendência é o registro no canal oficial. Se a entrega é pelos Correios, consulte o <a href=\"https://rastreamento.correios.com.br/\">rastreamento dos Correios</a> com o código do pedido. Para outra transportadora, consulte o canal indicado pela loja na área de pedidos.</p>",
+      "<p>Se a mensagem exige pagamento e o rastreio não mostra a cobrança, procure a transportadora por um contato obtido fora da mensagem.</p>",
+      "<h2>3. O Pix com o destinatário trocado</h2>",
+      "<p>Na última tela do banco, leia o nome do recebedor e confira o valor. Um nome empresarial diferente da marca pode ter explicação, especialmente em marketplaces. Se você não reconhece o destinatário, interrompa a operação e confirme os dados dentro da plataforma.</p>",
+      "<p>Desconfie se o vendedor disser que o pagamento falhou e pedir outro Pix por fora. Confira o extrato e o status do pedido antes de qualquer nova tentativa.</p>",
+      "<h2>4. A loja falsa que imita a original</h2>",
+      "<p>Na promoção falsa, a isca é o preço. Na loja clonada, o que convence é a familiaridade. Fotos, cores e logotipo podem ser cópias. Toque na barra de endereço e leia o domínio completo.</p>",
+      "<p>Imagine que a loja seja <b>loja.example</b>. Em <b>loja.example.oferta.example</b>, o endereço pertence a <b>oferta.example</b>. O nome conhecido apareceu no começo para distrair. Na dúvida, volte ao aplicativo oficial.</p>",
+      "<h2>5. O código de WhatsApp pedido pelo falso atendente</h2>",
+      "<p>Alguém promete confirmar a entrega e pede o código de registro do WhatsApp que acabou de chegar por SMS. Esse código permite registrar o seu número em outro aparelho. Jamais o repasse. Ative a confirmação em duas etapas nas configurações da conta.</p>",
+      "<p>Se um familiar pedir dinheiro por mensagem, ligue para o número que você já tinha salvo antes de transferir.</p>",
+      "<h2>Fiz um Pix para um golpista. O que faço agora?</h2>",
+      "<p>Abra imediatamente o aplicativo do banco, localize o Pix e procure a opção de contestar a transação por fraude. Se não encontrar, fale com o banco pelo canal oficial e peça a abertura do Mecanismo Especial de Devolução (MED). A devolução não é garantida.</p>",
+      "<p>Guarde o comprovante, as mensagens e o endereço da página. Registre um boletim de ocorrência. Se também informou uma senha, troque-a pelo aplicativo oficial e altere a mesma senha em qualquer outro serviço onde a reutilizou.</p>"
+    ],
+    [
+      [
+        "Correios — Mensagens falsas sobre encomendas",
+        "https://www.correios.com.br/central-de-informacoes/boletim-aos-clientes/mensagens-falsas-sobre-encomendas"
+      ],
+      [
+        "Banco Central — Como contestar um Pix por fraude",
+        "https://www.bcb.gov.br/meubc/faqs/p/o-que-fazer-em-caso-de-golpe-fraude-ou-um-crime"
+      ],
+      [
+        "Procon Ceará — Cuidados nas compras de Natal",
+        "https://www.ce.gov.br/proconceara/2026/12/09/compras-de-natal-procon-ceara-alerta-consumidores-sobre-golpes-e-orienta-como-evitar-fraudes/"
+      ],
+      [
+        "Polícia Civil do RS — Cartilha de golpes, página 10",
+        "https://admin.pc.rs.gov.br/upload/arquivos/202601/09095732-cartilha-de-golpes-1.pdf#page=10"
+      ]
+    ],
+    {
+      "date": "2026-12-23",
+      "video": "/assets/blog/golpes-natal.mp4",
+      "duration": 45,
+      "card": "5 golpes<br>de Natal"
+    }
+  ],
+  [
     "tinano-ep02",
     "5-ferramentas-ia-pequenos-negocios",
     "Tinano em 1 Minuto",
