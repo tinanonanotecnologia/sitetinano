@@ -1,5 +1,41 @@
 [
   [
+    "senhas",
+    "riscos-de-reutilizar-senhas",
+    "Segurança Digital",
+    "Reutilizar senhas põe suas contas em risco?",
+    "Entenda como uma senha vazada pode expor seu e-mail e suas redes sociais. Veja o que trocar primeiro e como proteger cada conta.",
+    "Uma senha pode abrir todas as suas contas?",
+    [
+      "<p>Imagine que uma loja virtual avise que os dados de acesso dos clientes vazaram. Você fez uma única compra lá, há três anos. O cartão já venceu e você nem lembra mais o que comprou. Mas a senha daquela loja ainda é a mesma do seu e-mail.</p>",
+      "<p>É aí que um cadastro esquecido vira um problema de hoje. <strong>Reutilizar senhas faz com que a segurança de uma conta dependa também do que acontece com as outras.</strong></p>",
+      "<h2>Como um vazamento pode chegar às suas redes sociais?</h2>",
+      "<p>Se um vazamento expõe seu endereço de e-mail e sua senha, criminosos podem tentar usar essa combinação em outros serviços. Se ela também funciona na sua rede social, seu perfil pode ficar em risco mesmo que a própria rede não tenha sofrido nenhum vazamento.</p>",
+      "<p>Isso vale até para uma senha longa e difícil de adivinhar. Quando alguém já conhece a combinação, o tamanho dela deixa de ser um obstáculo.</p>",
+      "<h2>Por que proteger o e-mail primeiro?</h2>",
+      "<p>Pense na última vez em que você clicou em “Esqueci minha senha”. Para onde foi o link de recuperação?</p>",
+      "<p>Em muitos serviços, ele chega à caixa de entrada. Quem consegue acessar seu e-mail pode tentar redefinir outras senhas por ali. Para quem administra o perfil de uma empresa, isso também pode afetar o contato com clientes e o trabalho da equipe.</p>",
+      "<h2>Minha senha vazou. O que faço agora?</h2>",
+      "<ol><li><strong>Entre pelo site ou aplicativo oficial.</strong> Se o aviso chegou por mensagem, abra o serviço por conta própria e confira os alertas de segurança.</li><li><strong>Troque a senha em todos os lugares onde a repetiu.</strong> Se o e-mail estiver entre eles, comece por ele. Escolha uma combinação longa e exclusiva para cada conta.</li><li><strong>Confira os acessos recentes.</strong> Encerre sessões que você não reconhece e verifique se o telefone e o e-mail de recuperação continuam sendo seus.</li><li><strong>Ative a verificação em duas etapas.</strong> Assim, mesmo com a senha certa, um novo acesso pode exigir outra confirmação. Guarde os códigos de recuperação em lugar seguro.</li></ol>",
+      "<h2>Como lembrar de tantas senhas diferentes?</h2>",
+      "<p>Um gerenciador de senhas pode criar, guardar e preencher uma combinação diferente para cada serviço. Proteja o próprio gerenciador com uma senha principal longa e exclusiva e ative a verificação em duas etapas quando disponível.</p>",
+      "<p>Um jeito simples de começar é revisar o e-mail e a rede social que você mais usa. Se as senhas forem iguais, gere duas novas. Evite trocar só o número no final ou acrescentar o nome do site. Essas variações mantêm um padrão fácil de prever.</p>",
+      "<p><strong>Faça uma revisão hoje.</strong> Abra as configurações de segurança do seu e-mail e confira se a verificação em duas etapas está ativa. Se já souber de um vazamento, troque imediatamente a senha em todas as contas afetadas.</p>"
+    ],
+    [
+      [
+        "CERT.br — Cartilha de Segurança para Internet: Autenticação",
+        "https://cartilha.cert.br/fasciculos/autenticacao/fasciculo-autenticacao-alta.pdf"
+      ]
+    ],
+    {
+      "date": "2026-12-23",
+      "video": "/assets/blog/senhas.mp4",
+      "duration": 45,
+      "card": "Uma senha,<br>várias contas?"
+    }
+  ],
+  [
     "golpes-natal",
     "5-golpes-de-natal-compras-online",
     "Segurança Digital",
