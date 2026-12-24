@@ -1,5 +1,39 @@
 [
   [
+    "cartao-natal",
+    "cartao-de-natal-com-foto-e-ia",
+    "Inteligência Artificial",
+    "Como criar um cartão de Natal com foto e IA",
+    "Transforme uma foto da família em um cartão de Natal com o ChatGPT. Copie o comando, ajuste o fundo e confira os detalhes antes de compartilhar.",
+    "Como criar um cartão de Natal com uma foto da família e IA",
+    [
+      "<p>Pode ser a foto no sofá depois do almoço. Todo mundo saiu sorrindo, mas a parede atrás ficou sem graça. Para transformar esse registro em um cartão, comece decidindo o que você quer preservar. No nosso exemplo, o abraço e as expressões são a parte mais importante.</p>",
+      "<h2>Escolha uma foto que deixe espaço para a mensagem</h2>",
+      "<p>Prefira uma imagem nítida, com os rostos bem iluminados e um pouco de espaço acima das cabeças. Peça autorização a quem aparece antes de enviar a imagem. Confira também se há documentos ou endereços visíveis ao fundo.</p>",
+      "<h2>Anexe a foto e descreva o cartão</h2>",
+      "<p>Em uma conversa do ChatGPT com edição de imagens disponível, anexe a foto e envie o texto abaixo. O formato vertical foi pensado para a tela do celular.</p>",
+      "<blockquote style=\"margin:1em 0;padding:1em;border-left:4px solid #00c2e7\"><p>Transforme esta foto em um cartão de Natal vertical, em formato 9:16. Preserve os rostos, os sorrisos, os tons de pele, as roupas e a posição de cada pessoa. Troque apenas o fundo por uma árvore de Natal desfocada com luzes douradas e enfeites vermelhos. Escreva “Feliz Natal!” em letras douradas no topo, sem cobrir os rostos. Não acrescente outras palavras.</p></blockquote>",
+      "<h2>Compare o resultado com a foto original</h2>",
+      "<p>No vídeo, usamos uma família fictícia criada com IA. A parede clara deu lugar à árvore iluminada e a mensagem ocupou o espaço acima dos cabelos. Mesmo com instruções precisas, a ferramenta pode mudar detalhes. Amplie as duas imagens e compare olhos, mãos, acessórios e sorrisos.</p>",
+      "<p>Se a frase cobrir alguém, peça “Mova apenas o texto para o alto e deixe uma margem livre acima dos cabelos”. Se o rosto mudar, volte à fotografia original e peça uma edição limitada ao fundo. Para preservar cada detalhe da foto, outra opção é mantê-la intacta e acrescentar uma moldura natalina em um editor.</p>",
+      "<h2>Dê um toque pessoal antes de enviar</h2>",
+      "<p>Salve a versão escolhida e abra a imagem no celular para conferir a leitura. Na mensagem que acompanha o cartão, lembre um momento que vocês viveram juntos. Algo como “Ainda dou risada quando lembro da nossa tentativa de tirar essa foto. Ano que vem quero outro abraço desses. Feliz Natal!”</p>",
+      "<p>Um abraço da equipe Tinano. 🎄</p>"
+    ],
+    [
+      [
+        "ChatGPT — criar o cartão",
+        "https://chatgpt.com/"
+      ]
+    ],
+    {
+      "date": "2026-12-24",
+      "video": "/assets/blog/cartao-natal.mp4",
+      "duration": 45,
+      "card": "Cartão de<br>Natal com IA"
+    }
+  ],
+  [
     "senhas",
     "riscos-de-reutilizar-senhas",
     "Segurança Digital",
