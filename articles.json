@@ -1,5 +1,84 @@
 [
   [
+    "biocomputador",
+    "biocomputador-bacterias-mcgill",
+    "Ciência e tecnologia",
+    "Biocomputador da McGill usa bactérias para fazer cálculos",
+    "Entenda como bactérias percorrem canais em um chip para resolver um problema de soma e por que esse biocomputador ainda é experimental.",
+    "Biocomputador da McGill e os trajetos de bactérias em um chip",
+    [
+      "Imagina que tu tens três itens no carrinho, de R$ 3, R$ 5 e R$ 8. Dá para gastar exatamente R$ 11 sem repetir nenhum item? Quem escolheu o primeiro e o último resolveu uma versão pequena do problema que uma equipe liderada pela Universidade McGill estudou com bactérias vivas. <a href=\"https://www.mcgill.ca/engineering/article/news/mcgill-researchers-develop-biocomputer-runs-bacteria\" target=\"_blank\" rel=\"noopener noreferrer\">[1]</a>",
+      "## Por que uma soma simples interessa à computação?",
+      "Somar 3 e 8 é a parte fácil. O trabalho está em descobrir quais números escolher. Esse desafio é conhecido como problema da soma de subconjuntos. Com três itens, existem oito escolhas possíveis, contando a opção de não levar nada. Com vinte, já são mais de um milhão de combinações.",
+      "O carrinho é um exemplo da Tinano para explicar a ideia. Os valores ilustram o crescimento das possibilidades e não representam uma medição do protótipo.",
+      "## Como funciona um computador biológico?",
+      "No dispositivo descrito em Microsystems & Nanoengineering, a equipe transformou as opções de um problema em uma rede de canais microscópicos. Imagine uma bifurcação para cada produto do carrinho. Um caminho corresponde a incluir o produto. O outro, a deixá-lo de fora. <a href=\"https://www.nature.com/articles/s41378-026-01341-x\" target=\"_blank\" rel=\"noopener noreferrer\">[2]</a>",
+      "As bactérias se deslocam pela rede. Muitas podem atravessar caminhos diferentes simultaneamente. Ao observar por imagem as saídas alcançadas, os pesquisadores identificam os resultados representados por esses trajetos. A lógica está no desenho da rede. Uma bactéria isolada não precisa saber somar. <a href=\"https://www.mcgill.ca/engineering/article/news/mcgill-researchers-develop-biocomputer-runs-bacteria\" target=\"_blank\" rel=\"noopener noreferrer\">[1]</a>",
+      "## O que muda quando as bactérias se multiplicam?",
+      "Pensa numa fila de pessoas explorando um labirinto. Com mais gente, dá para explorar mais corredores ao mesmo tempo. Também é possível que várias pessoas entrem no mesmo corredor. É por isso que dobrar o número de participantes não garante encontrar a saída na metade do tempo.",
+      "O interesse do estudo está na capacidade dos agentes vivos de se multiplicarem. Isso pode ampliar a exploração em paralelo. A pesquisa demonstra o princípio para um problema específico, sem estabelecer que a tecnologia seja mais rápida do que um computador convencional em qualquer tarefa. <a href=\"https://www.mcgill.ca/engineering/article/news/mcgill-researchers-develop-biocomputer-runs-bacteria\" target=\"_blank\" rel=\"noopener noreferrer\">[1]</a> <a href=\"https://www.nature.com/articles/s41378-026-01341-x\" target=\"_blank\" rel=\"noopener noreferrer\">[2]</a>",
+      "## Isso já serve para rodar inteligência artificial?",
+      "Ainda não há essa demonstração no experimento. Antes de comparar o sistema com um processador de uso cotidiano, interessa saber quanto tempo leva para obter uma resposta confiável em problemas maiores e como conferir os resultados. A descoberta de hoje é mais específica e bem interessante por si só. O movimento de seres vivos pode participar de um cálculo.",
+      "Quer testar a mesma ideia? Mantém os três preços e troca a meta para R$ 13. Quais itens tu levarias?"
+    ],
+    [
+      [
+        "Universidade McGill — Computação biológica",
+        "https://www.mcgill.ca/engineering/article/news/mcgill-researchers-develop-biocomputer-runs-bacteria"
+      ],
+      [
+        "Microsystems & Nanoengineering — Estudo original",
+        "https://www.nature.com/articles/s41378-026-01341-x"
+      ],
+      [
+        "PubMed — Resumo da pesquisa",
+        "https://pubmed.ncbi.nlm.nih.gov/42581035/"
+      ]
+    ],
+    {
+      "date": "2026-12-27"
+    }
+  ],
+  [
+    "nasa-guilherme",
+    "brasileiro-falha-seguranca-nasa",
+    "Segurança Digital",
+    "Brasileiro recebe agradecimento da NASA por relatar falha",
+    "Conheça Guilherme Vieira, pesquisador de Ouro Branco, e entenda como funciona a comunicação responsável de falhas de segurança à NASA.",
+    "Guilherme Vieira e o reconhecimento da NASA por relatar uma falha",
+    [
+      "Uma carta de agradecimento da NASA colocou em destaque o trabalho de Guilherme Vieira, de Ouro Branco, em Minas Gerais. Segundo o R7, o pesquisador independente, formado em Engenharia Mecatrônica, recebeu o reconhecimento depois de comunicar uma falha de segurança à agência espacial americana. <a href=\"https://noticias.r7.com/minas-gerais/mineiro-encontra-falha-de-seguranca-nos-sistemas-da-nasa-e-e-reconhecido-pela-agencia-11122026/\" target=\"_blank\" rel=\"noopener noreferrer\">[1]</a>",
+      "## O que a NASA reconheceu?",
+      "Há uma diferença importante entre o que um pesquisador relata e o que uma organização já conseguiu confirmar. Em 11 de dezembro de 2026, o R7 noticiou uma carta referente a uma falha e informou que outros relatos estavam em análise. <a href=\"https://noticias.r7.com/minas-gerais/mineiro-encontra-falha-de-seguranca-nos-sistemas-da-nasa-e-e-reconhecido-pela-agencia-11122026/\" target=\"_blank\" rel=\"noopener noreferrer\">[1]</a>",
+      "A CNN Brasil, em reportagem reproduzida pelo Sim Notícias, menciona 12 achados. A quantidade de relatos não equivale ao número de falhas confirmadas pela agência. <a href=\"https://simnoticias.com.br/cnn-brasil/brasileiro-encontra-12-falhas-em-sistemas-da-nasa-durante-ferias-e-recebe-reconhecimento-da-agencia/\" target=\"_blank\" rel=\"noopener noreferrer\">[2]</a>",
+      "## O que faz um hacker ético?",
+      "A expressão descreve um trabalho de segurança feito com autorização e dentro de limites definidos. Um site estar disponível ao público não dá permissão para testar qualquer parte dele. Quem define quais sistemas e atividades são permitidos é a organização responsável.",
+      "Uma forma de entender isso é pensar num condomínio. Se uma porta de acesso fica aberta, dá para alertar a administração sem entrar nos apartamentos para provar o risco. No meio digital, esse cuidado protege a privacidade de quem usa o serviço.",
+      "## Como funciona a divulgação responsável de vulnerabilidades?",
+      "A política da NASA estabelece regras para receber relatos e avaliar o problema. O documento explica as regras gerais do programa. A informação sobre a carta de Guilherme vem da reportagem do R7. <a href=\"https://www.nasa.gov/wp-content/uploads/2024/12/vulnerability-disclosure-policy-1-4.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">[3]</a>",
+      "Para quem encontra um erro por acaso, o primeiro passo é interromper a ação. Se aparecer um documento de outra pessoa, por exemplo, evite abrir outros arquivos, baixar cópias ou publicar capturas de tela. Use o canal oficial de segurança ou suporte e descreva o que aconteceu sem expor informações pessoais.",
+      "## O que uma pequena empresa pode aprender com o caso?",
+      "Faz um teste simples no teu próprio site. Se um cliente precisasse avisar hoje que recebeu uma informação indevida, ele saberia com quem falar? Um contato fácil de achar, uma pessoa responsável pela triagem e uma confirmação de recebimento já ajudam o alerta a chegar ao lugar certo."
+    ],
+    [
+      [
+        "R7 — Carta de reconhecimento",
+        "https://noticias.r7.com/minas-gerais/mineiro-encontra-falha-de-seguranca-nos-sistemas-da-nasa-e-e-reconhecido-pela-agencia-11122026/"
+      ],
+      [
+        "CNN Brasil via Sim Notícias — Relatos do pesquisador",
+        "https://simnoticias.com.br/cnn-brasil/brasileiro-encontra-12-falhas-em-sistemas-da-nasa-durante-ferias-e-recebe-reconhecimento-da-agencia/"
+      ],
+      [
+        "NASA — Política de divulgação de vulnerabilidades (PDF)",
+        "https://www.nasa.gov/wp-content/uploads/2024/12/vulnerability-disclosure-policy-1-4.pdf"
+      ]
+    ],
+    {
+      "date": "2026-12-27"
+    }
+  ],
+  [
     "cartao-natal",
     "cartao-de-natal-com-foto-e-ia",
     "Inteligência Artificial",
